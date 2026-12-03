@@ -1,6 +1,6 @@
 # retro-skill
 
-A Claude skill that builds **navigable, stories-style retrospectives**, like Spotify Wrapped, about anything: your year on WhatsApp, food delivery or LinkedIn, a company's orders, your reading, your health, a project, or a whole public topic such as **the year of AI around the world**.
+An AI agent skill that builds **navigable, stories-style retrospectives**, like Spotify Wrapped, about anything: your year on WhatsApp, food delivery or LinkedIn, a company's orders, your reading, your health, a project, or a whole public topic such as **the year of AI around the world**.
 
 <p align="center">
   <img src="docs/images/ia-teaser.webp" width="300" alt="Animated preview of the retro “2026, the year of AI”: cover, model cards, the held-back model, the biggest checks and the summary">
@@ -8,7 +8,7 @@ A Claude skill that builds **navigable, stories-style retrospectives**, like Spo
 
 Every retro is **a single HTML file** that opens on a phone or a desktop, offline, with nothing to install. Viewers move at their own pace: swipe sideways or up and down, tap to advance, press and hold to see the scene without controls. The skill also exports images, video and a ready-to-post kit for Instagram, LinkedIn, X and TikTok.
 
-The skill itself speaks Portuguese (its instructions are in Portuguese) and produces retros in **Portuguese or English**.
+It works with **any AI agent that can read instructions and run commands**: Claude Code, Codex, Gemini CLI, Cursor, or your own agent. The instructions live in [`SKILL.md`](SKILL.md) (written in Portuguese) and the tools are plain Python and Node scripts, so nothing is tied to one assistant. Retros come out in **Portuguese or English**.
 
 ## Example: 2026, the year of AI
 
@@ -54,22 +54,24 @@ Sample data, marked with a “sample data” badge:
 
 ## Install
 
-Clone into Claude's skills folder:
+Clone the repository wherever your agent can reach it. If your agent has a skills folder, put it there; otherwise point the agent to `SKILL.md` (or to [`AGENTS.md`](AGENTS.md), which many coding agents read automatically).
 
 ```bash
-git clone https://github.com/Everton-baptista/retro-skill.git ~/.claude/skills/retro
+git clone https://github.com/Everton-baptista/retro-skill.git
 ```
+
+For example, in Claude Code skills live in `~/.claude/skills/`. Agents without a skills folder just need to be told to follow `SKILL.md`.
 
 To export images, video and the social kit, install Playwright and Pillow and have `ffmpeg` on your PATH (Python 3.10+, Node 18+):
 
 ```bash
-cd ~/.claude/skills/retro
+cd retro-skill
 npm install && npx playwright install chromium
 pip install -r requirements.txt
 npm test
 ```
 
-Then just ask Claude: *“make a retro of my year on WhatsApp”*, *“a year-in-review for the company from this spreadsheet”* or *“the 2026 retrospective of the Brazilian economy”*.
+Then just ask your agent: *“make a retro of my year on WhatsApp”*, *“a year-in-review for the company from this spreadsheet”* or *“the 2026 retrospective of the Brazilian economy”*.
 
 ## Use it directly
 
@@ -92,7 +94,8 @@ python3 scripts/pesquisa.py links research.json                                 
 
 | Path | Contents |
 |---|---|
-| `SKILL.md` | The skill's instructions for Claude |
+| `SKILL.md` | The skill's instructions for the AI agent |
+| `AGENTS.md` | Entry point for agents that read AGENTS.md |
 | `runtime/` | Player, styles, WebGL backgrounds and bundled libraries |
 | `scripts/` | Build, delivery, export, social kit, importers, research checker, audit and tests |
 | `references/` | Guides for data collection, storytelling and research mode |

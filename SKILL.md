@@ -5,6 +5,8 @@ description: Cria retrospectivas navegáveis no estilo stories (como o Spotify W
 
 # retro
 
+Esta skill funciona com qualquer agente de IA que consiga ler instruções e rodar comandos (Claude Code, Codex, Gemini CLI, Cursor ou um agente próprio). Tudo o que ela usa são estes arquivos e scripts em Python e Node. Onde o texto fala de uma ferramenta (subagentes, navegador, publicação de página), use a equivalente do seu ambiente ou o caminho sem ela.
+
 Toda retro é um **`story.json`**: uma lista de cenas, cada uma com um `type` e seus dados. O runtime (`runtime/`) só sabe desenhar e animar cenas; quem decide *o que* mostrar é você. Dados reais e mockados preenchem o mesmo formato, então o fluxo é sempre:
 
 1. Entender o tema, o período e o tom (afetuoso, engraçado, executivo).
@@ -194,7 +196,7 @@ Regras: calcule sempre com script, nunca de cabeça, e coloque a conta no `recei
 
 Para retros de assuntos públicos (o ano da IA, de um esporte, do clima, de um país, de uma empresa, de um setor), os dados vêm da web, não da pessoa. **Leia `references/pesquisa.md`.** O essencial:
 
-- **Tema amplo pede método.** Quebre o tema em frentes (`python3 scripts/pesquisa.py novo …`). Dispare um subagente de pesquisa por frente, em paralelo, e faça também varreduras regionais na língua local (China, Japão, Coreia, Índia, Europa, América Latina, Brasil, Oriente Médio, África).
+- **Tema amplo pede método.** Quebre o tema em frentes (`python3 scripts/pesquisa.py novo …`). Pesquise uma frente por vez ou, se o seu agente tiver subagentes, uma por subagente em paralelo, e faça também varreduras regionais na língua local (China, Japão, Coreia, Índia, Europa, América Latina, Brasil, Oriente Médio, África).
 - **Todo fato com número e com fonte aberta.** Prefira a fonte primária e guarde tudo em `pesquisa.json`, com língua, região e confiança.
 - **Confira antes de escrever:** `python3 scripts/pesquisa.py conferir pesquisa.json` aponta frentes fracas, meses vazios, poucas línguas e fatos sem número. `python3 scripts/pesquisa.py links pesquisa.json` acha links mortos. Volte a pesquisar as lacunas.
 - **Confira antes de entregar:** `conferir pesquisa.json --story retro.json --estrito` garante que todo número da tela está na base (contas da redação vão em `"derivados"`).
@@ -276,7 +278,7 @@ Toda retro sai em português ou inglês. Defina `"locale": "pt-BR"` ou `"locale"
 - **Compartilhar**: no celular abre o compartilhamento nativo já com o vídeo; no computador, copia o link;
 - **Downloads**: HTML (arquivo único que funciona offline e pode ir por WhatsApp ou e-mail), vídeo MP4 1080x1920 e ZIP com as imagens de cada cena (para carrossel ou stories).
 
-Todos os links são relativos, então a pasta inteira pode ser zipada (`--zip`) e enviada. Para um link na web, ofereça publicar como página do Claude: ela nasce privada, e só a pessoa decide compartilhar. Quando houver dados pessoais (conversas, nomes de terceiros, saúde, finanças), pergunte antes de publicar e ofereça anonimizar.
+Todos os links são relativos, então a pasta inteira pode ser zipada (`--zip`) e enviada. Para um link na web, ofereça publicar o HTML onde o seu ambiente permitir (uma página privada do assistente, GitHub Pages, Netlify ou qualquer hospedagem estática): comece privado, e só a pessoa decide compartilhar. Quando houver dados pessoais (conversas, nomes de terceiros, saúde, finanças), pergunte antes de publicar e ofereça anonimizar.
 
 ## Conferir (obrigatório antes de entregar)
 

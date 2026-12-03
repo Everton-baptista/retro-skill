@@ -34,7 +34,7 @@ Ele cria 11 frentes genéricas: atores, marcos, dinheiro, regras, riscos, uso, i
 
 ## 2. Pesquisar em paralelo, no mundo todo
 
-Dispare **um subagente de pesquisa por frente** (Agent, em segundo plano), todos de uma vez. Cada briefing deve trazer:
+Dispare **uma pesquisa por frente**, todas de uma vez: se o seu agente tem subagentes ou tarefas em paralelo, use um por frente; se não tem, faça as frentes em sequência, com o mesmo roteiro. Cada briefing deve trazer:
 
 - o período exato e a data de hoje;
 - a lista do que cobrir, com nomes de empresas, eventos e relatórios conhecidos, para o agente não ficar no óbvio;
@@ -91,7 +91,7 @@ python3 scripts/pesquisa.py links retros/ia-2026.pesquisa.json --gravar
 
 `bloqueado` (401, 403, 429) quase sempre é o site barrando robôs: a página abre no navegador. `morto` (404, 410) e `fora do ar` não servem. Troque por outra fonte do mesmo fato, de preferência a primária, ou por uma cópia no web.archive.org. O script sai com erro enquanto houver link morto.
 
-**Volte a pesquisar as lacunas** antes de escrever. Mande o mesmo subagente buscar só o que falta, com SendMessage.
+**Volte a pesquisar as lacunas** antes de escrever. Peça à mesma pesquisa (ou ao mesmo subagente) só o que falta.
 
 Regras de conferência:
 

@@ -9,7 +9,7 @@ painel.json junta as saídas de scripts/navegador/linkedin.js: {"visao-geral": {
 (ou uma lista com os objetos devolvidos em cada página).
 
 Gera as cenas de dados prontas. As cenas interpretativas (fases e persona) saem com um texto neutro, feito dos
-dados, e ficam listadas em "_revisar" para o Claude reescrever com a voz da pessoa. Nada é inventado.
+dados, e ficam listadas em "_revisar" para o agente reescrever com a voz da pessoa. Nada é inventado.
 """
 import argparse, collections, csv, json, sys
 from datetime import date, timedelta

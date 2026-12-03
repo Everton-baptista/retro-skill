@@ -1,5 +1,5 @@
 // Coletor do painel de análises do LinkedIn (somente leitura).
-// Use no Claude in Chrome, numa aba nova, com a pessoa já logada. Em cada uma destas páginas, rode este arquivo
+// Rode com a ferramenta de navegador do seu agente (extensão de navegador do assistente, Playwright ou outra automação), numa aba nova, com a pessoa já logada. Em cada uma destas páginas, rode este arquivo
 // inteiro no javascript_tool e guarde o JSON devolvido (a skill junta tudo em linkedin-painel.json):
 //
 //   1. https://www.linkedin.com/dashboard/

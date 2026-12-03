@@ -4,12 +4,12 @@ Duas formas de pegar os dados, que se completam:
 
 | Caminho | Traz | Limite |
 |---|---|---|
-| **Painel de análises no navegador** (Claude in Chrome, conta da pessoa já aberta) | impressões dia a dia do ano, alcance, rede × fora da rede, reações, comentários, salvamentos, cliques, seguidores novos por semana, demografia, posts recentes com números por post | a lista por post só cobre os meses mais recentes |
+| **Painel de análises no navegador** (ferramenta de navegador do seu agente, conta da pessoa já aberta) | impressões dia a dia do ano, alcance, rede × fora da rede, reações, comentários, salvamentos, cliques, seguidores novos por semana, demografia, posts recentes com números por post | a lista por post só cobre os meses mais recentes |
 | **Export oficial** (Configurações → Privacidade de dados → Obter uma cópia dos seus dados) | todos os posts com data e texto (Shares.csv), conexões por data, empresa e cargo, reações, comentários e convites | não traz impressões; o arquivo completo pode levar até 24 h |
 
 ## 1. Painel no navegador (somente leitura)
 
-Peça licença à pessoa e explique que só vai ler o painel dela. Abra uma aba nova no Claude in Chrome e, em cada página, rode `scripts/navegador/linkedin.js` inteiro no `javascript_tool`:
+Peça licença à pessoa e explique que só vai ler o painel dela. Abra uma aba nova com a ferramenta de navegador do seu agente (uma extensão de navegador do assistente, Playwright ou outra automação) e, em cada página, execute `scripts/navegador/linkedin.js` inteiro na aba:
 
 1. `https://www.linkedin.com/dashboard/` → visão geral (seguidores, visitas ao perfil)
 2. `https://www.linkedin.com/analytics/creator/content/?metricType=IMPRESSIONS&timeRange=past_365_days` → conteúdo (totais, série diária, destaques com data, demografia)

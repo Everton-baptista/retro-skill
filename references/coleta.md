@@ -5,7 +5,7 @@ A skill não se conecta a nenhuma conta nem usa API. Ela trabalha com o que a pe
 | Caminho | Quando usar | Ferramenta |
 |---|---|---|
 | 1. Export oficial ("baixar seus dados") | A plataforma oferece download | `importar.py <arquivo ou .zip>` |
-| 2. Prints de tela | O app mostra o histórico, mas não exporta (delivery, banco, tempo de tela no iPhone, Uber) | O Claude lê as imagens e preenche o modelo |
+| 2. Prints de tela | O app mostra o histórico, mas não exporta (delivery, banco, tempo de tela no iPhone, Uber) | Você (o agente) lê as imagens e preenche o modelo |
 | 3. E-mails de recibo | Os pedidos ou viagens chegam por e-mail | `importar.py caixa.mbox --filtro "pedido\|recibo"` |
 | 4. Arquivos da própria máquina | Fotos, agenda, repositórios, sessões do Claude Code | `importar.py <pasta>` (pergunte antes) |
 | 5. Planilha ou diário | A pessoa anotou, ou vai anotar | `importar.py --modelo <tema>` |
@@ -67,13 +67,13 @@ Pergunte antes de ler qualquer pasta pessoal e explique o que será lido (só me
 - **Repositórios** (`importar.py <pasta> --autor "nome|email"`): commits por projeto e horário.
 - **Claude Code** (`importar.py --tipo claudecode`): pedidos por projeto; com `--metrica ferramentas`, as ferramentas usadas. Só metadados; o Claude Code guarda apenas as sessões recentes.
 
-## 4b. Painel aberto no navegador (Claude in Chrome)
+## 4b. Painel aberto no navegador
 
-Quando a conta da pessoa já está aberta no Chrome dela e a plataforma tem um painel de análises (LinkedIn, YouTube Studio, TikTok Studio, Instagram profissional, Google Analytics, Spotify for Artists), dá para ler os números sem export e sem integração:
+Quando o seu ambiente tem uma ferramenta que lê o navegador da pessoa (por exemplo, uma extensão de navegador do assistente, como a Claude in Chrome, ou uma automação com Playwright, sempre com permissão dela), a conta já está aberta e a plataforma tem um painel de análises (LinkedIn, YouTube Studio, TikTok Studio, Instagram profissional, Google Analytics, Spotify for Artists), dá para ler os números sem export e sem integração:
 
 1. Peça licença, abra uma aba nova e só leia. Nunca clique em nada que publique, envie, curta, siga ou altere configurações.
-2. Use o texto da página (`get_page_text`) para os totais.
-3. Para séries que só aparecem em gráfico, rode `scripts/navegador/grafico.js`. Ele lê o traço do SVG e calibra pela faixa anunciada para leitores de tela. Confira sempre que a soma bate com o total da página.
+2. Use o texto da página (a ferramenta de leitura de página do seu ambiente) para os totais.
+3. Para séries que só aparecem em gráfico, rode `scripts/navegador/grafico.js` na página (qualquer ferramenta que execute JavaScript na aba serve). Ele lê o traço do SVG e calibra pela faixa anunciada para leitores de tela. Confira sempre que a soma bate com o total da página.
 4. Listas com "Carregar mais" podem ser expandidas; é só leitura.
 5. Feche a aba no fim e conte à pessoa o que foi lido.
 
