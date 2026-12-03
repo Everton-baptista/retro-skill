@@ -8,7 +8,7 @@ Valores no formato {"$mock": "days" | "hours", ...} são expandidos em séries
 plausíveis e determinísticas (mesma seed, mesma série), para montar uma retro
 inteira sem dados reais.
 """
-import argparse, base64, json, math, random, re, sys
+import argparse, base64, hashlib, json, math, random, re, sys, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,6 +36,10 @@ REQUIRED = {
     "mascot": [],
     "eras": ["title", "eras"],
     "versus": ["left", "right", "metrics"],
+    "chapter": ["title"],
+    "headlines": ["items"],
+    "quotes": ["items"],
+    "months": ["months"],
     "receipt": ["title", "lines"],
     "quote": ["text"],
     "summary": ["stats"],
@@ -135,6 +139,56 @@ def vendor_js(story):
     parts = [(VENDOR / "gsap" / f"{f}.min.js").read_text(encoding="utf-8") for f in GSAP_FILES]
     parts.append((VENDOR / "confetti.browser.js").read_text(encoding="utf-8"))
     return "\n".join(parts)
+
+
+# mesmas famílias de runtime/retro.js (FONTS); manter em sincronia
+FONT_QUERIES = {
+    "pop": "family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Serif:ital@0;1",
+    "editorial": "family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900",
+    "tech": "family=Space+Grotesk:wght@300..700&family=Instrument+Serif:ital@0;1",
+    "wide": "family=Unbounded:wght@300..900&family=Instrument+Serif:ital@0;1",
+}
+FONT_SUBSETS = ("latin", "latin-ext")   # português, inglês, espanhol, francês, alemão; outras escritas usam a fonte do sistema
+
+
+def _get(url, binary=False):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        data = r.read()
+    return data if binary else data.decode("utf-8")
+
+
+def fonts_css(story):
+    """Baixa as fontes do tema uma vez (cache em runtime/vendor/fonts) e embute em base64.
+    Assim a retro abre sem internet e não chama o Google ao ser aberta. Sem rede e sem cache, cai no link externo."""
+    theme = story.get("theme") or {}
+    if theme.get("webfonts") is False:
+        return ""
+    q = FONT_QUERIES.get(theme.get("font"), FONT_QUERIES["pop"]) + "&family=JetBrains+Mono:wght@400;700&display=swap"
+    cache = VENDOR / "fonts"; cache.mkdir(parents=True, exist_ok=True)
+    key = hashlib.sha1(q.encode()).hexdigest()[:12]
+    css_file = cache / f"{key}.css"
+    try:
+        if not css_file.exists():
+            css_file.write_text(_get("https://fonts.googleapis.com/css2?" + q), encoding="utf-8")
+        css = css_file.read_text(encoding="utf-8")
+        out = []
+        for sub, block in re.findall(r"/\*\s*([\w-]+)\s*\*/\s*(@font-face\s*{[^}]*})", css):
+            if sub not in FONT_SUBSETS:
+                continue
+            def inline(m):
+                url = m.group(1)
+                f = cache / (hashlib.sha1(url.encode()).hexdigest()[:16] + ".woff2")
+                if not f.exists():
+                    f.write_bytes(_get(url, binary=True))
+                return "url(data:font/woff2;base64," + base64.b64encode(f.read_bytes()).decode() + ")"
+            out.append(re.sub(r"url\((https://[^)]+)\)", inline, block))
+        if not out:
+            raise ValueError("nenhuma fonte encontrada")
+        return "\n".join(out)
+    except Exception as e:
+        print(f"aviso: fontes não embutidas ({e}); a retro vai buscá-las na internet ao abrir", file=sys.stderr)
+        return None
 
 
 def used_icons(x, acc):
@@ -354,7 +408,10 @@ def main():
         sys.exit("story inválido:\n  - " + "\n  - ".join(errs))
 
     css = (ROOT / "runtime/retro.css").read_text(encoding="utf-8")
-    js = vendor_js(story) + "\n" + icons_js(story) + "\n" + assets_js(story) + "\n" + (ROOT / "runtime/retro.js").read_text(encoding="utf-8")
+    fcss = fonts_css(story)
+    if fcss:
+        css = fcss + "\n" + css
+    js = ("window.RETRO_FONTS_INLINE=true;\n" if fcss else "") + vendor_js(story) + "\n" + icons_js(story) + "\n" + assets_js(story) + "\n" + (ROOT / "runtime/retro.js").read_text(encoding="utf-8")
     data = json.dumps(story, ensure_ascii=False).replace("</", "<\\/")
     title = story.get("title", "Retro").replace("<", "&lt;")
     html = (

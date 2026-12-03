@@ -10,13 +10,13 @@
       goal: "meta", loyalty: "cartão fidelidade", eachStamp: "cada carimbo =", orders: "pedidos", times: "vezes", eachIcon: "cada ícone =", records: "Recordes",
       tapCards: "toque nas cartas", no: "Nº", madeWith: "feito com retro", again: "ver de novo", sample: "dados de exemplo", why: "de onde veio esse número",
       receipt: "Recibo", gallery: "← galeria", prev: "Cena anterior", index: "Índice de cenas", autoplay: "Avançar sozinho", stopAuto: "Parar de avançar sozinho",
-      next: "Próxima cena", cont: "continuar", close: "Fechar", sources: "Fontes", asOf: "dados públicos até" },
+      next: "Próxima cena", cont: "continuar", close: "Fechar", sources: "Fontes", asOf: "dados públicos até", chapter: "Capítulo", swipe: "deslize para o lado" },
     en: { tapStart: "tap to continue →", guessKicker: "Take a guess", hit: "Nailed it! ", miss: "Close. ", peakHour: "peak hour", persona: "Your persona", personaLabel: "Persona",
       carrier: "Retro Airlines", boarding: "boarding", from: "from", to: "to", destination: "destination", oneWay: "one way", ticket: "ticket", affinity: "match",
       goal: "goal", loyalty: "loyalty card", eachStamp: "each stamp =", orders: "orders", times: "times", eachIcon: "each icon =", records: "Records",
       tapCards: "tap the cards", no: "No.", madeWith: "made with retro", again: "watch again", sample: "sample data", why: "where this number comes from",
       receipt: "Receipt", gallery: "← gallery", prev: "Previous scene", index: "Scene index", autoplay: "Auto-advance", stopAuto: "Stop auto-advance",
-      next: "Next scene", cont: "continue", close: "Close", sources: "Sources", asOf: "public data as of" }
+      next: "Next scene", cont: "continue", close: "Close", sources: "Sources", asOf: "public data as of", chapter: "Chapter", swipe: "swipe sideways" }
   };
   const tx = k => TX[LANG][k] ?? TX.pt[k];
   const nf = new Intl.NumberFormat(locale);
@@ -43,7 +43,7 @@
     wide: ["Unbounded", "Instrument Serif", "family=Unbounded:wght@300..900&family=Instrument+Serif:ital@0;1"]
   };
   const font = FONTS[story.theme?.font] || FONTS.pop;
-  if (story.theme?.webfonts !== false) {
+  if (story.theme?.webfonts !== false && !window.RETRO_FONTS_INLINE) {   // o build já embute as fontes; o link é só reserva
     const l = document.createElement("link");
     l.rel = "stylesheet";
     l.href = `https://fonts.googleapis.com/css2?${font[2]}&family=JetBrains+Mono:wght@400;700&display=swap`;
@@ -244,7 +244,7 @@
     guess: p => ({
       wait: true,
       html: `<div class="c-guess">${kicker(p.kicker || tx("guessKicker"))}<h2 class="a" style="--i:1">${rich(p.question)}</h2>
-        <div class="opts">${p.options.map((o, i) => `<button data-stop data-o="${i}" class="a" style="--i:${i + 3}">${esc(o)}</button>`).join("")}</div>
+        <div class="opts">${p.options.map((o, i) => `<button data-tap data-o="${i}" class="a" style="--i:${i + 3}">${esc(o)}</button>`).join("")}</div>
         <p class="reveal" data-hit="${tx("hit")}" data-miss="${tx("miss")}">${rich(p.reveal)}</p></div>`,
       mount: (el, api) => {
         const root = el.querySelector(".c-guess"), btns = [...root.querySelectorAll("button")];
@@ -318,7 +318,7 @@
       return {
         duration: 1800 + n * step + 1500, glow: -.22,
         html: `<div class="c-deck">${kicker(p.kicker)}<h2 class="a sm" style="--i:1">${rich(p.title)}</h2>
-          <div class="deck" data-stop>${p.cards.map((c, i) => cardHTML(c, i, n, `--k:${i};--d:${i};--sgn:${i % 2 ? 1 : -1}`)).join("")}</div>
+          <div class="deck" data-tap>${p.cards.map((c, i) => cardHTML(c, i, n, `--k:${i};--d:${i};--sgn:${i % 2 ? 1 : -1}`)).join("")}</div>
           <p class="deck-n a" style="--i:8"><b>1</b> / ${n} · ${tx("tapCards")}</p></div>`,
         mount: (el, api) => {
           const cards = [...el.querySelectorAll(".deck .tc")], counter = el.querySelector(".deck-n b");
@@ -349,7 +349,7 @@
       return {
         duration: 900 + items.length * step + 400, glow: -.12,
         html: `<div class="c-count">${kicker(p.kicker)}${p.title ? `<h2 class="a sm" style="--i:1">${rich(p.title)}</h2>` : ""}
-          <div class="cd" data-stop>${items.map(it => `<div class="cd-item">
+          <div class="cd" data-tap>${items.map(it => `<div class="cd-item">
             <div class="cd-ghost">${it.rank}</div><div class="cd-n">${tx("no")} ${it.rank}</div>
             <div class="cd-art">${artHTML({ ...it, name: it.label })}</div>
             <b style="font-size:${sizeFor(it.label, 8, 96)}cqw">${esc(it.label)}</b>${it.sub ? `<small>${esc(it.sub)}</small>` : ""}
@@ -414,7 +414,7 @@
             <div class="tm-year" style="font-size:${sizeFor(y.year, 30, 120)}cqw">${esc(y.year)}</div>
             <div class="tm-art">${artHTML({ ...y, name: y.label })}</div>
             <b>${esc(y.label)}</b>${y.sub ? `<small>${esc(y.sub)}</small>` : ""}${y.note ? `<p>${rich(y.note)}</p>` : ""}</div>`).join("")}</div>
-          <div class="tm-tabs a" style="--i:3" data-stop>${p.years.map((y, i) => `<button data-k="${i}">${esc(y.tab ?? y.year)}</button>`).join("")}</div></div>`,
+          <div class="tm-tabs a" style="--i:3" data-tap>${p.years.map((y, i) => `<button data-k="${i}">${esc(y.tab ?? y.year)}</button>`).join("")}</div></div>`,
         mount: (el, api) => {
           const tabs = [...el.querySelectorAll(".tm-tabs button")];
           const c = cycler(el, ".tm-item", step, { delay: 700, tabs, onChange: () => api.pulse(.35) });
@@ -596,6 +596,76 @@
           <div class="vs-bar"><i></i><u></u></div></div>`).join("")}</div></div>`
     }),
 
+    // abertura de capítulo: organiza retros longas (temas amplos) em partes com número grande
+    chapter: p => {
+      const num = p.number ?? (story.scenes.filter(x => x.type === "chapter").indexOf(p) + 1);
+      return {
+        duration: p.duration || 5200, glow: .1,
+        html: `<div class="c-chap">${kicker(p.kicker || tx("chapter"))}
+          <div class="ch-num" aria-hidden="true">${String(num).padStart(2, "0")}</div>
+          ${p.object || p.brand || p.icon ? `<div class="ch-art a" style="--i:3">${p.brand && BRANDS[p.brand] ? brandSVG(p.brand, "ch-b") : p.object && OBJECTS[p.object] ? objImg(p.object, "ch-o") : iconSVG(p.icon, "ch-b")}</div>` : ""}
+          <h1 class="ch-t" style="font-size:${sizeFor(String(p.title).split(/\s+/).reduce((m, w) => (w.length > m.length ? w : m), ""), 15, 100)}cqw">${words(p.title, 4)}</h1>
+          ${p.subtitle ? `<p class="lead a" style="--i:9">${rich(p.subtitle)}</p>` : ""}
+          ${(p.items || []).length ? `<div class="ch-items">${p.items.map((t, i) => `<span class="a" style="--i:${11 + i}">${esc(t)}</span>`).join("")}</div>` : ""}</div>`
+      };
+    },
+
+    // mural de manchetes: recortes de jornal que caem um a um (temas públicos, notícias do ano)
+    headlines: p => {
+      const items = p.items.slice(0, 7), step = p.interval || 900;
+      return {
+        duration: 2200 + items.length * step + 6000,
+        html: `<div class="c-heads">${kicker(p.kicker)}${p.title ? `<h2 class="a sm" style="--i:1">${rich(p.title)}</h2>` : ""}
+          <div class="hd-wall" style="--st:${step}ms">${items.map((h, i) => `<article class="hd${h.tone ? " t-" + esc(h.tone) : ""}" style="--k:${i};--r:${((i % 2 ? 1 : -1) * (0.6 + (i * 37 % 10) / 10)).toFixed(2)}deg;--x:${(i % 2 ? 1 : -1) * 2.2}cqw">
+            <header>${h.brand ? brandSVG(h.brand, "hd-b") : h.icon ? iconSVG(h.icon, "hd-b") : ""}<span>${esc(h.outlet || "")}</span><time>${esc(h.date || "")}</time></header>
+            <h3>${rich(h.text)}</h3></article>`).join("")}</div>
+          ${p.caption ? `<p class="lead a" style="--i:${items.length * 2 + 8}">${rich(p.caption)}</p>` : ""}</div>`,
+        mount: (el, api) => { const ts = items.map((_, i) => setTimeout(() => api.pulse(.25), 600 + i * step)); return () => ts.forEach(clearTimeout); }
+      };
+    },
+
+    // citações: frases curtas de pessoas públicas, uma por vez, com autor e contexto
+    quotes: p => {
+      const step = p.interval || 4200;
+      const av = q => q.brand && BRANDS[q.brand] ? `<span class="q-av has-brand" style="background:#${BRANDS[q.brand][1]}">${brandSVG(q.brand, "q-b")}</span>`
+        : q.object && OBJECTS[q.object] ? `<span class="q-av has-obj">${objImg(q.object, "q-o")}</span>`
+        : `<span class="q-av">${esc(String(q.author || "?").split(/\s+/).map(w => w[0]).slice(0, 2).join(""))}</span>`;
+      return {
+        duration: 900 + p.items.length * step + 600, glow: -.08,
+        html: `<div class="c-quotes">${kicker(p.kicker)}${p.title ? `<h2 class="a sm" style="--i:1">${rich(p.title)}</h2>` : ""}
+          <div class="qs" data-tap>${p.items.map(q => `<figure class="q"><div class="q-mark">“</div>
+            <blockquote style="font-size:${Math.max(5.6, Math.min(9.5, 560 / Math.max(String(q.text).length, 1))).toFixed(2)}cqw">${rich(q.text)}</blockquote>
+            <figcaption>${av(q)}<span><b>${esc(q.author)}</b>${q.role ? `<small>${esc(q.role)}</small>` : ""}</span></figcaption>
+            ${q.context ? `<p class="q-ctx">${rich(q.context)}</p>` : ""}</figure>`).join("")}</div>
+          <div class="q-dots a" style="--i:3">${p.items.map(() => "<i></i>").join("")}</div></div>`,
+        mount: (el, api) => {
+          const c = cycler(el, ".q", step, { delay: 600, tabs: [...el.querySelectorAll(".q-dots i")], onChange: () => api.pulse(.3) });
+          el.querySelector(".qs").onclick = c.next;
+          return c.stop;
+        }
+      };
+    },
+
+    // o ano em 12 meses: um mosaico que acende mês a mês, com o fato de cada um
+    months: p => {
+      const ms = p.months.slice(0, 12), step = p.interval || 1500;
+      return {
+        duration: 1200 + ms.length * step + 3500,
+        html: `<div class="c-months">${kicker(p.kicker)}${p.title ? `<h2 class="a sm" style="--i:1">${rich(p.title)}</h2>` : ""}
+          <div class="mo-grid" data-tap>${ms.map((m, i) => `<button class="mo" style="--k:${i}">
+            <span class="mo-m">${esc(m.month)}</span>
+            <span class="mo-art">${m.brand && BRANDS[m.brand] ? brandSVG(m.brand, "mo-b") : m.object && OBJECTS[m.object] ? objImg(m.object, "mo-o") : iconSVG(m.icon || "sparkles", "mo-b")}</span>
+            <b>${esc(m.label)}</b></button>`).join("")}</div>
+          <div class="mo-note">${ms.map(m => `<p>${rich(m.note || "")}</p>`).join("")}</div></div>`,
+        mount: (el, api) => {
+          const notes = [...el.querySelectorAll(".mo-note p")], tiles = [...el.querySelectorAll(".mo")];
+          const c = cycler(el, ".mo", step, { delay: 900, onChange: k => { notes.forEach((n, i) => n.classList.toggle("on", i === k)); api.pulse(.2); } });
+          tiles.forEach((t, i) => (t.onclick = () => c.show(i)));
+          return () => { c.stop(); notes.forEach(n => n.classList.remove("on")); };
+        }
+      };
+    },
+
     receipt: p => ({
       duration: 9000,
       html: `<div class="c-receipt">${kicker(p.kicker)}<div class="slot"><div class="paper">
@@ -638,10 +708,10 @@
   const TYPE_NAMES = {
     pt: { cover: "abertura", bigNumber: "número", topList: "ranking", guess: "chute", clock: "relógio", heatmap: "calendário", card: "carta", persona: "persona",
       deck: "cartas", countdown: "contagem", hero: "nº 1", place: "lugar", connection: "conexão", timeMachine: "tempo", trend: "evolução", stamps: "fidelidade",
-      tally: "contagem", records: "recordes", map: "mapa", mascot: "mascote", eras: "fases", versus: "duelo", receipt: "recibo", quote: "frase", summary: "resumo" },
+      tally: "contagem", records: "recordes", map: "mapa", mascot: "mascote", eras: "fases", versus: "duelo", chapter: "capítulo", headlines: "manchetes", quotes: "citações", months: "meses", receipt: "recibo", quote: "frase", summary: "resumo" },
     en: { cover: "intro", bigNumber: "number", topList: "ranking", guess: "guess", clock: "clock", heatmap: "calendar", card: "card", persona: "persona",
       deck: "cards", countdown: "countdown", hero: "no. 1", place: "place", connection: "connection", timeMachine: "time", trend: "trend", stamps: "loyalty",
-      tally: "tally", records: "records", map: "map", mascot: "mascot", eras: "eras", versus: "versus", receipt: "receipt", quote: "quote", summary: "summary" }
+      tally: "tally", records: "records", map: "map", mascot: "mascot", eras: "eras", versus: "versus", chapter: "chapter", headlines: "headlines", quotes: "quotes", months: "months", receipt: "receipt", quote: "quote", summary: "summary" }
   };
   const TYPE_PT = TYPE_NAMES[LANG];
   const plain = t => String(t ?? "").replace(/\*/g, "");
@@ -658,7 +728,7 @@
         <button class="c-next" aria-label="${tx("next")}"><span class="c-go">${tx("cont")}</span>${I.next}</button>
       </div>
       <div class="menu" data-stop><div class="mn-head"><b>${esc(story.title || "Retro")}</b><button class="mn-x" aria-label="${tx("close")}">${I.x}</button></div>
-        <ol>${scenes.map((s, i) => `<li><button data-go="${i}"><span class="mn-n">${i + 1}</span><span class="mn-t">${esc(labelOf(s))}</span><small>${TYPE_PT[s.type] || s.type}</small></button></li>`).join("")}</ol></div>`);
+        <ol>${scenes.map((s, i) => `<li${s.type === "chapter" ? ' class="mn-ch"' : ""}><button data-go="${i}"><span class="mn-n">${i + 1}</span><span class="mn-t">${esc(labelOf(s))}</span><small>${TYPE_PT[s.type] || s.type}</small></button></li>`).join("")}</ol></div>`);
     root.insertAdjacentHTML("beforeend", `<button class="side side-prev" aria-label="${tx("prev")}">${I.prev}</button><button class="side side-next" aria-label="${tx("next")}">${I.next}</button>`);
   }
   const els = [...stage.querySelectorAll(".scene")];
@@ -856,7 +926,8 @@
     // recibo + fontes clicáveis (modo pesquisa): cada número público leva ao lugar de onde veio
     sheet.lastElementChild.innerHTML = esc(s.receipt || "") + (src.length ? `<ul class="srcs"><li class="srcs-h">${tx("sources")}</li>${src.map(x =>
       `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label || new URL(x.url).hostname.replace(/^www\./, ""))}</a>${x.date ? ` <i>${esc(x.date)}</i>` : ""}</li>`).join("")}</ul>` : "");
-    history.replaceState(null, "", "#" + (n + 1));
+    // guarda a cena no endereço (#3) para recarregar no mesmo ponto; em prévias isoladas (iframe srcdoc, sandbox) o navegador proíbe, e tudo segue normal
+    try { if (location.protocol !== "about:") history.replaceState(null, "", "#" + (n + 1)); } catch (_) {}
   }
 
   const cv = stage.querySelector(".bg");
@@ -1135,24 +1206,88 @@ void main(){
     fills.forEach((f, i) => (f.style.width = i < idx || (!auto && i === idx) ? "100%" : i === idx ? "0" : "0"));
   };
   if (auto && !EXPORT) setAuto(true);
-  let downStop = true;
+  // ---------- toque, no padrão dos apps de stories ----------
+  // · a cena segue o dedo enquanto arrasta (para os lados ou para cima/baixo) e volta com mola se o gesto não completar
+  // · um gesto rápido (flick) vale mesmo curto; toque à esquerda volta, à direita avança
+  // · segurar esconde a interface para ver a cena limpa (e pausa o automático)
+  // · deslizar em cima de cartas, contagem, citações ou meses também navega; só o toque fica com eles
+  const touchUI = matchMedia("(pointer:coarse)").matches;
+  if (touchUI) stage.classList.add("touch");
+  // dica de gesto na primeira visita (some no primeiro avanço e não volta mais)
+  let hintEl = null;
+  try {
+    if (touchUI && !EXPORT && !localStorage.getItem("retro-hint")) {
+      stage.insertAdjacentHTML("beforeend", `<div class="swipe-hint" aria-hidden="true"><i></i><span>${tx("swipe")}</span></div>`);
+      hintEl = stage.querySelector(".swipe-hint");
+      setTimeout(() => dropHint(), 6500);   // mostra uma vez e sai do caminho, mesmo sem gesto
+    }
+  } catch (_) {}
+  const dropHint = () => { if (!hintEl) return; const h = hintEl; h.classList.add("out"); setTimeout(() => h.remove(), 400); hintEl = null; try { localStorage.setItem("retro-hint", "1"); } catch (_) {} };
+  const buzz = () => { dropHint(); try { touchUI && navigator.vibrate?.(8); } catch (_) {} };
+  let downStop = true, onTap = false, drag = null, swallowClick = false, peekT = 0;
+  const dragEl = () => els[idx];
+  const setDrag = (x, y) => {
+    const el = dragEl(); if (!el) return;
+    const ax = Math.abs(x) >= Math.abs(y);
+    const v = ax ? x : y, edge = (ax ? (v > 0 ? idx === 0 : idx === scenes.length - 1) : (v > 0 ? idx === 0 : idx === scenes.length - 1));
+    const k = edge ? .18 : .42;                                    // resistência na primeira e na última cena
+    const tr = ax ? `translate3d(${(x * k).toFixed(1)}px,0,0) rotate(${(x * k * .012).toFixed(2)}deg)` : `translate3d(0,${(y * k).toFixed(1)}px,0)`;
+    el.style.transform = tr; el.style.opacity = String(1 - Math.min(.35, Math.abs(v) / 900));
+  };
+  const releaseDrag = () => {
+    const el = dragEl(); if (!el || !el.style.transform) return;
+    el.style.transition = "transform .38s cubic-bezier(.2,.9,.25,1.2),opacity .3s";
+    el.style.transform = ""; el.style.opacity = "";
+    setTimeout(() => (el.style.transition = ""), 400);
+  };
+  const clearDrag = () => { const el = dragEl(); if (el) { el.style.transform = ""; el.style.opacity = ""; el.style.transition = ""; } };
   stage.addEventListener("pointerdown", e => {
     downAt = performance.now(); downX = e.clientX; downY = e.clientY;
     downStop = !!e.target.closest("[data-stop]");
-    if (!downStop) held = auto;
+    onTap = !!e.target.closest("[data-tap]");
+    drag = null;
+    if (!downStop) {
+      held = auto;
+      clearTimeout(peekT);
+      if (!onTap) peekT = setTimeout(() => { stage.classList.add("peek"); held = true; }, 380);
+    }
   });
+  stage.addEventListener("pointermove", e => {
+    if (downStop || !e.buttons && e.pointerType === "mouse") return;
+    const dx = e.clientX - downX, dy = e.clientY - downY;
+    if (!drag && Math.hypot(dx, dy) > 10) { drag = true; clearTimeout(peekT); }
+    if (drag && !sheet.classList.contains("open")) setDrag(dx, dy);
+  });
+  const endPress = () => { clearTimeout(peekT); if (stage.classList.contains("peek")) { stage.classList.remove("peek"); held = false; return true; } return false; };
+  stage.addEventListener("pointercancel", () => { endPress(); releaseDrag(); drag = null; });
   stage.addEventListener("pointerup", e => {
+    const peeked = endPress();
     if (downStop || e.target.closest("[data-stop]")) { downStop = true; return; }
     downStop = true;
     held = false;
-    if (sheet.classList.contains("open")) return sheet.classList.remove("open");
-    const dx = e.clientX - downX, dy = e.clientY - downY;
-    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.2) return go(idx + (dx < 0 ? 1 : -1));   // lados
-    if (Math.abs(dy) > 45 && Math.abs(dy) > Math.abs(dx) * 1.2) return go(idx + (dy < 0 ? 1 : -1));   // cima avança, baixo volta
-    if (performance.now() - downAt > 320) return;
+    if (sheet.classList.contains("open")) { releaseDrag(); return sheet.classList.remove("open"); }
+    const dx = e.clientX - downX, dy = e.clientY - downY, dt = Math.max(1, performance.now() - downAt);
+    const flick = v => Math.abs(v) > 24 && Math.abs(v) / dt > .45;      // gesto rápido vale mesmo curto
+    const horiz = Math.abs(dx) > Math.abs(dy) * 1.1;
+    const step = horiz ? (Math.abs(dx) > 60 || flick(dx) ? (dx < 0 ? 1 : -1) : 0) : (Math.abs(dy) > 60 || flick(dy) ? (dy < 0 ? 1 : -1) : 0);
+    if (drag) {
+      drag = null;
+      if (onTap) swallowClick = true;                              // o arrasto não vira toque na carta
+      const to = idx + step;
+      if (step && to >= 0 && to < scenes.length) {
+        const el = dragEl(); buzz(); go(to);                       // a transição parte de onde o dedo deixou a cena
+        return setTimeout(() => { if (el !== els[idx]) { el.style.transform = ""; el.style.opacity = ""; } }, 1300);
+      }
+      return releaseDrag();
+    }
+    if (onTap || peeked || performance.now() - downAt > 320) return;
     const r = stage.getBoundingClientRect();
-    go(idx + ((e.clientX - r.left) / r.width < .3 ? -1 : 1));
+    const to = idx + ((e.clientX - r.left) / r.width < .3 ? -1 : 1);
+    if (to >= 0 && to < scenes.length) buzz();
+    go(to);
   });
+  stage.addEventListener("click", e => { if (swallowClick) { swallowClick = false; e.stopPropagation(); e.preventDefault(); } }, true);
+  stage.addEventListener("contextmenu", e => e.preventDefault());   // segurar não abre o menu do sistema
   stage.querySelector(".prog").addEventListener("click", e => {
     const segs = [...stage.querySelectorAll(".prog i")], k = segs.indexOf(e.target.closest("i"));
     if (k >= 0) go(k);
@@ -1160,7 +1295,7 @@ void main(){
   stage.querySelector(".prog").setAttribute("data-stop", "");
   const on = (sel, fn) => document.querySelectorAll(sel).forEach(b => b.addEventListener("click", ev => { ev.stopPropagation(); fn(ev); }));
   on(".c-prev, .side-prev", () => go(idx - 1));
-  on(".c-next, .side-next", () => go(idx + 1));
+  on(".c-next, .side-next", () => { dropHint(); go(idx + 1); });
   on(".c-auto", () => setAuto(!auto));
   on(".c-why", () => sheet.classList.toggle("open"));
   on(".c-menu", () => menuOpen(!stage.classList.contains("menu-open")));
@@ -1202,6 +1337,7 @@ void main(){
     }
   };
 
-  go((parseInt(location.hash.slice(1), 10) || 1) - 1);
+  let startAt = 1; try { startAt = parseInt(location.hash.slice(1), 10) || 1; } catch (_) {}
+  go(Math.min(startAt, scenes.length) - 1);
   requestAnimationFrame(loop);
 })();

@@ -15,12 +15,12 @@ UI = {
     "pt": {"title": "Retro · galeria", "h1": "Retro <em>galeria</em>",
            "sub": "Abra uma retro e navegue no seu ritmo: cada cena anima, revela e espera você. Toque, deslize ou role para seguir; abra o índice para pular direto a qualquer momento. Para o fundo animado em WebGL, abra no Chrome ou no celular.",
            "keys": ["deslize ← → ou ↑ ↓", "toque à direita: próxima", "toque à esquerda: anterior", "rolagem do mouse", "setas do teclado", "☰ índice de cenas", "▶ avançar sozinho"],
-           "real": "dados reais", "mock": "dados de exemplo", "scenes": "cenas", "open": "Abrir", "share": "Compartilhar", "video": "Vídeo para postar", "images": "Imagens",
+           "real": "dados reais", "mock": "dados de exemplo", "scenes": "cenas", "open": "Abrir", "share": "Compartilhar", "video": "Vídeo para postar", "images": "Imagens", "kit": "Kit redes sociais",
            "foot": "retros · a pasta inteira pode ser zipada e enviada; os links são relativos", "copied": "Link copiado", "noshare": "Não deu para compartilhar aqui; use os downloads"},
     "en": {"title": "Retro · gallery", "h1": "Retro <em>gallery</em>",
            "sub": "Open a retro and move at your own pace: every scene animates, reveals and waits for you. Tap, swipe or scroll to continue; open the index to jump anywhere. For the animated WebGL background, open it in Chrome or on your phone.",
            "keys": ["swipe ← → or ↑ ↓", "tap right: next", "tap left: back", "mouse wheel", "arrow keys", "☰ scene index", "▶ auto-advance"],
-           "real": "real data", "mock": "sample data", "scenes": "scenes", "open": "Open", "share": "Share", "video": "Video to post", "images": "Images",
+           "real": "real data", "mock": "sample data", "scenes": "scenes", "open": "Open", "share": "Share", "video": "Video to post", "images": "Images", "kit": "Social media kit",
            "foot": "retros · zip the whole folder to send it; all links are relative", "copied": "Link copied", "noshare": "Sharing isn't available here; use the downloads"},
 }
 
@@ -63,9 +63,20 @@ def info(f):
                 for x in sorted(imgs.glob("*.png")):
                     zf.write(x, f"{name}/{x.name}")
         zipf = f"pacotes/{z.name}"
+    kit = None                                         # kit para redes sociais (scripts/redes.py)
+    rd = D / "redes" / name
+    if rd.is_dir() and any(rd.rglob("*.jpg")):
+        z = D / "pacotes" / f"{name}-redes.zip"; z.parent.mkdir(exist_ok=True)
+        newest = max(x.stat().st_mtime for x in rd.rglob("*") if x.is_file())
+        if not z.exists() or z.stat().st_mtime < newest:
+            with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
+                for x in sorted(rd.rglob("*")):
+                    if x.is_file():
+                        zf.write(x, f"{name}-redes/{x.relative_to(rd)}")
+        kit = f"pacotes/{z.name}"
     th = st.get("theme") or {}
     return {"name": name, "base": base, "lang": lang, "title": st.get("title", name), "period": st.get("period", ""), "scenes": len(st.get("scenes", [])),
-            "real": not st.get("mock", False), "cover": cover, "video": video, "zip": zipf, "hue": th.get("hue", 260),
+            "real": not st.get("mock", False), "cover": cover, "video": video, "zip": zipf, "kit": kit, "hue": th.get("hue", 260),
             "tags": " · ".join(x for x in [th.get("background"), th.get("transition"), th.get("font")] if x)}
 
 
@@ -91,7 +102,7 @@ def card(vs):
         <h2>{esc(v["title"])}</h2><p>{esc(v["period"])} · {v["scenes"]} {U["scenes"]}</p><p class="tags">{esc(v["tags"])}</p>
         <div class="acts"><a class="btn" href="{esc(v["name"])}.html?g=1">{U["open"]}</a>
           <button class="btn ghost share" data-title="{esc(v["title"])}" data-url="{esc(v["name"])}.html" data-video="{esc(v["video"] or "")}">{U["share"]}</button></div>
-        <div class="dl"><a href="{esc(v["name"])}.html" download>HTML</a>{f'<a href="{esc(v["video"])}" download>{U["video"]}</a>' if v["video"] else ""}{f'<a href="{esc(v["zip"])}" download>{U["images"]}</a>' if v["zip"] else ""}</div>
+        <div class="dl"><a href="{esc(v["name"])}.html" download>HTML</a>{f'<a href="{esc(v["video"])}" download>{U["video"]}</a>' if v["video"] else ""}{f'<a href="{esc(v["zip"])}" download>{U["images"]}</a>' if v["zip"] else ""}{f'<a href="{esc(v["kit"])}" download title="Instagram · LinkedIn · X · TikTok">{U["kit"]}</a>' if v.get("kit") else ""}</div>
       </div>''' for i, v in enumerate(vs))
     covers = "".join(f'<a class="cover{" on" if i == 0 else ""}" data-k="{i}" href="{esc(v["name"])}.html?g=1" aria-label="{U["open"]} {esc(v["title"])}">'
                       + (f'<img src="{esc(v["cover"])}" alt="" loading="lazy">' if v["cover"] else '<div class="ph"></div>') + '<span class="play">▶</span></a>' for i, v in enumerate(vs))

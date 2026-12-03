@@ -1,0 +1,3 @@
+As fontes deste cache (Bricolage Grotesque, Instrument Serif, Fraunces, Space Grotesk, Unbounded, JetBrains Mono)
+vêm do Google Fonts e são distribuídas sob a SIL Open Font License 1.1: https://openfontlicense.org
+O build (scripts/build.py) baixa os arquivos uma vez e os embute em cada retro, o que a licença permite.

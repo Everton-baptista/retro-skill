@@ -3,3 +3,10 @@ dist/
 *.log
 .DS_Store
 .claude/
+
+# retros com dados pessoais: ficam só na máquina
+pessoal/
+__pycache__/
+*.pyc
+.venv/
+test-results/

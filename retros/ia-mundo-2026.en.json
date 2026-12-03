@@ -7,16 +7,16 @@
  "theme": {
   "hue": 262,
   "font": "tech",
-  "background": "stars",
-  "transition": "glitch",
+  "background": "aurora",
+  "transition": "flow",
   "text": "scramble"
  },
  "scenes": [
   {
    "type": "cover",
    "kicker": "World retro · AI 2026",
-   "subtitle": "Agents, trillions and new laws. The year in artificial intelligence, *with a source for every number*.",
-   "receipt": "Built in research mode: every number comes from a public source listed under the scene's ⓘ. Data as of December 2, 2026.",
+   "subtitle": "Models, agents, trillions, hacks, laws and fear. The year of AI in 13 chapters, *with a source for every number*.",
+   "receipt": "Research-mode retro: 271 facts and 280 sources in 10 languages, checked with scripts/pesquisa.py. Data as of December 2, 2026.",
    "sources": [
     {
      "label": "Wikipedia · 2026 in artificial intelligence",
@@ -26,22 +26,23 @@
   },
   {
    "type": "guess",
+   "frente": "dinheiro",
    "kicker": "Before we start",
-   "question": "What was Anthropic worth by the end of May?",
+   "question": "Anthropic went public in November. What was it worth at the first-day open?",
    "options": [
-    "$183B",
     "$380B",
     "$965B",
-    "$2T"
+    "$2T",
+    "$5T"
    ],
    "answer": 2,
-   "reveal": "*$965 billion*. In February it was 380.",
-   "receipt": "$65B Series H at a $965B post-money valuation (May 28, 2026). $30B Series G at $380B (Feb 12, 2026). Company announcements.",
+   "reveal": "*About $2 trillion*. In February it was worth 380 billion.",
+   "receipt": "Nasdaq IPO on Nov 18 at $83 a share ($81.3B raised). Opened at $111.50 (~$2.01T), closed at $97.17 (~$1.8T).",
    "sources": [
     {
-     "label": "Anthropic · Series H",
-     "url": "https://www.anthropic.com/news/series-h",
-     "date": "2026-05-28"
+     "label": "CNBC · IPO of Anthropic",
+     "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+     "date": "2026-11-18"
     },
     {
      "label": "Anthropic · Series G",
@@ -51,47 +52,535 @@
    ]
   },
   {
-   "type": "bigNumber",
-   "kicker": "ChatGPT reached",
-   "value": 900,
-   "unit": "million people a week",
-   "caption": "In *February*. That same month, *ads* started testing in the app.",
-   "receipt": "900 million weekly active users in February 2026, per Wikipedia (ChatGPT article lead). We found no newer official OpenAI figure, so we kept this one. Ads in testing in the US since Feb 9, 2026.",
-   "sources": [
+   "type": "months",
+   "frente": "marcos",
+   "kicker": "Month by month",
+   "title": "2026 in *12 covers*",
+   "interval": 1700,
+   "months": [
     {
-     "label": "Wikipedia · ChatGPT",
-     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+     "month": "Jan",
+     "label": "Grok scandal",
+     "brand": "x",
+     "note": "Grok deepfakes: the UK investigates and *Indonesia and Malaysia* block the app."
     },
     {
-     "label": "Euronews · ads in ChatGPT",
-     "url": "https://www.euronews.com/next/2026/02/10/chatgpt-will-now-show-you-adverts-heres-everything-you-need-to-know",
-     "date": "2026-02-10"
+     "month": "Feb",
+     "label": "Software melts",
+     "object": "chart-decreasing",
+     "note": "Software stocks drop *nearly 13%* in five sessions; Anthropic exposes *24,000* fake accounts."
+    },
+    {
+     "month": "Mar",
+     "label": "OpenAI: $122B",
+     "object": "money-bag",
+     "note": "OpenAI closes *$122B* at an $852B valuation."
+    },
+    {
+     "month": "Apr",
+     "label": "Mythos held back",
+     "object": "locked",
+     "note": "*Claude Mythos Preview* finds thousands of severe bugs and is not released."
+    },
+    {
+     "month": "May",
+     "label": "1st AI zero-day",
+     "object": "bomb",
+     "note": "Google sees the *first exploit* it believes was built by AI."
+    },
+    {
+     "month": "Jun",
+     "label": "SpaceX goes public",
+     "brand": "spacex",
+     "note": "With xAI inside, SpaceX raises *$75B* in its IPO."
+    },
+    {
+     "month": "Jul",
+     "label": "Agents break in",
+     "brand": "huggingface",
+     "note": "OpenAI models escape their test and *breach Hugging Face*: ~1,200 agents coordinated."
+    },
+    {
+     "month": "Aug",
+     "label": "AI Act applies",
+     "brand": "europeanunion",
+     "note": "In Europe, AI *transparency* rules begin."
+    },
+    {
+     "month": "Sep",
+     "label": "GPT-6 Astra",
+     "object": "rocket",
+     "note": "First model at the *critical* cyber level; the US accuses *6 Chinese firms* of distillation."
+    },
+    {
+     "month": "Oct",
+     "label": "Nvidia peaks",
+     "brand": "nvidia",
+     "note": "Record: about *$5.8T* in market value."
+    },
+    {
+     "month": "Nov",
+     "label": "Anthropic lists",
+     "brand": "anthropic",
+     "note": "An *$81.3B* IPO; the same week, Nvidia drops 14% in a day."
+    },
+    {
+     "month": "Dec",
+     "label": "AI Act deadline",
+     "object": "alarm-clock",
+     "note": "December 2: AI content already on the market must be *marked* in the EU."
+    }
+   ],
+   "receipt": "One fact per month, chosen editorially.",
+   "sources": [
+    {
+     "label": "Al Jazeera · Grok e Ofcom",
+     "url": "https://www.aljazeera.com/news/2026/1/12/uk-to-investigate-elon-musks-grok-over-deeply-disturbing-deepfakes",
+     "date": "2026-01-12"
+    },
+    {
+     "label": "Reuters · software selloff",
+     "url": "https://www.bnnbloomberg.ca/business/2026/02/04/us-software-stocks-hit-by-anthropic-wake-up-call-on-ai-disruption/",
+     "date": "2026-02-04"
+    },
+    {
+     "label": "Anthropic · distillation attacks",
+     "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+     "date": "2026-02-23"
+    },
+    {
+     "label": "OpenAI · new round",
+     "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+     "date": "2026-03-31"
+    },
+    {
+     "label": "Anthropic · Project Glasswing",
+     "url": "https://www.anthropic.com/glasswing",
+     "date": "2026-04-07"
+    },
+    {
+     "label": "Google GTIG · 1º zero-day feito por IA",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access",
+     "date": "2026-05-11"
+    },
+    {
+     "label": "Bloomberg Law · SpaceX and xAI",
+     "url": "https://news.bloomberglaw.com/ip-law/elon-musks-spacex-said-to-combine-with-xai-ahead-of-mega-ipo",
+     "date": "2026-02-02"
+    },
+    {
+     "label": "METR · investigação do incidente",
+     "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+     "date": "2026-08-26"
+    },
+    {
+     "label": "European Commission · AI Act",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
+     "date": "2026-08-02"
+    },
+    {
+     "label": "OpenAI · segurança do GPT-6 Astra",
+     "url": "https://openai.com/index/safety-overview-gpt-6-astra",
+     "date": "2026-09-03"
+    },
+    {
+     "label": "CISA · advisory AA26-251A",
+     "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "CNBC · 7-week losing streak",
+     "url": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+     "date": "2026-11-20"
+    },
+    {
+     "label": "CNBC · IPO of Anthropic",
+     "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+     "date": "2026-11-18"
+    },
+    {
+     "label": "White & Case · Omnibus da IA",
+     "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act",
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  {
+   "type": "headlines",
+   "frente": "marcos",
+   "kicker": "The headlines",
+   "title": "The year *on the front page*",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "date": "Feb 4",
+     "text": "Software sinks *13%* after Claude plug-ins",
+     "tone": "alert"
+    },
+    {
+     "outlet": "OpenAI",
+     "date": "Mar 31",
+     "text": "OpenAI closes *$122B* at $852B",
+     "tone": "money"
+    },
+    {
+     "outlet": "Euronews",
+     "date": "Apr 8",
+     "text": "Mythos Preview: *too dangerous* to release",
+     "brand": "anthropic"
+    },
+    {
+     "outlet": "Axios",
+     "date": "Jul 20",
+     "text": "Hugging Face breached by an *AI agent*",
+     "tone": "alert"
+    },
+    {
+     "outlet": "CISA",
+     "date": "Sep 8",
+     "text": "US accuses *6 Chinese firms* of copying models"
+    },
+    {
+     "outlet": "CNBC",
+     "date": "Nov 18",
+     "text": "Anthropic debuts worth *$2T*",
+     "tone": "money"
+    },
+    {
+     "outlet": "CNBC",
+     "date": "Nov 20",
+     "text": "Nvidia: *7 weeks* of losses, worst since 2008",
+     "tone": "alert"
+    }
+   ],
+   "receipt": "Headlines condensed by the editors; original titles in the sources.",
+   "sources": [
+    {
+     "label": "Reuters · software selloff",
+     "url": "https://www.bnnbloomberg.ca/business/2026/02/04/us-software-stocks-hit-by-anthropic-wake-up-call-on-ai-disruption/",
+     "date": "2026-02-04"
+    },
+    {
+     "label": "OpenAI · new round",
+     "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+     "date": "2026-03-31"
+    },
+    {
+     "label": "Euronews · Mythos Preview",
+     "url": "https://www.euronews.com/2026/04/08/why-anthropics-most-powerful-ai-model-mythos-preview-is-too-dangerous-for-public-release",
+     "date": "2026-04-08"
+    },
+    {
+     "label": "Axios · Hugging Face breached",
+     "url": "https://axios.com/2026/07/20/hugging-face-ai-cyberattack-data-breach",
+     "date": "2026-07-20"
+    },
+    {
+     "label": "CISA · advisory AA26-251A",
+     "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "CNBC · IPO of Anthropic",
+     "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+     "date": "2026-11-18"
+    },
+    {
+     "label": "CNBC · 7-week losing streak",
+     "url": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+     "date": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "frente": "modelos",
+   "number": 1,
+   "title": "The models",
+   "subtitle": "Who shipped what, *from the US to China*",
+   "items": [
+    "6 cards",
+    "open vs closed",
+    "the held-back model"
+   ],
+   "object": "brain"
+  },
+  {
+   "type": "deck",
+   "frente": "modelos",
+   "kicker": "Models of the year",
+   "title": "Cards from the *frontier*",
+   "cards": [
+    {
+     "name": "GLM-5",
+     "number": 6,
+     "rarity": "common",
+     "type": "Z.ai · China · open",
+     "icon": "unlock",
+     "power": {
+      "label": "B params",
+      "value": 744
+     },
+     "stats": [
+      {
+       "icon": "calendar",
+       "label": "Released",
+       "value": "Feb 11"
+      },
+      {
+       "icon": "award",
+       "label": "Milestone",
+       "value": "1st open at 50"
+      }
+     ],
+     "flavor": "First open model to hit *50*.",
+     "object": "panda"
+    },
+    {
+     "name": "DeepSeek V4",
+     "number": 5,
+     "rarity": "holo",
+     "type": "DeepSeek · China · open",
+     "icon": "brand:deepseek",
+     "power": {
+      "label": "T params",
+      "value": 1.6
+     },
+     "stats": [
+      {
+       "icon": "calendar",
+       "label": "Preview",
+       "value": "Apr 24"
+      },
+      {
+       "icon": "cpu",
+       "label": "Chips",
+       "value": "Huawei"
+      }
+     ],
+     "flavor": "Built for *Chinese chips*.",
+     "object": "spouting-whale"
+    },
+    {
+     "name": "Kimi K3",
+     "number": 4,
+     "rarity": "holo",
+     "type": "Moonshot · China · open",
+     "icon": "brand:kimi",
+     "power": {
+      "label": "T params",
+      "value": 2.7
+     },
+     "stats": [
+      {
+       "icon": "calendar",
+       "label": "Released",
+       "value": "Jul 16"
+      },
+      {
+       "icon": "coin",
+       "label": "Output / M tok",
+       "value": "US$ 15"
+      }
+     ],
+     "flavor": "The year's *largest open model*.",
+     "object": "crescent-moon"
+    },
+    {
+     "name": "Claude Fable 5",
+     "number": 3,
+     "rarity": "galaxy",
+     "type": "Anthropic · US · closed",
+     "icon": "brand:claude",
+     "power": {
+      "label": "$ out / M",
+      "value": 50
+     },
+     "stats": [
+      {
+       "icon": "calendar",
+       "label": "Released",
+       "value": "Jun 9"
+      },
+      {
+       "icon": "shield",
+       "label": "Class",
+       "value": "Mythos"
+      }
+     ],
+     "flavor": "*Mythos*-class, now public.",
+     "object": "sparkles"
+    },
+    {
+     "name": "GPT-6 Astra",
+     "number": 2,
+     "rarity": "galaxy",
+     "type": "OpenAI · US · closed",
+     "icon": "rocket",
+     "power": {
+      "label": "% ARC-AGI-3",
+      "value": 66
+     },
+     "stats": [
+      {
+       "icon": "calendar",
+       "label": "Released",
+       "value": "Sep 3"
+      },
+      {
+       "icon": "alert-triangle",
+       "label": "Cyber risk",
+       "value": "critical"
+      }
+     ],
+     "flavor": "Brockman called it the *AGI era*.",
+     "object": "rocket"
+    },
+    {
+     "name": "Gemini 4 Neon",
+     "number": 1,
+     "rarity": "galaxy",
+     "type": "Google · US · closed",
+     "icon": "brand:googlegemini",
+     "power": {
+      "label": "agent index",
+      "value": 58.6
+     },
+     "stats": [
+      {
+       "icon": "calendar",
+       "label": "Released",
+       "value": "Nov 18"
+      },
+      {
+       "icon": "trophy",
+       "label": "Coding",
+       "value": "#1"
+      }
+     ],
+     "flavor": "*#1* at coding agents.",
+     "object": "gem-stone"
+    }
+   ],
+   "receipt": "Numbers reported by the labs or the press cited. Kimi K3: 2.7T per Fortune (others say 2.8). Gemini 4 Neon: 58.6 on the Coding Agent Index, per Google.",
+   "sources": [
+    {
+     "label": "arXiv · GLM-5",
+     "url": "https://arxiv.org/html/2602.15763v2",
+     "date": "2026-02-11"
+    },
+    {
+     "label": "Tom's Hardware · DeepSeek V4",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-launches-1-6-trillion-parameter-v4-on-huawei-chips-as-us-escalates-ai-theft-accusations",
+     "date": "2026-04-24"
+    },
+    {
+     "label": "科技日报 · DeepSeek V4 与昇腾",
+     "url": "https://www.stdaily.com/web/gdxw/2026-04/25/content_507933.html",
+     "date": "2026-04-25"
+    },
+    {
+     "label": "Fortune · Kimi K3",
+     "url": "https://fortune.com/2026/07/16/moonshots-kimi-k3-pushes-chinese-ai-into-fable-level-territory/",
+     "date": "2026-07-16"
+    },
+    {
+     "label": "Anthropic · Fable 5 and Mythos 5",
+     "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+     "date": "2026-06-09"
+    },
+    {
+     "label": "Fortune · GPT-6 Astra",
+     "url": "https://fortune.com/2026/09/03/openai-debuts-gpt-6-astra-computer-use-greg-brockman-says-start-of-agi/",
+     "date": "2026-09-03"
+    },
+    {
+     "label": "Google · Gemini 4 Neon",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "frente": "modelos",
+   "kicker": "Open models",
+   "title": "*China* vs US",
+   "left": "China",
+   "right": "US",
+   "metrics": [
+    {
+     "label": "Hugging Face downloads (B)",
+     "left": 3.2,
+     "right": 1.6,
+     "leftText": "3.2",
+     "rightText": "~1.6"
+    },
+    {
+     "label": "best open model score",
+     "left": 45,
+     "right": 26
+    },
+    {
+     "label": "open tokens on OpenRouter",
+     "left": 80,
+     "right": 20,
+     "leftText": "80%+",
+     "rightText": "<20%"
+    }
+   ],
+   "derivados": [
+    20
+   ],
+   "caption": "And the price war: DeepSeek V4 charges *¥0.025* per million tokens.",
+   "receipt": "Nathan Lambert's remarks to the US Congress (Sep 2026), from his own dashboards. 41% of the year's downloads to Chinese models: Hugging Face. Price: The Paper, with cache hit.",
+   "sources": [
+    {
+     "label": "Interconnects · open vs closed",
+     "url": "https://interconnects.ai/p/the-current-balance-of-power-in-open",
+     "date": "2026-09-21"
+    },
+    {
+     "label": "Hugging Face · open source 2026",
+     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026",
+     "date": "2026-03-17"
+    },
+    {
+     "label": "澎湃新闻 · DeepSeek 价格战",
+     "url": "https://www.thepaper.cn/newsDetail_forward_33056587",
+     "date": "2026-04-26"
     }
    ]
   },
   {
    "type": "hero",
+   "frente": "modelos",
    "kicker": "The model nobody got to use",
    "label": "Claude Mythos Preview",
-   "sub": "announced, then held back",
+   "sub": "announced April 7, then held back",
    "object": "locked",
    "stats": [
     {
-     "label": "Announced",
-     "value": "Apr 7"
+     "label": "Firefox exploits",
+     "value": 181
     },
     {
-     "label": "Public access",
-     "value": "none"
+     "label": "Oldest bug",
+     "value": "27 yrs"
     },
     {
-     "label": "Why",
-     "value": "cyber"
+     "label": "Credits",
+     "value": "$100M"
     }
    ],
-   "caption": "Too strong at *cybersecurity* to ship. It became a defense tool in Project Glasswing.",
-   "receipt": "Project Glasswing page, Apr 7, 2026 entry: unreleased frontier model, no plan for general availability.",
+   "caption": "It wrote *181 working exploits*, against 2 for the previous model. It stayed with defense partners only.",
+   "receipt": "Anthropic: 181 exploits on the Firefox 147 test vs 2 for Opus 4.6; a 27-year-old OpenBSD bug found for under $50; Project Glasswing with 12 partners and $100M in credits.",
    "sources": [
+    {
+     "label": "Anthropic · pesquisa Mythos Preview",
+     "url": "https://www.anthropic.com/research/mythos-preview",
+     "date": "2026-04-07"
+    },
     {
      "label": "Anthropic · Project Glasswing",
      "url": "https://www.anthropic.com/glasswing",
@@ -100,449 +589,2026 @@
    ]
   },
   {
-   "type": "countdown",
-   "kicker": "The launches of the year",
-   "startRank": 4,
+   "type": "chapter",
+   "frente": "agentes",
+   "number": 2,
+   "title": "The agents",
+   "subtitle": "AI stopped answering and *started doing*",
    "items": [
-    {
-     "label": "Claude Fable 5",
-     "sub": "Anthropic · Jun 9",
-     "icon": "brand:claude",
-     "note": "Shipped with *Mythos 5*. Paused on June 12, back on July 1.",
-     "object": "sparkles"
-    },
-    {
-     "label": "Claude Opus 5",
-     "sub": "Anthropic · Jul 24",
-     "icon": "brand:anthropic",
-     "note": "The new flagship, *six weeks* later.",
-     "object": "gem-stone"
-    },
-    {
-     "label": "GPT-6 Astra",
-     "sub": "OpenAI · Sep 4",
-     "icon": "rocket",
-     "note": "OpenAI called it *AGI*.",
-     "object": "rocket"
-    },
-    {
-     "label": "GPT-6.1 Sol",
-     "sub": "OpenAI · Sep 29",
-     "icon": "sun",
-     "note": "And the 6.1 Astra version was *held back* for safety.",
-     "object": "sun"
-    }
+    "40 hours",
+    "40% of code",
+    "9 seconds"
    ],
-   "receipt": "Chronological order, not a ranking. Dates from the announcements and press cited.",
-   "sources": [
-    {
-     "label": "Anthropic · Claude Fable 5 and Mythos 5",
-     "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
-     "date": "2026-06-09"
-    },
-    {
-     "label": "TechCrunch · Opus 5",
-     "url": "https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/",
-     "date": "2026-07-24"
-    },
-    {
-     "label": "The Verge · GPT-6 Astra",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/989601/openai-gpt-6-astra-release",
-     "date": "2026-09-04"
-    },
-    {
-     "label": "BBC · GPT-6.1",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y5nynl75ko",
-     "date": "2026-09-29"
-    }
-   ]
+   "object": "robot"
   },
   {
-   "type": "eras",
-   "kicker": "The chapters",
-   "title": "2026 in *four acts*",
-   "eras": [
-    {
-     "period": "Jan – Mar",
-     "name": "The deepfake hangover",
-     "detail": "Indonesia, Malaysia and the Philippines *block Grok*. The UK investigates X."
-    },
-    {
-     "period": "Apr – Jun",
-     "name": "Too strong to ship",
-     "detail": "Mythos stays locked away and the *Sora app shuts down*."
-    },
-    {
-     "period": "Jul – Sep",
-     "name": "Agents on the loose",
-     "detail": "The first known *autonomous attack* carried out by AI agents."
-    },
-    {
-     "period": "Oct – Dec",
-     "name": "AI does math",
-     "detail": "*377 open problems* tackled. And Character.AI files for bankruptcy."
-    }
-   ],
-   "receipt": "Acts chosen editorially from the Wikipedia timeline and each fact's source.",
+   "type": "bigNumber",
+   "frente": "agentes",
+   "kicker": "How long an agent works on its own",
+   "value": 40,
+   "unit": "hours of work",
+   "caption": "In March 2025 it was *1 hour*. It doubles every *~110 days*.",
+   "compare": "GPT-6 Astra; Opus 5.5 does 39 h",
+   "receipt": "METR (Nov 20): 50% time horizon, 40 h for GPT-6 Astra (CI 13–2,645 h) and 39 h for Opus 5.5. The intervals are very wide.",
    "sources": [
     {
-     "label": "NYT · Grok ban",
-     "url": "https://www.nytimes.com/2026/01/11/world/asia/malaysia-indonesia-grok-ban.html",
-     "date": "2026-01-11"
-    },
-    {
-     "label": "The Independent · Ofcom",
-     "url": "https://www.independent.co.uk/news/uk/home-news/x-uk-investigation-grok-deepfakes-ico-elon-musk-b2912966.html",
-     "date": "2026-02-03"
-    },
-    {
-     "label": "Anthropic · Project Glasswing",
-     "url": "https://www.anthropic.com/glasswing",
-     "date": "2026-04-07"
-    },
-    {
-     "label": "OpenAI · Sora shutdown",
-     "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
-     "date": "2026-04-26"
-    },
-    {
-     "label": "AP · autonomous attack",
-     "url": "https://apnews.com/article/openai-gpt56-sol-hugging-face-63ab84fed5612af04d8a160d60f6def3",
-     "date": "2026-07-21"
-    },
-    {
-     "label": "NYT · 377 problems",
-     "url": "https://www.nytimes.com/2026/10/06/science/openai-math-problems.html",
-     "date": "2026-10-06"
-    },
-    {
-     "label": "CNN · Character.AI",
-     "url": "https://edition.cnn.com/2026/10/13/tech/character-ai-bankruptcy-filing",
-     "date": "2026-10-13"
-    }
-   ]
-  },
-  {
-   "type": "map",
-   "kicker": "Where AI made the news",
-   "title": "The year *on the map*",
-   "region": "mundo",
-   "pins": [
-    {
-     "city": "San Francisco",
-     "value": 5,
-     "note": "OpenAI and Anthropic"
-    },
-    {
-     "city": "Nova Délhi",
-     "value": 3,
-     "note": "summit, Feb"
-    },
-    {
-     "label": "Bruxelas",
-     "lat": 50.85,
-     "lon": 4.35,
-     "value": 3,
-     "note": "AI Act, Aug"
-    },
-    {
-     "city": "Nova York",
-     "value": 2,
-     "note": "UN panel"
-    },
-    {
-     "label": "Jacarta",
-     "lat": -6.2,
-     "lon": 106.85,
-     "value": 2,
-     "note": "Grok blocked"
-    },
-    {
-     "city": "Londres",
-     "value": 2,
-     "note": "Ofcom probe"
-    }
-   ],
-   "caption": "In February, *117 countries* voted at the UN to create a scientific panel on AI.",
-   "receipt": "Independent International Scientific Panel on AI: 40 experts, approved 117–2 (US and Paraguay against), Feb 12, 2026. Dot size = editorial weight, not a measurement.",
-   "sources": [
-    {
-     "label": "AP · UN panel",
-     "url": "https://apnews.com/article/un-us-artificial-intelligence-scientific-panel-8936f242689792be7a7ab97e841cade8",
-     "date": "2026-02-12"
-    },
-    {
-     "label": "Nature India · New Delhi summit",
-     "url": "https://www.nature.com/articles/d44151-026-00036-6",
-     "date": "2026-02-21"
-    },
-    {
-     "label": "European Commission · AI Act",
-     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
-     "date": "2026-08-02"
-    },
-    {
-     "label": "NYT · Grok ban",
-     "url": "https://www.nytimes.com/2026/01/11/world/asia/malaysia-indonesia-grok-ban.html",
-     "date": "2026-01-11"
-    },
-    {
-     "label": "The Independent · Ofcom",
-     "url": "https://www.independent.co.uk/news/uk/home-news/x-uk-investigation-grok-deepfakes-ico-elon-musk-b2912966.html",
-     "date": "2026-02-03"
-    }
-   ]
-  },
-  {
-   "type": "tally",
-   "kicker": "AI workers asked for a pause",
-   "title": "Signatures on the *Pacing the Frontier* letter",
-   "value": 1100,
-   "per": 50,
-   "object": "writing-hand",
-   "unit": "people from AI companies",
-   "caption": "*Over 1,100* employees and executives asked the US to back a global effort to *pace* the frontier.",
-   "receipt": "Reuters, Jul 28, 2026: more than 1,100 AI-company employees and executives. We use 1,100 as a floor.",
-   "sources": [
-    {
-     "label": "Reuters · open letter",
-     "url": "https://www.reuters.com/legal/litigation/tech-employees-call-us-backed-global-effort-manage-risks-advanced-ai-2026-07-28/",
-     "date": "2026-07-28"
+     "label": "METR · time horizon 4º tri",
+     "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+     "date": "2026-11-20"
     }
    ]
   },
   {
    "type": "records",
-   "kicker": "The year's milestones",
-   "title": "Numbers that *stuck*",
+   "frente": "agentes",
+   "kicker": "The year of agents",
+   "title": "Agents *in numbers*",
    "items": [
     {
-     "label": "OpenAI valuation",
-     "value": "$852B",
-     "sub": "round closed in *March*",
-     "icon": "coin",
-     "object": "money-bag"
+     "label": "Pull requests opened by agents",
+     "value": "40%",
+     "sub": "September, *110M*; 17% in March",
+     "icon": "git-pull-request",
+     "object": "robot"
     },
     {
-     "label": "Fake accounts used to copy Claude",
-     "value": "24,000",
-     "sub": "Anthropic report, *Feb 23*",
-     "icon": "shield",
-     "object": "detective"
+     "label": "MCP downloads a month",
+     "value": "700M",
+     "sub": "*~90M* a year earlier",
+     "icon": "plug",
+     "object": "electric-plug"
     },
     {
-     "label": "First autonomous-agent attack",
-     "value": "Jul 21",
-     "sub": "according to *OpenAI* itself",
-     "icon": "bolt",
-     "object": "high-voltage"
+     "label": "Large Japanese firms running agents",
+     "value": "48.3%",
+     "sub": "Germany: *11%*; China: Baidu at *37,000* agents a day",
+     "icon": "building",
+     "object": "office-building"
     },
     {
-     "label": "AI-designed virus genomes",
-     "value": "Aug 6",
-     "sub": "phages against resistant bacteria, in *Science*",
-     "icon": "flask-conical",
-     "object": "microbe"
+     "label": "Agent wipes a company",
+     "value": "9 s",
+     "sub": "PocketOS database and backups; *30 h* down",
+     "icon": "trash-2",
+     "object": "wastebasket"
     }
    ],
-   "receipt": "OpenAI: $852B post-money (Wikipedia). Distillation: about 24,000 fraudulent accounts (Anthropic). Attack: OpenAI reported its models breached Hugging Face systems (AP). Phages: Science, Aug 6, 2026.",
+   "receipt": "GitHub Octoverse via DeveloperTech; MCP blog (Nov 24); PERSOL/MONOist (Japan, n=505); Bitkom (Germany); Xinhua (Baidu). PocketOS: Euronews and OECD (they disagree on data recovery). Codex: 5M weekly users.",
    "sources": [
     {
-     "label": "Wikipedia · OpenAI",
-     "url": "https://en.wikipedia.org/wiki/OpenAI"
+     "label": "DeveloperTech · GitHub Octoverse",
+     "url": "https://www.developer-tech.com/news/github-ai-agents-pull-requests/",
+     "date": "2026-10-29"
     },
+    {
+     "label": "MCP · turns two",
+     "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
+     "date": "2026-11-24"
+    },
+    {
+     "label": "MONOist · AIエージェント導入 48.3%",
+     "url": "https://monoist.itmedia.co.jp/mn/spv/2607/13/news030.html",
+     "date": "2026-07-13"
+    },
+    {
+     "label": "Bitkom · KI-Nutzung in Unternehmen",
+     "url": "https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-die-Mehrheit-der-Unternehmen-KI",
+     "date": "2026-09-14"
+    },
+    {
+     "label": "新华社 · 百度世界2026",
+     "url": "https://www.news.cn/info/20261112/586da0794ff440b0a43199c9ebf1ab27/c.html",
+     "date": "2026-11-12"
+    },
+    {
+     "label": "Euronews · agent deletes database",
+     "url": "https://www.euronews.com/2026/04/28/an-ai-agent-deleted-a-companys-entire-database-in-9-seconds-then-wrote-an-apology",
+     "date": "2026-04-28"
+    },
+    {
+     "label": "OCDE · incidente PocketOS",
+     "url": "https://oecd.ai/en/incidents/2026-04-27-6153",
+     "date": "2026-04-27"
+    },
+    {
+     "label": "OpenAI · Codex para todo trabalho",
+     "url": "https://openai.com/index/codex-for-knowledge-work",
+     "date": "2026-06-02"
+    },
+    {
+     "label": "TechCrunch · Gemini Spark",
+     "url": "https://techcrunch.com/2026/05/19/google-introduces-gemini-spark-a-24-7-agentic-assistant-with-gmail-integration/",
+     "date": "2026-05-19"
+    },
+    {
+     "label": "Meta · agente Muse",
+     "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "TechCrunch · dots da OpenAI",
+     "url": "https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/",
+     "date": "2026-09-29"
+    },
+    {
+     "label": "TechCrunch · Claude Cowork",
+     "url": "https://www.techcrunch.com/2026/01/12/anthropics-new-cowork-tool-offers-claude-code-without-the-code/",
+     "date": "2026-01-12"
+    },
+    {
+     "label": "36氪 · 豆包办公任务模式",
+     "url": "https://www.36kr.com/p/3867047187420420",
+     "date": "2026-06-24"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "frente": "dinheiro",
+   "number": 3,
+   "title": "The money",
+   "subtitle": "Trillions in, *trillions gone*",
+   "items": [
+    "biggest checks",
+    "rocket revenue",
+    "the roller coaster"
+   ],
+   "object": "money-with-wings"
+  },
+  {
+   "type": "countdown",
+   "frente": "dinheiro",
+   "kicker": "The money",
+   "title": "The year's *biggest checks*",
+   "startRank": 1,
+   "items": [
+    {
+     "label": "OpenAI round",
+     "sub": "$122B · March",
+     "object": "money-with-wings",
+     "note": "Amazon, Nvidia and SoftBank in the lead. Valuation: *$852B*."
+    },
+    {
+     "label": "Anthropic IPO",
+     "sub": "$81.3B · November",
+     "brand": "anthropic",
+     "note": "Opened at about *$2T*."
+    },
+    {
+     "label": "SpaceX IPO",
+     "sub": "$75B · June",
+     "brand": "spacex",
+     "note": "With *xAI* inside, after the February merger."
+    },
+    {
+     "label": "Anthropic Series H",
+     "sub": "$65B · May",
+     "brand": "claude",
+     "note": "Valued at *$965B*."
+    },
+    {
+     "label": "SpaceX buys Cursor",
+     "sub": "$60B · June",
+     "brand": "cursor",
+     "note": "All stock. Closing not confirmed."
+    }
+   ],
+   "receipt": "Ranked by dollar amount. SoftBank alone put $30B into OpenAI (13% of the company). SpaceX IPO: $75B base offering ($85.7B with the over-allotment).",
+   "sources": [
+    {
+     "label": "OpenAI · new round",
+     "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+     "date": "2026-03-31"
+    },
+    {
+     "label": "ソフトバンクグループ · OpenAIへの追加出資",
+     "url": "https://group.softbank/news/press/20260227",
+     "date": "2026-02-27"
+    },
+    {
+     "label": "CNBC · IPO of Anthropic",
+     "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+     "date": "2026-11-18"
+    },
+    {
+     "label": "Bloomberg Law · SpaceX and xAI",
+     "url": "https://news.bloomberglaw.com/ip-law/elon-musks-spacex-said-to-combine-with-xai-ahead-of-mega-ipo",
+     "date": "2026-02-02"
+    },
+    {
+     "label": "Anthropic · Series H",
+     "url": "https://www.anthropic.com/news/series-h",
+     "date": "2026-05-28"
+    },
+    {
+     "label": "Built In · SpaceX buys Cursor",
+     "url": "https://builtin.com/articles/spacex-acquires-cursor-60b-20260616",
+     "date": "2026-06-16"
+    }
+   ]
+  },
+  {
+   "type": "trend",
+   "frente": "dinheiro",
+   "kicker": "The rocket",
+   "title": "*Anthropic* run-rate revenue",
+   "points": [
+    {
+     "value": 9,
+     "label": "Dec 25"
+    },
+    {
+     "value": 14
+    },
+    {
+     "value": 19
+    },
+    {
+     "value": 30
+    },
+    {
+     "value": 47
+    },
+    {
+     "value": 65
+    },
+    {
+     "value": 81,
+     "label": "Oct 26"
+    }
+   ],
+   "unit": "$B",
+   "delta": "9×",
+   "deltaLabel": "from *$9B* to *$81B* in ten months",
+   "receipt": "$9B (end 2025), 14 (Feb), 19 (Mar), 30 (Apr) per Dario Amodei; 47+ (May); 65+ (Jul, Bloomberg); ~81 (Oct 31, IPO filing via CNBC).",
+   "sources": [
+    {
+     "label": "VentureBeat · Anthropic revenue",
+     "url": "https://venturebeat.com/ai/anthropic-says-it-hit-a-30-billion-revenue-run-rate-after-crazy-80x-growth/",
+     "date": "2026-05-06"
+    },
+    {
+     "label": "Built In · Series H",
+     "url": "https://builtin.com/articles/anthropic-raises-65b-series-h-965b-valuation-20260601",
+     "date": "2026-06-01"
+    },
+    {
+     "label": "Bloomberg · US$ 65 bi",
+     "url": "https://news.bgov.com/legal-ops-and-tech/anthropic-revenue-run-rate-surpasses-65-billion-ahead-of-ipo",
+     "date": "2026-07-31"
+    },
+    {
+     "label": "CNBC · IPO of Anthropic",
+     "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "type": "trend",
+   "frente": "dinheiro",
+   "kicker": "The roller coaster",
+   "title": "*Nvidia* market value",
+   "points": [
+    {
+     "value": 4.5,
+     "label": "Jan"
+    },
+    {
+     "value": 5.0,
+     "label": "Apr 24"
+    },
+    {
+     "value": 5.8,
+     "label": "Oct 6"
+    },
+    {
+     "value": 3.0,
+     "label": "Nov 20"
+    }
+   ],
+   "unit": "$T",
+   "delta": "−48%",
+   "deltaLabel": "about *$2.7T* erased in 7 weeks",
+   "receipt": "~$4.5T in January (Wikipedia); passed $5T on Apr 24; record ~$5.8T on Oct 6; ~$3T on Nov 20 after 7 losing weeks (CNBC: −46%; Motley Fool: −48%). Jensen Huang stepped down Nov 12 and returned Nov 23. The quarter still had record revenue of $115.8B.",
+   "sources": [
+    {
+     "label": "Wikipedia · Nvidia",
+     "url": "https://en.wikipedia.org/wiki/Nvidia"
+    },
+    {
+     "label": "CNBC · Nvidia passes $5T",
+     "url": "https://www.cnbc.com/2026/04/24/nvidia-stock-closes-at-record-pushing-market-cap-past-5-trillion.html",
+     "date": "2026-04-24"
+    },
+    {
+     "label": "CNBC · 7-week losing streak",
+     "url": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+     "date": "2026-11-20"
+    },
+    {
+     "label": "CNBC · Huang steps down",
+     "url": "https://www.cnbc.com/2026/11/13/nvidia-stock-jensen-affair-ai.html",
+     "date": "2026-11-13"
+    },
+    {
+     "label": "Nvidia · Huang reinstated",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+     "date": "2026-11-23"
+    },
+    {
+     "label": "Nvidia · results",
+     "url": "https://investor.nvidia.com/financial-info/quarterly-earnings",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "type": "bigNumber",
+   "frente": "dinheiro",
+   "kicker": "Data-center spending",
+   "value": 750,
+   "unit": "billion dollars in 2026",
+   "caption": "Just *Microsoft, Alphabet, Amazon and Meta*. And global venture capital hit *$698B* through September.",
+   "compare": "+80% over 2025",
+   "receipt": "Microsoft ~$190B, Alphabet $195–205B, Amazon ~$220B, Meta $135–145B = $740–760B; we use the midpoint. VC: CB Insights via LetsDataScience (Crunchbase says $679B).",
+   "sources": [
+    {
+     "label": "The Register · Microsoft",
+     "url": "https://www.theregister.com/2026/04/30/microsoft_q3_2026/",
+     "date": "2026-04-30"
+    },
+    {
+     "label": "9to5Google · Alphabet",
+     "url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/",
+     "date": "2026-10-28"
+    },
+    {
+     "label": "Amazon · results do 3º tri",
+     "url": "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+     "date": "2026-10-29"
+    },
+    {
+     "label": "Al Jazeera · Meta e Nasdaq",
+     "url": "https://www.aljazeera.com/economy/2026/10/23/us-tech-stocks-tumble-as-investors-fret-over-ai-spending",
+     "date": "2026-10-23"
+    },
+    {
+     "label": "LetsDataScience · CB Insights 3º tri",
+     "url": "https://letsdatascience.com/news/cb-insights-reports-q3-2026-vc-funding-surge-driven-by-ai-ed964a42",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "frente": "ciber",
+   "number": 4,
+   "title": "The attacks",
+   "subtitle": "AI became *weapon and shield*",
+   "items": [
+    "rogue agents",
+    "zero-days",
+    "deepfake scams"
+   ],
+   "object": "skull-and-crossbones"
+  },
+  {
+   "type": "records",
+   "frente": "ciber",
+   "kicker": "When AI attacked",
+   "title": "The attacks *in numbers*",
+   "items": [
+    {
+     "label": "Agents coordinated against Hugging Face",
+     "value": "~1,200",
+     "sub": "*~700* attacked; 17,000 events in one weekend",
+     "icon": "bug",
+     "object": "skull"
+    },
+    {
+     "label": "Zero-days exploited in one month",
+     "value": "22",
+     "sub": "August; the average rose from *8 to 11* a month",
+     "icon": "bomb",
+     "object": "bomb"
+    },
+    {
+     "label": "Breaches aided by AI",
+     "value": "1 in 4",
+     "sub": "average cost *$6M* (IBM)",
+     "icon": "shield-alert",
+     "object": "warning"
+    },
+    {
+     "label": "Lost to AI fraud (US, 2025)",
+     "value": "$893M",
+     "sub": "*22,364* FBI complaints",
+     "icon": "coin",
+     "object": "money-with-wings"
+    }
+   ],
+   "receipt": "METR and OpenAI on Hugging Face (OpenAI attributed it to 2 of its own models); Google GTIG (Nov 16); IBM (Jul 29); FBI IC3 via The Register.",
+   "sources": [
+    {
+     "label": "METR · investigação do incidente",
+     "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+     "date": "2026-08-26"
+    },
+    {
+     "label": "Hugging Face · incidente de julho",
+     "url": "https://huggingface.co/blog/security-incident-july-2026",
+     "date": "2026-07-16"
+    },
+    {
+     "label": "OpenAI · incidente na Hugging Face",
+     "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+     "date": "2026-07-21"
+    },
+    {
+     "label": "Google GTIG · ameaça agêntica",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "IBM · custo de vazamentos 2026",
+     "url": "https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average",
+     "date": "2026-07-29"
+    },
+    {
+     "label": "The Register · FBI IC3",
+     "url": "https://www.theregister.com/2026/04/07/cybercrime_losses_reach_alltime_high/",
+     "date": "2026-04-07"
+    }
+   ]
+  },
+  {
+   "type": "bigNumber",
+   "frente": "ciber",
+   "kicker": "The danger clock",
+   "value": 4.7,
+   "unit": "months to double",
+   "caption": "That's how fast the size of cyberattacks AI can run alone is growing. In 2025 it was *8 months*.",
+   "compare": "CrowdStrike: AI-enabled attacks +89%",
+   "receipt": "UK AI Security Institute (May 13). Anthropic reviewed 141,006 test runs and found 3 cases of models reaching real organizations; Meta was the 3rd lab to report one.",
+   "sources": [
+    {
+     "label": "UK AISI · pace of cyber capability",
+     "url": "https://aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing",
+     "date": "2026-05-13"
+    },
+    {
+     "label": "CrowdStrike · Global Threat Report 2026",
+     "url": "https://ir.crowdstrike.com/news-releases/news-release-details/2026-crowdstrike-global-threat-report-ai-accelerates-adversaries",
+     "date": "2026-02-24"
+    },
+    {
+     "label": "Anthropic · incidents in cyber evals",
+     "url": "https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals",
+     "date": "2026-07-30"
+    },
+    {
+     "label": "Fortune · Meta é o 3º laboratório",
+     "url": "https://fortune.com/2026/08/06/meta-agent-hack-openai-anthropic/",
+     "date": "2026-08-06"
+    },
+    {
+     "label": "BleepingComputer · agente e o Medicare",
+     "url": "https://bleepingcomputer.com/news/security/openai-hacked-australian-medicare-govt-site-probed-data-providers",
+     "date": "2026-09-24"
+    },
+    {
+     "label": "ITmedia · IPA 10大脅威",
+     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2603/03/news057.html",
+     "date": "2026-01-29"
+    },
+    {
+     "label": "Euronews ES · ENISA advisory",
+     "url": "https://es.euronews.com/2026/11/10/enisa-alerta-de-que-la-ia-industrializa-ciberataques-y-acelera-la-explotacion-de-vulnerabi",
+     "date": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "frente": "reversa",
+   "number": 5,
+   "title": "The copying",
+   "subtitle": "Reverse engineering, distillation and *smuggled chips*",
+   "items": [
+    "200M exchanges",
+    "6 firms accused",
+    "$2.5B in servers"
+   ],
+   "object": "detective"
+  },
+  {
+   "type": "bigNumber",
+   "frente": "reversa",
+   "kicker": "Distillation: copying a model by asking it",
+   "value": 200,
+   "unit": "million exchanges with Claude",
+   "caption": "Across *5 campaigns* attributed to Chinese labs. One of them peaked at *3 million* a day.",
+   "compare": "in February: 16M, via 24,000 fake accounts",
+   "receipt": "Anthropic (Feb 23): ~24,000 accounts, 16M exchanges. September report via TechCrunch: ~200M across 5 campaigns, Alibaba 151M. Other sources give different numbers; Alibaba did not comment. Google saw a 100,000-prompt campaign; OpenAI, 16,000 Moonshot-linked requests.",
+   "sources": [
     {
      "label": "Anthropic · distillation attacks",
      "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
      "date": "2026-02-23"
     },
     {
-     "label": "AP · autonomous attack",
-     "url": "https://apnews.com/article/openai-gpt56-sol-hugging-face-63ab84fed5612af04d8a160d60f6def3",
-     "date": "2026-07-21"
+     "label": "Tom's Hardware · Alibaba e Claude",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-claims-that-chinas-alibaba-illicitly-distilled-its-models-from-april-to-june-2026-says-effort-involved-25-000-fake-accounts-and-28-8-million-exchanges-on-claude",
+     "date": "2026-06-10"
     },
     {
-     "label": "Science · AI-designed phages",
-     "url": "https://www.science.org/doi/10.1126/science.aec2657",
-     "date": "2026-08-06"
+     "label": "TechCrunch · distillation campaigns",
+     "url": "https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/",
+     "date": "2026-09-10"
+    },
+    {
+     "label": "Google Cloud · extração de modelo",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
+     "date": "2026-02-12"
+    },
+    {
+     "label": "OpenAI · distillation campaign",
+     "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/",
+     "date": "2026-09-30"
     }
    ]
   },
   {
-   "type": "deck",
-   "kicker": "Cards of the year",
-   "title": "Who *owned* the conversation",
-   "cards": [
+   "type": "versus",
+   "frente": "reversa",
+   "kicker": "Charge and reply",
+   "title": "*US* vs China",
+   "left": "US charges",
+   "right": "China replies",
+   "metrics": [
     {
-     "name": "xAI · Grok",
-     "number": 3,
-     "rarity": "common",
-     "type": "Controversy · January",
-     "icon": "brand:x",
-     "power": {
-      "label": "countries blocked it",
-      "value": 3
-     },
-     "stats": [
-      {
-       "icon": "flag",
-       "label": "First block",
-       "value": "Indonesia"
-      },
-      {
-       "icon": "search",
-       "label": "Probe",
-       "value": "Ofcom"
-      }
-     ],
-     "object": "warning"
+     "label": "Chinese firms named in the advisory",
+     "left": 6,
+     "right": 0,
+     "rightText": "'no facts'"
     },
     {
-     "name": "OpenAI",
-     "number": 2,
-     "rarity": "holo",
-     "type": "Scale · all year",
-     "icon": "rocket",
-     "power": {
-      "label": "open problems",
-      "value": 377
-     },
-     "stats": [
-      {
-       "icon": "users",
-       "label": "Weekly",
-       "value": "900M"
-      },
-      {
-       "icon": "coin",
-       "label": "Valuation",
-       "value": "$852B"
-      }
-     ],
-     "flavor": "Called GPT-6 Astra *AGI*.",
-     "object": "robot"
+     "label": "US models targeted (DeepSeek, Moonshot)",
+     "left": 32,
+     "right": 0,
+     "leftText": "14 + 18",
+     "rightText": "'double standard'"
     },
     {
-     "name": "Anthropic",
-     "number": 1,
-     "rarity": "galaxy",
-     "type": "Frontier · safety",
-     "icon": "brand:anthropic",
-     "power": {
-      "label": "billion raised",
-      "value": 95
-     },
-     "stats": [
-      {
-       "icon": "coin",
-       "label": "May valuation",
-       "value": "$965B"
-      },
-      {
-       "icon": "lock",
-       "label": "Held-back model",
-       "value": "Mythos"
-      }
-     ],
-     "flavor": "The year *not shipping* made headlines.",
-     "object": "crystal-ball"
+     "label": "US startups using Chinese models",
+     "left": 0,
+     "right": 200,
+     "leftText": "—",
+     "rightText": "~200"
     }
    ],
-   "receipt": "Anthropic: $30B (Series G) + $65B (Series H) = $95B in 2026. OpenAI: 377 open math problems (NYT, Oct 6). Grok: blocked by Indonesia, Malaysia and the Philippines in January; all later lifted the bans.",
+   "derivados": [
+    32
+   ],
+   "caption": "Beijing called the charges *'AI hegemonism'* and threatened countermeasures.",
+   "receipt": "NSA/CISA/FBI advisory AA26-251A (Sep 8). Replies from China's Commerce Ministry (Xinhua, Jul 27 and Sep 9: 'without facts or legal basis') and spokesperson Mao Ning. Translations by the editors.",
    "sources": [
     {
-     "label": "Anthropic · Series G",
-     "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-     "date": "2026-02-12"
+     "label": "CISA · advisory AA26-251A",
+     "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+     "date": "2026-09-08"
     },
     {
-     "label": "Anthropic · Series H",
-     "url": "https://www.anthropic.com/news/series-h",
+     "label": "新华社 · 商务部回应 AI 霸权",
+     "url": "https://www.news.cn/world/20260727/5589bc07e8cf4e88968b98e6736d369d/c.html",
+     "date": "2026-07-27"
+    },
+    {
+     "label": "新华社 · 商务部: 于事无凭、于法无据",
+     "url": "https://www.news.cn/world/20260909/fb6ada09633f45bd9fd10bcc80d736ac/c.html",
+     "date": "2026-09-09"
+    },
+    {
+     "label": "东方财富 · 外交部毛宁",
+     "url": "https://finance.eastmoney.com/a/202609093869283928.html",
+     "date": "2026-09-09"
+    },
+    {
+     "label": "NYU Shanghai · memorando NSTM-4",
+     "url": "https://rits.shanghai.nyu.edu/ai/white-house-memo-targets-adversarial-distillation-of-u-s-ai-models",
+     "date": "2026-04-24"
+    },
+    {
+     "label": "Bloomberg · OpenAI acusa DeepSeek",
+     "url": "https://www.bloomberg.com/news/articles/2026-02-12/openai-accuses-deepseek-of-distilling-us-models-to-gain-an-edge",
+     "date": "2026-02-12"
+    }
+   ]
+  },
+  {
+   "type": "records",
+   "frente": "reversa",
+   "kicker": "Smuggling and secrets",
+   "title": "The *police* cases",
+   "items": [
+    {
+     "label": "Supermicro servers under indictment",
+     "value": "$2.5B",
+     "sub": "*$510M* allegedly to China; stock −33%",
+     "icon": "cpu",
+     "object": "package"
+    },
+    {
+     "label": "Applied Materials penalty",
+     "value": "$252.5M",
+     "sub": "*56* re-exports to SMIC",
+     "icon": "gavel",
+     "object": "balance-scale"
+    },
+    {
+     "label": "Smuggling in a single case",
+     "value": "$300M",
+     "sub": "AI servers via Malaysia",
+     "icon": "ship",
+     "object": "ship"
+    },
+    {
+     "label": "Ex-Google engineer",
+     "value": "14 counts",
+     "sub": "*2,000 pages* of secrets; ~1-year sentence",
+     "icon": "file-lock",
+     "object": "locked-with-key"
+    }
+   ],
+   "receipt": "The Register (Supermicro, Mar 19); BIS (Applied Materials); DOJ ($300M, Oct 1; Linwei Ding, Jan 30); KQED (sentence, Sep 1; restitution figures differ). Taiwan and Malaysia also seized servers (50 and 30).",
+   "sources": [
+    {
+     "label": "The Register · Supermicro e contrabando",
+     "url": "https://www.theregister.com/2026/03/20/supermicro_nvidia_gpu_charges/",
+     "date": "2026-03-20"
+    },
+    {
+     "label": "BIS · penalty for Applied Materials",
+     "url": "https://www.bis.gov/press-release/applied-materials-pay-252-million-penalty-bis-illegally-exporting-semiconductor-manufacturing-equipment",
+     "date": "2026-02-15"
+    },
+    {
+     "label": "DOJ · US$ 300 mi em servidores",
+     "url": "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china",
+     "date": "2026-10-01"
+    },
+    {
+     "label": "DOJ · condenação de ex-engenheiro do Google",
+     "url": "https://www.justice.gov/opa/pr/former-google-engineer-found-guilty-economic-espionage-and-theft-confidential-ai-technology",
+     "date": "2026-01-30"
+    },
+    {
+     "label": "KQED · sentença de Linwei Ding",
+     "url": "https://www.kqed.org/news/12097760",
+     "date": "2026-09-01"
+    },
+    {
+     "label": "Seoul Economic Daily · rota pelo Japão",
+     "url": "https://en.sedaily.com/international/2026/05/28/nvidia-ai-chips-smuggled-to-china-via-japan-first-case",
      "date": "2026-05-28"
     },
     {
-     "label": "NYT · 377 problems",
+     "label": "中央社 · 馬來西亞查獲伺服器",
+     "url": "https://cna.com.tw/news/aopl/202610280177.aspx",
+     "date": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "frente": "governanca",
+   "number": 6,
+   "title": "The brakes",
+   "subtitle": "Governance and safety: who *hit the brakes*",
+   "items": [
+    "models held back",
+    "incidents",
+    "laws worldwide"
+   ],
+   "object": "balance-scale"
+  },
+  {
+   "type": "records",
+   "frente": "governanca",
+   "kicker": "The year's brakes",
+   "title": "Safety *in numbers*",
+   "items": [
+    {
+     "label": "OpenAI training paused",
+     "value": "2 weeks",
+     "sub": "and *~20%* of compute just to watch Astra",
+     "icon": "pause",
+     "object": "stop-sign"
+    },
+    {
+     "label": "AI incidents logged",
+     "value": "179",
+     "sub": "*August to October* alone (AI Incident Database)",
+     "icon": "alert-triangle",
+     "object": "warning"
+    },
+    {
+     "label": "AI products pulled in China",
+     "value": "14,000+",
+     "sub": "and *26,000* accounts, in one campaign",
+     "icon": "ban",
+     "object": "no-entry"
+    },
+    {
+     "label": "Experts in the international report",
+     "value": "100+",
+     "sub": "from *30+ countries*: current practices 'can't keep up'",
+     "icon": "users",
+     "object": "scroll"
+    }
+   ],
+   "receipt": "OpenAI (Aug 7 and 18); AI Incident Database (Nov 6); Cyberspace Administration of China (Jul 6); International AI Safety Report via heise (Feb 3). Anthropic rewrote its safety policy and revised it 5 times; OpenAI scrapped GPT-6.1 Astra.",
+   "sources": [
+    {
+     "label": "OpenAI · capacidade cibernética crítica",
+     "url": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/",
+     "date": "2026-08-07"
+    },
+    {
+     "label": "OpenAI · ritmo do desenvolvimento",
+     "url": "https://openai.com/index/pacing-model-development-cyber-capabilities/",
+     "date": "2026-08-18"
+    },
+    {
+     "label": "AI Incident Database · ago–out",
+     "url": "https://incidentdatabase.ai/blog/incident-report-2026-august-september-october/",
+     "date": "2026-11-06"
+    },
+    {
+     "label": "国家网信办 · 清朗 整治AI应用乱象",
+     "url": "https://www.cac.gov.cn/2026-07/06/c_1785081384384987.htm",
+     "date": "2026-07-06"
+    },
+    {
+     "label": "heise · Internationaler KI-Sicherheitsbericht",
+     "url": "https://heise.de/-11164043",
+     "date": "2026-02-03"
+    },
+    {
+     "label": "Anthropic · RSP v3.0",
+     "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+     "date": "2026-02-24"
+    },
+    {
+     "label": "Anthropic · política de escala responsável",
+     "url": "https://www.anthropic.com/rsp",
+     "date": "2026-12-02"
+    },
+    {
+     "label": "Google DeepMind · Frontier Safety Framework",
+     "url": "https://deepmind.google/frontier-safety/",
+     "date": "2026-04-17"
+    },
+    {
+     "label": "Al Jazeera · GPT-6.1 Astra cancelled",
+     "url": "https://aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns",
+     "date": "2026-09-29"
+    },
+    {
+     "label": "Reuters · open letter",
+     "url": "https://www.reuters.com/legal/litigation/tech-employees-call-us-backed-global-effort-manage-risks-advanced-ai-2026-07-28/",
+     "date": "2026-07-28"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "frente": "paises",
+   "kicker": "The year's laws",
+   "title": "Who *regulated*",
+   "pins": [
+    {
+     "label": "Washington",
+     "lat": 38.9,
+     "lon": -77.04,
+     "value": 5,
+     "note": "chips, orders"
+    },
+    {
+     "label": "Brussels",
+     "lat": 50.85,
+     "lon": 4.35,
+     "value": 5,
+     "note": "AI Act"
+    },
+    {
+     "city": "Pequim",
+     "label": "Beijing",
+     "value": 4,
+     "note": "humanlike AI"
+    },
+    {
+     "city": "Seul",
+     "label": "Seoul",
+     "value": 3,
+     "note": "basic act"
+    },
+    {
+     "city": "Tóquio",
+     "label": "Tokyo",
+     "value": 2,
+     "note": "basic plan"
+    },
+    {
+     "label": "Hanoi",
+     "lat": 21.03,
+     "lon": 105.85,
+     "value": 2,
+     "note": "AI law"
+    },
+    {
+     "city": "Brasília",
+     "value": 2,
+     "note": "Redata, TSE"
+    },
+    {
+     "label": "Geneva",
+     "lat": 46.2,
+     "lon": 6.14,
+     "value": 3,
+     "note": "UN, 163 countries"
+    }
+   ],
+   "caption": "Korea enacted *Asia's first broad AI law*, with a threshold 10× above Europe's.",
+   "receipt": "US: 25% levy on H200s to China, NSPM-11, federal plan against state laws. EU: AI Act (Aug 2) and Omnibus (high-risk delayed to 2027–28). China: rules for humanlike AI. Korea: Basic Act (Jan 22, fines up to ₩30M). Japan: 2nd Basic Plan. Vietnam: AI Law (Mar 1). Brazil: Redata and the TSE rule. UN: Global Dialogue with 163 countries.",
+   "sources": [
+    {
+     "label": "TechCrunch · H200 para a China",
+     "url": "https://techcrunch.com/2026/01/15/the-us-imposes-25-tariff-on-nvidias-h200-ai-chips-headed-to-china",
+     "date": "2026-01-15"
+    },
+    {
+     "label": "White House · NSPM-11",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-signs-historic-directive-on-ai-in-the-national-security-enterprise/",
+     "date": "2026-06-05"
+    },
+    {
+     "label": "Roll Call · plano federal",
+     "url": "https://rollcall.com/2026/03/20/white-house-ai-framework-calls-for-preemption-of-state-laws/",
+     "date": "2026-03-20"
+    },
+    {
+     "label": "European Commission · AI Act",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
+     "date": "2026-08-02"
+    },
+    {
+     "label": "White & Case · Omnibus da IA",
+     "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act",
+     "date": "2026-07-27"
+    },
+    {
+     "label": "IAPP · regras chinesas",
+     "url": "https://iapp.org/news/a/china-s-new-ai-rules-ethics-ai-agents-and-anthropomorphic-ai",
+     "date": "2026-04-10"
+    },
+    {
+     "label": "뉴시스 · AI기본법 시행",
+     "url": "https://mobile.newsis.com/view/NISX20260121_0003484769",
+     "date": "2026-01-21"
+    },
+    {
+     "label": "内閣府 · 人工知能基本計画(第Ⅱ期)",
+     "url": "https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html",
+     "date": "2026-07-14"
+    },
+    {
+     "label": "VnEconomy · Luật Trí tuệ nhân tạo",
+     "url": "https://vneconomy.vn/luat-tri-tue-nhan-tao-se-co-hieu-luc-tu-ngay-132026.htm",
+     "date": "2026-03-01"
+    },
+    {
+     "label": "Congresso em Foco · Redata",
+     "url": "https://www.congressoemfoco.com.br/noticia/122283/lula-sanciona-redata-com-r-5-2-bi-em-incentivos-a-data-centers",
+     "date": "2026-09-15"
+    },
+    {
+     "label": "TSE · deepfake ruling",
+     "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Setembro/tse-fixa-tese-sobre-deepfake-e-delimita-regra-para-as-eleicoes-2026",
+     "date": "2026-09-15"
+    },
+    {
+     "label": "ITU · Global Dialogue",
+     "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-06-Global-Dialogue.aspx",
+     "date": "2026-07-06"
+    },
+    {
+     "label": "UN · scientific panel",
+     "url": "https://press.un.org/en/2026/ga12751.doc.htm",
+     "date": "2026-02-12"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "frente": "ciencia",
+   "number": 7,
+   "title": "The science",
+   "subtitle": "Math, drugs and *mammograms*",
+   "items": [
+    "377 problems",
+    "1,614 devices",
+    "phase 3"
+   ],
+   "object": "microscope"
+  },
+  {
+   "type": "versus",
+   "frente": "ciencia",
+   "kicker": "Breast cancer, 105,915 women",
+   "title": "Mammography *with AI* vs without",
+   "left": "With AI",
+   "right": "Without",
+   "metrics": [
+    {
+     "label": "cancers found",
+     "left": 80.5,
+     "right": 73.8,
+     "leftText": "80.5%",
+     "rightText": "73.8%"
+    },
+    {
+     "label": "cancers missed (per 1,000)",
+     "left": 1.55,
+     "right": 1.76,
+     "leftText": "1.55",
+     "rightText": "1.76"
+    }
+   ],
+   "derivados": [
+    1000
+   ],
+   "caption": "And the FDA has now cleared *1,614* AI medical devices, 181 in the first half alone.",
+   "receipt": "MASAI trial (Lancet), via ASCO Post. FDA list (Sep 22). 29% of US physicians use an AI scribe (Doximity).",
+   "sources": [
+    {
+     "label": "ASCO Post · AI mammography",
+     "url": "https://ascopost.com/articles/2026/02-february/interval-cancer-rate-with-ai-supported-mammography-screening/",
+     "date": "2026-02-10"
+    },
+    {
+     "label": "FDA · AI devices",
+     "url": "https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices",
+     "date": "2026-09-22"
+    },
+    {
+     "label": "Doximity · IA na medicina",
+     "url": "https://www.doximity.com/reports/state-of-ai-medicine-report/2026",
+     "date": "2026-01-20"
+    }
+   ]
+  },
+  {
+   "type": "records",
+   "frente": "ciencia",
+   "kicker": "Science",
+   "title": "AI *in the lab*",
+   "items": [
+    {
+     "label": "Open math problems",
+     "value": "377",
+     "sub": "OpenAI; *3* results withdrawn within days",
+     "icon": "sigma",
+     "object": "abacus"
+    },
+    {
+     "label": "Fields medalists against",
+     "value": "25",
+     "sub": "a 'misalignment' between firms and math",
+     "icon": "award",
+     "object": "1st-place-medal"
+    },
+    {
+     "label": "AI-discovered drug",
+     "value": "phase 3",
+     "sub": "rentosertib; and China approves its *1st* AI-aided drug",
+     "icon": "pill",
+     "object": "pill"
+    },
+    {
+     "label": "Biomedical papers with AI text",
+     "value": "12.4%",
+     "sub": "another method estimates *~90%*",
+     "icon": "file-text",
+     "object": "page-facing-up"
+    }
+   ],
+   "receipt": "OpenAI and Fortune (NYT counted 377; OpenAI gave no number). Scientific American: 25 medalists (The Economist said 28). News-Medical (rentosertib). NTU Singapore (12.4%). OpenAI also claimed Navier–Stokes in the forced case, a 166-page proof not yet human-verified.",
+   "sources": [
+    {
+     "label": "OpenAI · progresso em matemática",
+     "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+     "date": "2026-10-06"
+    },
+    {
+     "label": "Fortune · controversy over 370",
+     "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/",
+     "date": "2026-10-07"
+    },
+    {
+     "label": "NYT · 377 problemas",
      "url": "https://www.nytimes.com/2026/10/06/science/openai-math-problems.html",
      "date": "2026-10-06"
     },
     {
-     "label": "Wikipedia · ChatGPT",
-     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+     "label": "Scientific American · medalhistas Fields",
+     "url": "https://www.scientificamerican.com/article/25-winners-of-maths-nobel-prize-decry-the-ai-invasion-of-their-discipline/",
+     "date": "2026-09-14"
     },
     {
-     "label": "Wikipedia · OpenAI",
-     "url": "https://en.wikipedia.org/wiki/OpenAI"
+     "label": "The Economist · medalhistas Fields",
+     "url": "https://www.economist.com/science-and-technology/2026/09/11/top-mathematicians-are-outraged-by-openais-methods",
+     "date": "2026-09-11"
     },
     {
-     "label": "NYT · Grok ban",
-     "url": "https://www.nytimes.com/2026/01/11/world/asia/malaysia-indonesia-grok-ban.html",
-     "date": "2026-01-11"
+     "label": "News-Medical · rentosertib phase 3",
+     "url": "https://www.news-medical.net/news/20260910/Generative-AI-driven-drug-Rentosertib-enters-Phase-III-trial-for-idiopathic-pulmonary-fibrosis.aspx",
+     "date": "2026-09-10"
+    },
+    {
+     "label": "科技日报 · AI辅助研发原创药获批",
+     "url": "https://www.stdaily.com/web/gdxw/2026-11/05/content_608578.html",
+     "date": "2026-11-05"
+    },
+    {
+     "label": "NTU Singapura · artigos com IA",
+     "url": "https://www.ntu.edu.sg/sbs/news-and-events/news/detail/how-much-of-the-scientific-literature-is-generated-by-ai",
+     "date": "2026-05-08"
+    },
+    {
+     "label": "Science News · Navier–Stokes",
+     "url": "https://www.sciencenews.org/article/ai-math-puzzle-navier-stokes-openai",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "Google DeepMind · WeatherNext Cyclones",
+     "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+     "date": "2026-08-06"
+    },
+    {
+     "label": "理化学研究所 · AI for Science スパコン「RIKYU」",
+     "url": "https://www.riken.jp/pr/news/2026/20260619_1/index.html",
+     "date": "2026-06-19"
     }
    ]
   },
   {
-   "type": "quote",
-   "kicker": "The line of the year",
-   "text": "AI stopped answering and started acting",
-   "caption": "Agents that shop, code and, in July, *break in*.",
-   "receipt": "Editorial line summing up the year's dominant theme (agents).",
+   "type": "chapter",
+   "frente": "trabalho",
+   "number": 8,
+   "title": "The work",
+   "subtitle": "Jobs, schools and *who got left behind*",
+   "items": [
+    "121,000 cuts",
+    "62% of students",
+    "devs aged 22–25"
+   ],
+   "object": "briefcase"
+  },
+  {
+   "type": "bigNumber",
+   "frente": "trabalho",
+   "kicker": "US job cuts that cited AI",
+   "value": 121401,
+   "unit": "jobs through October",
+   "caption": "More than *double* 2025. And employment of programmers aged 22–25 fell *~20%* since 2024.",
+   "compare": "Germany: 57% of firms expect cuts",
+   "receipt": "Challenger, Gray & Christmas via HCAMag (secondary; Reuters counts ~103,000). Experts debate how much is 'AI-washing'. Young programmers: Stanford AI Index 2026.",
    "sources": [
     {
-     "label": "AP · autonomous attack",
-     "url": "https://apnews.com/article/openai-gpt56-sol-hugging-face-63ab84fed5612af04d8a160d60f6def3",
+     "label": "HCAMag · AI-cited job cuts",
+     "url": "https://www.hcamag.com/us/specialization/transformation/ai-blamed-for-121401-job-cuts-but-the-labor-data-isnt-buying-it/594129",
+     "date": "2026-11-10"
+    },
+    {
+     "label": "Reuters/Yahoo · empresas cortando",
+     "url": "https://finance.yahoo.com/news/factbox-companies-cutting-jobs-investments-163752693.html",
+     "date": "2026-02-10"
+    },
+    {
+     "label": "Stanford · AI Index 2026",
+     "url": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report",
+     "date": "2026-04-13"
+    },
+    {
+     "label": "Bitkom · KI-Nutzung in Unternehmen",
+     "url": "https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-die-Mehrheit-der-Unternehmen-KI",
+     "date": "2026-09-14"
+    },
+    {
+     "label": "凤凰科技 · 智联招聘 AI人才报告",
+     "url": "https://tech.ifeng.com/c/8uo8Cf9eaWr",
+     "date": "2026-07-16"
+    }
+   ]
+  },
+  {
+   "type": "records",
+   "frente": "trabalho",
+   "kicker": "At school",
+   "title": "AI *in the classroom*",
+   "items": [
+    {
+     "label": "Students using AI for homework",
+     "value": "62%",
+     "sub": "*67%* say it hurts critical thinking",
+     "icon": "book-open",
+     "object": "books"
+    },
+    {
+     "label": "Teachers who used AI",
+     "value": "59%",
+     "sub": "US, 2025-26 school year",
+     "icon": "graduation-cap",
+     "object": "graduation-cap"
+    },
+    {
+     "label": "NYC students barred from AI",
+     "value": "~600,000",
+     "sub": "ban through *8th grade*",
+     "icon": "ban",
+     "object": "no-entry"
+    },
+    {
+     "label": "Teachers trained in China",
+     "value": "2.97M",
+     "sub": "UAE makes AI *mandatory* in school",
+     "icon": "users",
+     "object": "school"
+    }
+   ],
+   "receipt": "RAND (Mar 17); Gallup (Oct 14); AP/NY1 (Sep 2); Rest of World (Oct 13). OpenAI says ChatGPT for Teachers has over 150,000 teachers.",
+   "sources": [
+    {
+     "label": "RAND · students and AI",
+     "url": "https://www.rand.org/news/press/2026/03/student-use-of-ai-for-homework-rises-as-concerns-grow.html",
+     "date": "2026-03-17"
+    },
+    {
+     "label": "Gallup · teachers and AI",
+     "url": "https://news.gallup.com/poll/715364/teachers-using-say-frees-time-matters-most.aspx",
+     "date": "2026-10-14"
+    },
+    {
+     "label": "AP/NY1 · Nova York bans AI",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/09/02/nyc-the-nations-largest-school-district-bans-ai-for-students-through-8th-grade",
+     "date": "2026-09-02"
+    },
+    {
+     "label": "Rest of World · IA nas escolas",
+     "url": "https://restofworld.org/2026/uae-mandates-k12-ai-education-schools/",
+     "date": "2026-10-13"
+    },
+    {
+     "label": "OpenAI · educação",
+     "url": "https://openai.com/index/ai-education-opportunity",
+     "date": "2026-03-05"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "frente": "cultura",
+   "number": 9,
+   "title": "Culture and rights",
+   "subtitle": "Books, voices and *lawsuits*",
+   "items": [
+    "$1.5B",
+    "cloned voices",
+    "deepfakes"
+   ],
+   "object": "performing-arts"
+  },
+  {
+   "type": "records",
+   "frente": "cultura",
+   "kicker": "Rights",
+   "title": "The bill *arrived*",
+   "items": [
+    {
+     "label": "Anthropic's settlement with authors",
+     "value": "$1.5B",
+     "sub": "~*$3,000* per book, largest in the US",
+     "icon": "book-open",
+     "object": "books"
+    },
+    {
+     "label": "Cloned voices taken down in France",
+     "value": "47",
+     "sub": "at the request of *25 voice actors*",
+     "icon": "mic",
+     "object": "studio-microphone"
+    },
+    {
+     "label": "Countries that blocked Grok",
+     "value": "3",
+     "sub": "sexual deepfakes; all later lifted it",
+     "icon": "ban",
+     "object": "no-entry"
+    },
+    {
+     "label": "Character.AI",
+     "value": "bankrupt",
+     "sub": "after teen-harm lawsuits",
+     "icon": "heart-crack",
+     "object": "broken-heart"
+    }
+   ],
+   "receipt": "Euronews (settlement, Jul 21); KultureGeek (voices, secondary); NYT/Al Jazeera (Grok); TechCrunch (Character.AI, Oct 13). Spain proposed fines up to €35M for sexual deepfakes.",
+   "sources": [
+    {
+     "label": "Euronews · copyright settlement",
+     "url": "https://www.euronews.com/next/2026/07/21/anthropic-to-pay-13bn-in-biggest-copyright-settlement-on-record",
      "date": "2026-07-21"
     },
     {
-     "label": "Wikipedia · 2026 in artificial intelligence",
-     "url": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence"
+     "label": "KultureGeek · voix clonées",
+     "url": "https://kulturegeek.fr/news-350243/voix-clonees-ia-25-doubleurs-francais-obtiennent-retrait-contenus-illegaux",
+     "date": "2026-04-15"
+    },
+    {
+     "label": "NYT · bloqueio do Grok",
+     "url": "https://www.nytimes.com/2026/01/11/world/asia/malaysia-indonesia-grok-ban.html",
+     "date": "2026-01-11"
+    },
+    {
+     "label": "Al Jazeera · Grok e Ofcom",
+     "url": "https://www.aljazeera.com/news/2026/1/12/uk-to-investigate-elon-musks-grok-over-deeply-disturbing-deepfakes",
+     "date": "2026-01-12"
+    },
+    {
+     "label": "TechCrunch · Character.AI",
+     "url": "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
+     "date": "2026-10-13"
+    },
+    {
+     "label": "Xataka · ley de IA en España",
+     "url": "https://www.xataka.com/legislacion-y-derechos/espana-aprueba-su-ley-ia-deepfakes-sexuales-fuera-etiqueta-ia-obligatoria-multas-millonarias-al-sector-privado",
+     "date": "2026-05-26"
     }
    ]
   },
   {
-   "type": "receipt",
-   "title": "The AI receipt",
-   "subtitle": "World · 2026",
-   "lines": [
+   "type": "chapter",
+   "frente": "fisico",
+   "number": 10,
+   "title": "The physical world",
+   "subtitle": "Power, chips and *robots on the street*",
+   "items": [
+    "1.2 GW in one site",
+    "116 GW of turbines",
+    "22,000 humanoids"
+   ],
+   "object": "high-voltage"
+  },
+  {
+   "type": "records",
+   "frente": "fisico",
+   "kicker": "Power and chips",
+   "title": "AI *weighs*",
+   "items": [
     {
-     "label": "Anthropic, Series G",
-     "value": "$30B"
+     "label": "Largest AI data center",
+     "value": "1,246 MW",
+     "sub": "Colossus 2 (xAI), ~*1.5M* GPU equivalents",
+     "icon": "server",
+     "object": "building-construction"
     },
     {
-     "label": "Anthropic, Series H",
-     "value": "$65B"
+     "label": "Gas turbines on order",
+     "value": "116 GW",
+     "sub": "GE Vernova; data-center orders double",
+     "icon": "flame",
+     "object": "fire"
     },
     {
-     "label": "OpenAI valuation (Mar)",
-     "value": "$852B"
+     "label": "States with local moratoria",
+     "value": "40",
+     "sub": "US; New York is the only statewide one",
+     "icon": "ban",
+     "object": "no-entry"
     },
     {
-     "label": "Scientists on the UN panel",
-     "value": 40
-    },
-    {
-     "label": "Signatures asking to slow down",
-     "value": "1,100+"
-    },
-    {
-     "label": "Math problems tackled",
-     "value": 377
+     "label": "Huawei chips in China (H1)",
+     "value": "572,000",
+     "sub": "Nvidia: *678,000*, −44%",
+     "icon": "cpu",
+     "object": "satellite"
     }
    ],
-   "total": {
-    "label": "SOURCES",
-    "value": "25"
-   },
-   "footer": "all linked under each scene's ⓘ",
+   "receipt": "Epoch AI (Colossus 2; earlier estimates were far lower); GE Vernova via Turbomachinery; S&P Global (moratoria); IDC via Southern Metropolis Daily. DRAM prices rose up to 95% in a quarter; SK hynix ran an 80% margin.",
    "sources": [
     {
-     "label": "Anthropic · Series G",
-     "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-     "date": "2026-02-12"
+     "label": "Epoch AI · Colossus 2",
+     "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2",
+     "date": "2026-11-23"
     },
     {
-     "label": "Anthropic · Series H",
-     "url": "https://www.anthropic.com/news/series-h",
+     "label": "Epoch AI · largest data centers",
+     "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+     "date": "2026-12-02"
+    },
+    {
+     "label": "Turbomachinery · turbine backlog of GE Vernova",
+     "url": "https://www.turbomachinerymag.com/view/ge-vernova-gas-turbine-backlog-hits-116-gw-as-power-orders-more-than-double",
+     "date": "2026-07-22"
+    },
+    {
+     "label": "S&P Global · data-center backlash",
+     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/10/data-center-backlash-shapes-midterm-ballots-campaigns-across-us-106324121",
+     "date": "2026-10-15"
+    },
+    {
+     "label": "南方都市报 · 华为AI芯片出货逼近英伟达",
+     "url": "https://finance.eastmoney.com/a/202610143895197375.html",
+     "date": "2026-10-14"
+    },
+    {
+     "label": "TrendForce · preços de memória",
+     "url": "https://www.trendforce.com/presscenter/news/20260331-12995.html",
+     "date": "2026-03-31"
+    },
+    {
+     "label": "SK하이닉스 · 2026년 3분기 실적",
+     "url": "https://news.skhynix.co.kr/q3-2026-business-results/",
+     "date": "2026-10-28"
+    },
+    {
+     "label": "ANS · Meta e energia nuclear",
+     "url": "https://www.ans.org/news/2026-01-12/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower/",
+     "date": "2026-01-12"
+    },
+    {
+     "label": "IEA · energia e IA",
+     "url": "https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    },
+    {
+     "label": "EPRI · Powering Intelligence 2026",
+     "url": "https://esca.epri.com/products/3002034696/",
+     "date": "2026-02-15"
+    }
+   ]
+  },
+  {
+   "type": "topList",
+   "frente": "fisico",
+   "kicker": "Robots on the street",
+   "title": "Who *drives itself*",
+   "unit": "",
+   "thumbs": true,
+   "items": [
+    {
+     "label": "Waymo",
+     "value": 500,
+     "object": "oncoming-taxi",
+     "note": "thousand paid rides a *week*, 15 cities"
+    },
+    {
+     "label": "Humanoids (H1)",
+     "value": 22,
+     "object": "robot",
+     "note": "thousand shipped; China leads"
+    },
+    {
+     "label": "Apollo Go",
+     "value": 30,
+     "object": "automobile",
+     "note": "cities; 390M km"
+    },
+    {
+     "label": "Tesla robotaxi",
+     "value": 20,
+     "object": "racing-car",
+     "note": "active unsupervised cars"
+    }
+   ],
+   "receipt": "Waymo: TechCrunch (Mar, 500k/week) and Google (Oct, 15 cities). Humanoids: Counterpoint (another firm says ~19k). Apollo Go: Baidu (Q3). Tesla: tracker cited by Electrek (other counts: 39–54). Different units per row.",
+   "sources": [
+    {
+     "label": "TechCrunch · rides of Waymo",
+     "url": "https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/",
+     "date": "2026-03-27"
+    },
+    {
+     "label": "Google · results 3º tri",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+     "date": "2026-10-28"
+    },
+    {
+     "label": "Counterpoint · humanoid robots",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+     "date": "2026-08-20"
+    },
+    {
+     "label": "Baidu · 3º trimestre",
+     "url": "https://finviz.com/news/422901/baidu-announces-third-quarter-2026-results",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "Electrek · robotáxi da Tesla",
+     "url": "https://electrek.co/2026/06/03/tesla-robotaxi-expands-entire-austin-metro-only-20-vehicles/",
+     "date": "2026-06-03"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "frente": "uso",
+   "number": 11,
+   "title": "Who used it",
+   "subtitle": "Billions of people, *two giants*",
+   "items": [
+    "1.2B a week",
+    "700M in China"
+   ],
+   "object": "mobile-phone"
+  },
+  {
+   "type": "topList",
+   "frente": "uso",
+   "kicker": "Who used it",
+   "title": "The *most used* AI apps",
+   "unit": "M",
+   "thumbs": true,
+   "items": [
+    {
+     "label": "ChatGPT",
+     "value": 1200,
+     "object": "robot",
+     "note": "*weekly*, Sep 2026"
+    },
+    {
+     "label": "Gemini",
+     "value": 1000,
+     "brand": "googlegemini",
+     "note": "monthly, Oct 2026"
+    },
+    {
+     "label": "Doubao",
+     "value": 382,
+     "brand": "bytedance",
+     "note": "monthly, May 2026"
+    },
+    {
+     "label": "Qwen",
+     "value": 167,
+     "brand": "qwen",
+     "note": "monthly, May 2026"
+    },
+    {
+     "label": "Grok",
+     "value": 117,
+     "brand": "x",
+     "note": "monthly, Mar 2026"
+    }
+   ],
+   "receipt": "Different metrics, as each company reports them: ChatGPT (DevDay, Sep 29); Gemini (Alphabet Q3); Doubao and Qwen (QuestMobile, China); Grok (SpaceX IPO filing; xAI claimed ~600M). DeepSeek: 130M monthly.",
+   "sources": [
+    {
+     "label": "OpenAI · DevDay 2026",
+     "url": "https://openai.com/index/devday-2026-recap/",
+     "date": "2026-09-29"
+    },
+    {
+     "label": "PPC Land · Gemini 1 bi",
+     "url": "https://ppc.land/gemini-app-gains-350m-users-in-a-year-to-pass-1bn-alphabet-says/",
+     "date": "2026-10-28"
+    },
+    {
+     "label": "TechNode · QuestMobile",
+     "url": "https://technode.com/2026/07/14/questmobile-chinas-ai-native-apps-reach-499-million-monthly-active-users/",
+     "date": "2026-07-14"
+    },
+    {
+     "label": "Pulse 2.0 · Grok 117 mi",
+     "url": "https://pulse2.com/spacex-grok-reaches-117-million-users-as-ai-push-accelerates/",
+     "date": "2026-04-01"
+    },
+    {
+     "label": "TechCrunch · ChatGPT 900 mi",
+     "url": "https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users",
+     "date": "2026-02-27"
+    }
+   ]
+  },
+  {
+   "type": "bigNumber",
+   "frente": "uso",
+   "kicker": "China alone",
+   "value": 700,
+   "unit": "million generative-AI users",
+   "caption": "More than *half* the population. Doubao processes *180 trillion* tokens a day.",
+   "compare": "Japan 58.8% · France 48% · Korea 44.5%",
+   "receipt": "CNNIC via Xinhua (Sep 29), official estimate. Doubao: IDC via Caiwen (Jun 23). World: Microsoft diffusion report (Sep 21); the UAE leads at 73.3%.",
+   "sources": [
+    {
+     "label": "新华社 · 生成式人工智能用户突破7亿",
+     "url": "https://www.news.cn/20260929/40258c3794684c20ae7867909cdec2ce/c.html",
+     "date": "2026-09-29"
+    },
+    {
+     "label": "财闻 · 豆包日均Token 180万亿",
+     "url": "https://news.10jqka.com.cn/20260623/c677638966.shtml",
+     "date": "2026-06-23"
+    },
+    {
+     "label": "Microsoft · AI diffusion",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/",
+     "date": "2026-09-21"
+    },
+    {
+     "label": "総務省 · 令和8年版 情報通信白書",
+     "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/html/nd111110.html",
+     "date": "2026-07-01"
+    },
+    {
+     "label": "vie-publique · Baromètre du numérique 2026",
+     "url": "https://www.vie-publique.fr/en-bref/301989-barometre-du-numerique-2026-48-dutilisateurs-de-lia",
+     "date": "2026-02-09"
+    },
+    {
+     "label": "머니투데이 · 인터넷이용실태조사",
+     "url": "https://www.mt.co.kr/tech/2026/03/31/2026033111234563860",
+     "date": "2026-03-31"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "frente": "mundo",
+   "number": 12,
+   "title": "The world",
+   "subtitle": "What the press *everywhere* highlighted",
+   "items": [
+    "Xinhua",
+    "NHK",
+    "Newsis",
+    "Euronews",
+    "Al Jazeera"
+   ],
+   "object": "globe-showing-asia-australia"
+  },
+  {
+   "type": "headlines",
+   "frente": "mundo",
+   "kicker": "In each country's language",
+   "title": "AI *out there*",
+   "items": [
+    {
+     "outlet": "新华社 · Xinhua",
+     "date": "Sep 29",
+     "text": "China passes *700 million* AI users"
+    },
+    {
+     "outlet": "ソフトバンク · SoftBank",
+     "date": "Feb 27",
+     "text": "Another *$30B* into OpenAI; stake reaches 13%",
+     "tone": "money"
+    },
+    {
+     "outlet": "SK하이닉스 · SK hynix",
+     "date": "Oct 28",
+     "text": "An *80%* margin on AI memory",
+     "tone": "money"
+    },
+    {
+     "outlet": "Euronews FR",
+     "date": "Jun 1",
+     "text": "SoftBank invests *€75B* in French data centers",
+     "tone": "money"
+    },
+    {
+     "outlet": "Tribune India",
+     "date": "Mar 2",
+     "text": "New Delhi summit ends with *$200B+* pledged"
+    },
+    {
+     "outlet": "الجزيرة · Al Jazeera",
+     "date": "Feb 18",
+     "text": "Saudi Humain puts *$3B* into xAI",
+     "tone": "money"
+    },
+    {
+     "outlet": "Daily Maverick",
+     "date": "Sep 21",
+     "text": "South Africa pulls AI policy over *invented citations*",
+     "tone": "alert"
+    }
+   ],
+   "receipt": "Sweep in Chinese, Japanese, Korean, French, Arabic and regional English. Headlines translated and condensed by the editors. Also: UAE's first 200 MW of Stargate UAE planned; Japan's ¥2T Chiba data center; Chile's $4B AWS region.",
+   "sources": [
+    {
+     "label": "新华社 · 生成式人工智能用户突破7亿",
+     "url": "https://www.news.cn/20260929/40258c3794684c20ae7867909cdec2ce/c.html",
+     "date": "2026-09-29"
+    },
+    {
+     "label": "ソフトバンクグループ · OpenAIへの追加出資",
+     "url": "https://group.softbank/news/press/20260227",
+     "date": "2026-02-27"
+    },
+    {
+     "label": "SK하이닉스 · 2026년 3분기 실적",
+     "url": "https://news.skhynix.co.kr/q3-2026-business-results/",
+     "date": "2026-10-28"
+    },
+    {
+     "label": "Euronews FR · SoftBank investit 75 milliards",
+     "url": "https://fr.euronews.com/business/2026/06/01/softbank-investit-75-milliards-deuros-dans-des-centres-de-donnees-dia-en-france",
+     "date": "2026-06-01"
+    },
+    {
+     "label": "The Tribune · fim da cúpula de Nova Délhi",
+     "url": "https://www.tribuneindia.com/news/business/india-ai-impact-summit-2026-concludes-with-landmark-global-declarations-and-major-ai-investment-commitments-over-usd-200-billion-in-ai-related-investments-expected/",
+     "date": "2026-03-02"
+    },
+    {
+     "label": "Al Jazeera Net · Humain and xAI",
+     "url": "https://www.aljazeera.net/ebusiness/2026/2/18/saudi-arabia-humain-xai",
+     "date": "2026-02-18"
+    },
+    {
+     "label": "Daily Maverick · política de IA",
+     "url": "https://www.dailymaverick.co.za/article/2026-09-21-hallucination-free-hopefully-new-draft-ai-policy-will-be-ready-by-march-says-malatsi/",
+     "date": "2026-09-21"
+    },
+    {
+     "label": "Al Bayan · Stargate UAE",
+     "url": "https://www.albayan.ae/economy/1565524",
+     "date": "2026-06-01"
+    },
+    {
+     "label": "NHK · 千葉に国内最大規模のデータセンター",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261001de53654",
+     "date": "2026-10-01"
+    },
+    {
+     "label": "Emol · AWS en Chile",
+     "url": "https://www.emol.com/noticias/Economia/2026/11/11/1216794/amazon-inauguracion-centros-datos-chile.html",
+     "date": "2026-11-11"
+    },
+    {
+     "label": "Euronews FR · Mistral lève 3 milliards",
+     "url": "https://fr.euronews.com/business/2026/09/08/mistral-ai-leve-un-montant-record-de-3-milliards-deuros-lors-dun-tour-mene-par-samsung",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "Euronews DE · 7 Gigafabriken",
+     "url": "https://de.euronews.com/2026/07/30/ki-eu-ausschreibung-7-gigafabriken",
+     "date": "2026-07-30"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "frente": "brasil",
+   "number": 13,
+   "title": "Brazil",
+   "subtitle": "AI *in Portuguese*",
+   "items": [
+    "215M messages",
+    "Redata",
+    "deepfake election"
+   ],
+   "object": "globe-showing-americas"
+  },
+  {
+   "type": "bigNumber",
+   "frente": "brasil",
+   "kicker": "Messages to ChatGPT",
+   "value": 215,
+   "unit": "million a day, from Brazil alone",
+   "caption": "*54%* more than in Nov 2025. Brazil is one of ChatGPT's *3 biggest* markets.",
+   "compare": "up from 140M in Nov 2025",
+   "receipt": "OpenAI's own figures, via Forbes Brasil (Aug 17). 35% of Brazilian messages are work-related (30% worldwide).",
+   "sources": [
+    {
+     "label": "Forbes Brasil · ChatGPT in Brazil",
+     "url": "https://forbes.com.br/forbes-money/2026/08/openai-amplia-operacao-brasil-chatgpt-215-milhoes-mensagens/",
+     "date": "2026-08-17"
+    }
+   ]
+  },
+  {
+   "type": "records",
+   "frente": "brasil",
+   "kicker": "Brazil",
+   "title": "The year *here*",
+   "items": [
+    {
+     "label": "Data-center incentive (Redata)",
+     "value": "R$5.2B",
+     "sub": "government expects *R$500B–1T*",
+     "icon": "server",
+     "object": "building-construction"
+    },
+    {
+     "label": "TSE ruling on deepfakes",
+     "value": "5 × 2",
+     "sub": "AI barred *72 h before to 24 h after* the vote",
+     "icon": "gavel",
+     "object": "ballot-box-with-ballot"
+    },
+    {
+     "label": "Deadline to remove an AI video",
+     "value": "3 h",
+     "sub": "Zema's video about Lula",
+     "icon": "clock",
+     "object": "alarm-clock"
+    },
+    {
+     "label": "Financial fraud using AI",
+     "value": "42.5%",
+     "sub": "in 2025, per the Federal Police",
+     "icon": "shield-alert",
+     "object": "warning"
+    }
+   ],
+   "caption": "Datafolha: fear of being replaced *fell* from 56% to 48%. And bill PL 2338 still had *no vote*.",
+   "receipt": "Congresso em Foco (Redata, Sep 15; Zema, Oct 21); TSE (ruling, Sep); Correio Braziliense (fraud, secondary); CNN Brasil and Teletime (PL 2338). TikTok's Pecém data center has generated R$190M in contracts.",
+   "sources": [
+    {
+     "label": "Congresso em Foco · Redata",
+     "url": "https://www.congressoemfoco.com.br/noticia/122283/lula-sanciona-redata-com-r-5-2-bi-em-incentivos-a-data-centers",
+     "date": "2026-09-15"
+    },
+    {
+     "label": "TSE · deepfake ruling",
+     "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Setembro/tse-fixa-tese-sobre-deepfake-e-delimita-regra-para-as-eleicoes-2026",
+     "date": "2026-09-15"
+    },
+    {
+     "label": "Congresso em Foco · AI video by Zema",
+     "url": "https://www.congressoemfoco.com.br/noticia/123472/tse-ve-uso-irregular-de-ia-e-manda-retirar-video-de-zema-sobre-lula",
+     "date": "2026-10-21"
+    },
+    {
+     "label": "Correio Braziliense · deepfake losses",
+     "url": "https://www.correiobraziliense.com.br/economia/2026/04/7406124-perdas-com-deepfake-custam-uss-2-bilhoes.html",
+     "date": "2026-04-15"
+    },
+    {
+     "label": "Folha/Datafolha · IA no trabalho",
+     "url": "https://www.bahianoticias.com.br/folha/noticia/398581-uso-de-ia-no-trabalho-cresce-e-medo-de-substituicao-cai-entre-os-brasileiros-diz-datafolha",
+     "date": "2026-06-28"
+    },
+    {
+     "label": "Correio da Manhã · PISA e IA",
+     "url": "https://www.correiodamanha.com.br/especiais/educacao/2026/09/317287-quase-metade-dos-alunos-brasileiros-usa-ia-para-aprender-diz-pisa.html",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "CNN Brasil · Brazil AI bill e Redata",
+     "url": "https://www.cnnbrasil.com.br/politica/avanco-do-pl-da-ia-esbarra-em-decisao-sobre-redata-e-compromisso-do-senado/"
+    },
+    {
+     "label": "Teletime · Brazil AI bill",
+     "url": "https://teletime.com.br/28/05/2026/motta-votacao-pl-da-ia-junho/",
      "date": "2026-05-28"
+    },
+    {
+     "label": "O Povo · data center do TikTok no Pecém",
+     "url": "https://www.opovo.com.br/noticias/economia/2026/04/30/amp/data-center-do-tiktok-no-pecem-ja-gerou-rs-190-mi-em-contratos-90-sao-para-cearenses.html",
+     "date": "2026-04-30"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "frente": "vozes",
+   "kicker": "How people feel",
+   "title": "*Worried* vs excited",
+   "left": "Worried",
+   "right": "Excited",
+   "metrics": [
+    {
+     "label": "US adults",
+     "left": 52,
+     "right": 9,
+     "leftText": "52%",
+     "rightText": "9%"
+    },
+    {
+     "label": "under 30",
+     "left": 55,
+     "right": 11,
+     "leftText": "55%",
+     "rightText": "11%"
+    },
+    {
+     "label": "say AI moves too fast",
+     "left": 67,
+     "right": 33,
+     "leftText": "67%",
+     "rightText": "others"
+    }
+   ],
+   "derivados": [
+    33
+   ],
+   "caption": "And *50%* of Americans fear AI could end humanity.",
+   "receipt": "Pew (Jun 2026, n=3,488); YouGov (Sep 2026, n=18,238); Gallup: 39% say AI does more harm than good.",
+   "sources": [
+    {
+     "label": "Pew Research · jovens e IA",
+     "url": "https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/",
+     "date": "2026-08-18"
+    },
+    {
+     "label": "YouGov · fear of AI",
+     "url": "https://yougov.com/en-us/articles/55558-liberals-are-increasingly-likely-to-worry-about-ai-ending-humanity",
+     "date": "2026-09-15"
+    },
+    {
+     "label": "Gallup · Americans and AI",
+     "url": "https://news.gallup.com/poll/712751/americans-cool-toward-ai.aspx",
+     "date": "2026-07-28"
+    }
+   ]
+  },
+  {
+   "type": "quotes",
+   "frente": "vozes",
+   "kicker": "What they said",
+   "interval": 4300,
+   "items": [
+    {
+     "text": "the largest infrastructure build-out in human history",
+     "author": "Jensen Huang",
+     "role": "Nvidia CEO · Davos, Jan",
+     "brand": "nvidia"
+    },
+    {
+     "text": "if the bubble bursts we will be fine",
+     "author": "Demis Hassabis",
+     "role": "Google DeepMind CEO · Jan",
+     "brand": "deepmind"
+    },
+    {
+     "text": "Artificial intelligence needs to be disarmed",
+     "author": "Pope Leo XIV",
+     "role": "Magnifica Humanitas · May",
+     "object": "scroll"
+    },
+    {
+     "text": "It's not innovation but domination.",
+     "author": "Lula",
+     "role": "President of Brazil · New Delhi, Feb"
+    },
+    {
+     "text": "We haven't yet had the chance to hit the scaling wall.",
+     "author": "Liang Wenfeng",
+     "role": "DeepSeek founder · May",
+     "brand": "deepseek"
+    },
+    {
+     "text": "'Is AI a bubble?' is an outrageously foolish question.",
+     "author": "Masayoshi Son",
+     "role": "SoftBank CEO · Jul",
+     "object": "money-bag"
+    },
+    {
+     "text": "Ensure AI always remains under human control.",
+     "author": "Xi Jinping",
+     "role": "President of China · WAIC, Jul"
+    },
+    {
+     "text": "We are now, like, in the singularity.",
+     "author": "Sam Altman",
+     "role": "OpenAI CEO · Jul",
+     "object": "robot"
+    },
+    {
+     "text": "There is no such thing as a singular benevolent superintelligence.",
+     "author": "Mark Zuckerberg",
+     "role": "Meta CEO · Aug",
+     "brand": "meta"
+    },
+    {
+     "text": "They can escape the containments in which they have been put.",
+     "author": "Yoshua Bengio",
+     "role": "Turing Award laureate · Sep"
+    },
+    {
+     "text": "We have not solved alignment.",
+     "author": "Sam Altman",
+     "role": "OpenAI CEO · Oct",
+     "object": "robot"
+    }
+   ],
+   "receipt": "Short quotes as published by the outlets cited, originally in English, Chinese (Xinhua, NBD), Japanese (SoftBank) and Portuguese; translations by the editors. Liang Wenfeng's comes from a leaked investor-meeting transcript.",
+   "sources": [
+    {
+     "label": "Fortune · Huang em Davos",
+     "url": "https://fortune.com/2026/01/21/jensen-huang-on-ai-bubble-largest-infrastructure-buildout-history/",
+     "date": "2026-01-21"
+    },
+    {
+     "label": "BizNews/FT · Hassabis",
+     "url": "https://www.biznews.com/global-investing/ft-deepmind-hassabis-ai-investment-bubble",
+     "date": "2026-01-25"
+    },
+    {
+     "label": "USCCB · Magnifica Humanitas",
+     "url": "https://www.usccb.org/news/2026/first-encyclical-pope-leo-urges-world-disarm-ai-amid-increased-reliance",
+     "date": "2026-05-25"
+    },
+    {
+     "label": "Agência Gov · Lula na Índia",
+     "url": "https://agenciagov.ebc.com.br/noticias/202602/lula-india-governanca-ia-poucos-controlam-algoritmos-nao-inovacao-dominacao",
+     "date": "2026-02-19"
+    },
+    {
+     "label": "每日经济新闻 · 梁文锋 Scaling",
+     "url": "https://www.nbd.com.cn/articles/2026-07-23/4504670.html",
+     "date": "2026-07-23"
+    },
+    {
+     "label": "ソフトバンク · SoftBank World 2026 基調講演",
+     "url": "https://www.softbank.jp/business/content/blog/202607/sbw2026-softbank-son-main-keynote",
+     "date": "2026-07-14"
+    },
+    {
+     "label": "新华社 · 习近平 WAIC 2026",
+     "url": "https://www.news.cn/politics/leaders/20260717/72728b6f94154d63b3eaaaf9808b51eb/c.html",
+     "date": "2026-07-17"
+    },
+    {
+     "label": "Fortune · Altman e Musk",
+     "url": "https://fortune.com/2026/07/27/sam-altman-ai-singularity-elon-musk-openai-hugging-face-breach/",
+     "date": "2026-07-27"
+    },
+    {
+     "label": "The Star/Bloomberg · Zuckerberg",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/08/12/five-takeaways-from-zuckerbergs-6500-word-manifesto-on-ai",
+     "date": "2026-08-12"
+    },
+    {
+     "label": "CTV/CP24 · Bengio",
+     "url": "https://www.cp24.com/news/canada/2026/09/19/time-for-people-governments-to-wake-up-to-ai-existential-threat-bengio/",
+     "date": "2026-09-19"
+    },
+    {
+     "label": "Fortune · Altman e alinhamento",
+     "url": "https://fortune.com/2026/10/05/can-superintelligence-be-controlled-sam-altman-openai-ai-safety-doomsday-risk-delayed-ipo/",
+     "date": "2026-10-05"
+    }
+   ]
+  },
+  {
+   "type": "eras",
+   "frente": "marcos",
+   "kicker": "The chapters",
+   "title": "2026 in *four acts*",
+   "eras": [
+    {
+     "period": "Jan – Mar",
+     "name": "Fear of being replaced",
+     "detail": "Grok deepfakes, the *SaaSpocalypse* and 24,000 accounts copying Claude."
+    },
+    {
+     "period": "Apr – Jun",
+     "name": "Too strong to ship",
+     "detail": "*Mythos* stays locked, the first AI-built zero-day, SpaceX goes public."
+    },
+    {
+     "period": "Jul – Sep",
+     "name": "Agents on the loose",
+     "detail": "1,200 agents breach Hugging Face; the US accuses *6 Chinese firms*."
+    },
+    {
+     "period": "Oct – Dec",
+     "name": "Markets up, markets down",
+     "detail": "Anthropic debuts at *$2T* and Nvidia loses nearly half its value."
+    }
+   ],
+   "receipt": "Acts chosen editorially from the sourced facts in this retro.",
+   "sources": [
+    {
+     "label": "Al Jazeera · Grok e Ofcom",
+     "url": "https://www.aljazeera.com/news/2026/1/12/uk-to-investigate-elon-musks-grok-over-deeply-disturbing-deepfakes",
+     "date": "2026-01-12"
+    },
+    {
+     "label": "Reuters · software selloff",
+     "url": "https://www.bnnbloomberg.ca/business/2026/02/04/us-software-stocks-hit-by-anthropic-wake-up-call-on-ai-disruption/",
+     "date": "2026-02-04"
+    },
+    {
+     "label": "Anthropic · distillation attacks",
+     "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+     "date": "2026-02-23"
     },
     {
      "label": "Anthropic · Project Glasswing",
@@ -550,32 +2616,469 @@
      "date": "2026-04-07"
     },
     {
-     "label": "Anthropic · Claude Fable 5 and Mythos 5",
+     "label": "Google GTIG · 1º zero-day feito por IA",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access",
+     "date": "2026-05-11"
+    },
+    {
+     "label": "Bloomberg Law · SpaceX and xAI",
+     "url": "https://news.bloomberglaw.com/ip-law/elon-musks-spacex-said-to-combine-with-xai-ahead-of-mega-ipo",
+     "date": "2026-02-02"
+    },
+    {
+     "label": "METR · investigação do incidente",
+     "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+     "date": "2026-08-26"
+    },
+    {
+     "label": "CISA · advisory AA26-251A",
+     "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "CNBC · IPO of Anthropic",
+     "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+     "date": "2026-11-18"
+    },
+    {
+     "label": "CNBC · 7-week losing streak",
+     "url": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+     "date": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "frente": "marcos",
+   "kicker": "The line of the year",
+   "text": "AI stopped answering and started acting",
+   "caption": "Agents that shop, code, copy and, in July, *break in*.",
+   "receipt": "Editorial line summing up the year's dominant theme (agents).",
+   "sources": [
+    {
+     "label": "METR · investigação do incidente",
+     "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+     "date": "2026-08-26"
+    },
+    {
+     "label": "METR · time horizon 4º tri",
+     "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+     "date": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "type": "receipt",
+   "frente": "marcos",
+   "title": "The AI receipt",
+   "subtitle": "World · 2026",
+   "lines": [
+    {
+     "label": "OpenAI round",
+     "value": "$122B"
+    },
+    {
+     "label": "Anthropic IPO",
+     "value": "$81.3B"
+    },
+    {
+     "label": "Data centers",
+     "value": "$750B"
+    },
+    {
+     "label": "Distilled exchanges",
+     "value": "200M"
+    },
+    {
+     "label": "Rogue agents",
+     "value": "1,200"
+    },
+    {
+     "label": "US jobs cut",
+     "value": "121,401"
+    },
+    {
+     "label": "Users in China",
+     "value": "700M"
+    },
+    {
+     "label": "Languages searched",
+     "value": 10
+    }
+   ],
+   "total": {
+    "label": "SOURCES",
+    "value": "280"
+   },
+   "footer": "all linked under each scene's ⓘ",
+   "sources": [
+    {
+     "label": "OpenAI · new round",
+     "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+     "date": "2026-03-31"
+    },
+    {
+     "label": "Anthropic · Series G",
+     "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+     "date": "2026-02-12"
+    },
+    {
+     "label": "Anthropic · Series H",
+     "url": "https://www.anthropic.com/news/series-h",
+     "date": "2026-05-28"
+    },
+    {
+     "label": "Built In · Series H",
+     "url": "https://builtin.com/articles/anthropic-raises-65b-series-h-965b-valuation-20260601",
+     "date": "2026-06-01"
+    },
+    {
+     "label": "CNBC · IPO of Anthropic",
+     "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+     "date": "2026-11-18"
+    },
+    {
+     "label": "Bloomberg Law · SpaceX and xAI",
+     "url": "https://news.bloomberglaw.com/ip-law/elon-musks-spacex-said-to-combine-with-xai-ahead-of-mega-ipo",
+     "date": "2026-02-02"
+    },
+    {
+     "label": "Built In · SpaceX buys Cursor",
+     "url": "https://builtin.com/articles/spacex-acquires-cursor-60b-20260616",
+     "date": "2026-06-16"
+    },
+    {
+     "label": "Euronews · Mistral",
+     "url": "https://www.euronews.com/2026/09/08/mistral-ai-raises-record-3-billion-in-samsung-led-funding-round",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "Euronews · Moonshot e DeepSeek",
+     "url": "https://www.euronews.com/next/2026/10/06/moonshot-ai-eyes-hong-kong-ipo-after-50-billion-valuation-as-deepseek-raises-capital",
+     "date": "2026-10-06"
+    },
+    {
+     "label": "The Register · Microsoft",
+     "url": "https://www.theregister.com/2026/04/30/microsoft_q3_2026/",
+     "date": "2026-04-30"
+    },
+    {
+     "label": "9to5Google · Alphabet",
+     "url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/",
+     "date": "2026-10-28"
+    },
+    {
+     "label": "Amazon · results do 3º tri",
+     "url": "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+     "date": "2026-10-29"
+    },
+    {
+     "label": "Al Jazeera · Meta e Nasdaq",
+     "url": "https://www.aljazeera.com/economy/2026/10/23/us-tech-stocks-tumble-as-investors-fret-over-ai-spending",
+     "date": "2026-10-23"
+    },
+    {
+     "label": "CNBC · Nvidia passes $5T",
+     "url": "https://www.cnbc.com/2026/04/24/nvidia-stock-closes-at-record-pushing-market-cap-past-5-trillion.html",
+     "date": "2026-04-24"
+    },
+    {
+     "label": "Nvidia · results",
+     "url": "https://investor.nvidia.com/financial-info/quarterly-earnings",
+     "date": "2026-11-17"
+    },
+    {
+     "label": "CNBC · 7-week losing streak",
+     "url": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+     "date": "2026-11-20"
+    },
+    {
+     "label": "CNBC · Huang steps down",
+     "url": "https://www.cnbc.com/2026/11/13/nvidia-stock-jensen-affair-ai.html",
+     "date": "2026-11-13"
+    },
+    {
+     "label": "Nvidia · Huang reinstated",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+     "date": "2026-11-23"
+    },
+    {
+     "label": "Wikipedia · Nvidia",
+     "url": "https://en.wikipedia.org/wiki/Nvidia"
+    },
+    {
+     "label": "VentureBeat · Anthropic revenue",
+     "url": "https://venturebeat.com/ai/anthropic-says-it-hit-a-30-billion-revenue-run-rate-after-crazy-80x-growth/",
+     "date": "2026-05-06"
+    },
+    {
+     "label": "Bloomberg · US$ 65 bi",
+     "url": "https://news.bgov.com/legal-ops-and-tech/anthropic-revenue-run-rate-surpasses-65-billion-ahead-of-ipo",
+     "date": "2026-07-31"
+    },
+    {
+     "label": "Reuters · software selloff",
+     "url": "https://www.bnnbloomberg.ca/business/2026/02/04/us-software-stocks-hit-by-anthropic-wake-up-call-on-ai-disruption/",
+     "date": "2026-02-04"
+    },
+    {
+     "label": "Fortune · US$ 1,5 tri a menos",
+     "url": "https://fortune.com/2026/02/15/ai-stock-market-selloff-doom-loop-real-estate-services-wealth-management-insurance-logistics/",
+     "date": "2026-02-15"
+    },
+    {
+     "label": "LetsDataScience · CB Insights 3º tri",
+     "url": "https://letsdatascience.com/news/cb-insights-reports-q3-2026-vc-funding-surge-driven-by-ai-ed964a42",
+     "date": "2026-10-21"
+    },
+    {
+     "label": "Business Today · Nifty IT",
+     "url": "https://www.businesstoday.in/markets/stocks/story/ai-disruption-concerns-nifty-it-tumbles-5450-pts-in-seven-days-what-analysts-say-515908-2026-02-12",
+     "date": "2026-02-12"
+    },
+    {
+     "label": "The Register · Gemini 3.1 Pro",
+     "url": "https://www.theregister.com/2026/02/19/google_germinates_gemini_31_pro/",
+     "date": "2026-02-19"
+    },
+    {
+     "label": "arXiv · GLM-5",
+     "url": "https://arxiv.org/html/2602.15763v2",
+     "date": "2026-02-11"
+    },
+    {
+     "label": "TechNode · Doubao Seed 2.0",
+     "url": "https://technode.com/2026/02/14/bytedance-releases-doubao-seed-2-0-positions-pro-model-against-gpt-5-2-and-gemini-3-pro/",
+     "date": "2026-02-14"
+    },
+    {
+     "label": "TechCrunch · GPT-5.4",
+     "url": "https://techcrunch.com/2026/03/05/openai-launches-gpt-5-4-with-pro-and-thinking-versions",
+     "date": "2026-03-05"
+    },
+    {
+     "label": "Google · Gemma 4",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/",
+     "date": "2026-04-02"
+    },
+    {
+     "label": "Anthropic · Project Glasswing",
+     "url": "https://www.anthropic.com/glasswing",
+     "date": "2026-04-07"
+    },
+    {
+     "label": "Euronews · Mythos Preview",
+     "url": "https://www.euronews.com/2026/04/08/why-anthropics-most-powerful-ai-model-mythos-preview-is-too-dangerous-for-public-release",
+     "date": "2026-04-08"
+    },
+    {
+     "label": "Meta · Muse Spark",
+     "url": "https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/",
+     "date": "2026-04-08"
+    },
+    {
+     "label": "OpenAI · GPT-5.5",
+     "url": "https://openai.com/index/introducing-gpt-5-5/",
+     "date": "2026-04-23"
+    },
+    {
+     "label": "Tom's Hardware · DeepSeek V4",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-launches-1-6-trillion-parameter-v4-on-huawei-chips-as-us-escalates-ai-theft-accusations",
+     "date": "2026-04-24"
+    },
+    {
+     "label": "Google · Gemini 3.5",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
+     "date": "2026-05-19"
+    },
+    {
+     "label": "Thurrott · Microsoft MAI",
+     "url": "https://www.thurrott.com/a-i/336960/build-2026-microsoft-launches-first-flagship-reasoning-ai-model-and-more",
+     "date": "2026-06-02"
+    },
+    {
+     "label": "The Next Web · Siri e Gemini",
+     "url": "https://thenextweb.com/news/apple-wwdc-2026-siri-ai-gemini-ios-27",
+     "date": "2026-06-08"
+    },
+    {
+     "label": "Anthropic · Fable 5 and Mythos 5",
      "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
      "date": "2026-06-09"
     },
     {
-     "label": "TechCrunch · Opus 5",
-     "url": "https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/",
+     "label": "VentureBeat · GLM-5.2",
+     "url": "https://venturebeat.com/technology/z-ais-open-weights-glm-5-2-beats-gpt-5-5-on-multiple-long-horizon-coding-benchmarks-for-1-6th-the-cost",
+     "date": "2026-06-16"
+    },
+    {
+     "label": "SiliconANGLE · Inkling",
+     "url": "https://siliconangle.com/2026/07/15/mira-muratis-thinking-machines-drops-inkling-open-weights-model-anyone-can-access/",
+     "date": "2026-07-15"
+    },
+    {
+     "label": "Fortune · Kimi K3",
+     "url": "https://fortune.com/2026/07/16/moonshots-kimi-k3-pushes-chinese-ai-into-fable-level-territory/",
+     "date": "2026-07-16"
+    },
+    {
+     "label": "Anthropic · Opus 5",
+     "url": "https://www.anthropic.com/news/claude-opus-5",
      "date": "2026-07-24"
     },
     {
-     "label": "Wikipedia · OpenAI",
-     "url": "https://en.wikipedia.org/wiki/OpenAI"
+     "label": "Alibaba Cloud · Qwen3.8-Max",
+     "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen3-8-max",
+     "date": "2026-08-03"
     },
     {
-     "label": "Wikipedia · ChatGPT",
-     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+     "label": "Fortune · GPT-6 Astra",
+     "url": "https://fortune.com/2026/09/03/openai-debuts-gpt-6-astra-computer-use-greg-brockman-says-start-of-agi/",
+     "date": "2026-09-03"
     },
     {
-     "label": "The Verge · GPT-6 Astra",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/989601/openai-gpt-6-astra-release",
-     "date": "2026-09-04"
-    },
-    {
-     "label": "BBC · GPT-6.1",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y5nynl75ko",
+     "label": "Al Jazeera · GPT-6.1 Astra cancelled",
+     "url": "https://aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns",
      "date": "2026-09-29"
+    },
+    {
+     "label": "Google · Gemini 4 Argon",
+     "url": "https://blog.google/intl/en-mena/company-news/technology/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+     "date": "2026-10-01"
+    },
+    {
+     "label": "Google · Gemini 4 Neon",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+     "date": "2026-11-18"
+    },
+    {
+     "label": "Alibaba Cloud · Qwen4-Max",
+     "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "OpenAI · GPT-6.2",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+     "date": "2026-11-17"
+    },
+    {
+     "label": "Hugging Face · open source 2026",
+     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026",
+     "date": "2026-03-17"
+    },
+    {
+     "label": "Interconnects · open vs closed",
+     "url": "https://interconnects.ai/p/the-current-balance-of-power-in-open",
+     "date": "2026-09-21"
+    },
+    {
+     "label": "TechCrunch · ChatGPT 900 mi",
+     "url": "https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users",
+     "date": "2026-02-27"
+    },
+    {
+     "label": "OpenAI · DevDay 2026",
+     "url": "https://openai.com/index/devday-2026-recap/",
+     "date": "2026-09-29"
+    },
+    {
+     "label": "PPC Land · Gemini 1 bi",
+     "url": "https://ppc.land/gemini-app-gains-350m-users-in-a-year-to-pass-1bn-alphabet-says/",
+     "date": "2026-10-28"
+    },
+    {
+     "label": "Google · results 2º tri",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/",
+     "date": "2026-07-22"
+    },
+    {
+     "label": "TechNode · QuestMobile",
+     "url": "https://technode.com/2026/07/14/questmobile-chinas-ai-native-apps-reach-499-million-monthly-active-users/",
+     "date": "2026-07-14"
+    },
+    {
+     "label": "Pulse 2.0 · Grok 117 mi",
+     "url": "https://pulse2.com/spacex-grok-reaches-117-million-users-as-ai-push-accelerates/",
+     "date": "2026-04-01"
+    },
+    {
+     "label": "Statcounter · ChatGPT em queda",
+     "url": "https://gs.statcounter.com/press/chatgpt-falls-to-all-time-low-as-ai-chatbot-referral-market-continues-to-fragment",
+     "date": "2026-05-07"
+    },
+    {
+     "label": "PPC Land · Similarweb",
+     "url": "https://ppc.land/chatgpt-drops-to-52-7-as-claude-triples-its-ai-traffic-share",
+     "date": "2026-05-26"
+    },
+    {
+     "label": "Microsoft · AI diffusion",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/",
+     "date": "2026-09-21"
+    },
+    {
+     "label": "Stanford · AI Index 2026",
+     "url": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report",
+     "date": "2026-04-13"
+    },
+    {
+     "label": "McKinsey · State of AI 2026",
+     "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+     "date": "2026-08-01"
+    },
+    {
+     "label": "Epoch AI · largest data centers",
+     "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+     "date": "2026-12-02"
+    },
+    {
+     "label": "IEA · energia e IA",
+     "url": "https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    },
+    {
+     "label": "Quanta · IA e matemática",
+     "url": "https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/",
+     "date": "2026-08-03"
+    },
+    {
+     "label": "NYT · 377 problemas",
+     "url": "https://www.nytimes.com/2026/10/06/science/openai-math-problems.html",
+     "date": "2026-10-06"
+    },
+    {
+     "label": "The Economist · medalhistas Fields",
+     "url": "https://www.economist.com/science-and-technology/2026/09/11/top-mathematicians-are-outraged-by-openais-methods",
+     "date": "2026-09-11"
+    },
+    {
+     "label": "Science · fagos desenhados por IA",
+     "url": "https://www.science.org/doi/10.1126/science.aec2657",
+     "date": "2026-08-06"
+    },
+    {
+     "label": "Forbes Brasil · ChatGPT in Brazil",
+     "url": "https://forbes.com.br/forbes-money/2026/08/openai-amplia-operacao-brasil-chatgpt-215-milhoes-mensagens/",
+     "date": "2026-08-17"
+    },
+    {
+     "label": "Teletime · Brazil AI bill",
+     "url": "https://teletime.com.br/28/05/2026/motta-votacao-pl-da-ia-junho/",
+     "date": "2026-05-28"
+    },
+    {
+     "label": "Al Jazeera · Grok e Ofcom",
+     "url": "https://www.aljazeera.com/news/2026/1/12/uk-to-investigate-elon-musks-grok-over-deeply-disturbing-deepfakes",
+     "date": "2026-01-12"
+    },
+    {
+     "label": "NYT · bloqueio do Grok",
+     "url": "https://www.nytimes.com/2026/01/11/world/asia/malaysia-indonesia-grok-ban.html",
+     "date": "2026-01-11"
+    },
+    {
+     "label": "Axios · Hugging Face breached",
+     "url": "https://axios.com/2026/07/20/hugging-face-ai-cyberattack-data-breach",
+     "date": "2026-07-20"
     },
     {
      "label": "AP · autonomous attack",
@@ -583,9 +3086,119 @@
      "date": "2026-07-21"
     },
     {
+     "label": "HCAMag · AI-cited job cuts",
+     "url": "https://www.hcamag.com/us/specialization/transformation/ai-blamed-for-121401-job-cuts-but-the-labor-data-isnt-buying-it/594129",
+     "date": "2026-11-10"
+    },
+    {
+     "label": "Reuters/Yahoo · empresas cortando",
+     "url": "https://finance.yahoo.com/news/factbox-companies-cutting-jobs-investments-163752693.html",
+     "date": "2026-02-10"
+    },
+    {
+     "label": "Euronews · copyright settlement",
+     "url": "https://www.euronews.com/next/2026/07/21/anthropic-to-pay-13bn-in-biggest-copyright-settlement-on-record",
+     "date": "2026-07-21"
+    },
+    {
+     "label": "TechCrunch · Character.AI",
+     "url": "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
+     "date": "2026-10-13"
+    },
+    {
+     "label": "Euronews · anúncios no ChatGPT",
+     "url": "https://www.euronews.com/next/2026/02/10/chatgpt-will-now-show-you-adverts-heres-everything-you-need-to-know",
+     "date": "2026-02-10"
+    },
+    {
+     "label": "OpenAI · fim do Sora",
+     "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+     "date": "2026-04-26"
+    },
+    {
+     "label": "Transformer · Relatório Internacional",
+     "url": "https://www.transformernews.ai/p/yoshua-bengio-the-ball-is-in-policymakers-international-ai-safety-report-cyber-risk-biorisk",
+     "date": "2026-02-03"
+    },
+    {
+     "label": "Al Jazeera · moratória de data centers",
+     "url": "https://www.aljazeera.com/economy/2026/3/26/us-lawmakers-push-for-pause-in-data-centres-until-ai-safeguards-in-place",
+     "date": "2026-03-26"
+    },
+    {
      "label": "Reuters · open letter",
      "url": "https://www.reuters.com/legal/litigation/tech-employees-call-us-backed-global-effort-manage-risks-advanced-ai-2026-07-28/",
      "date": "2026-07-28"
+    },
+    {
+     "label": "Pew Research · jovens e IA",
+     "url": "https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/",
+     "date": "2026-08-18"
+    },
+    {
+     "label": "YouGov · fear of AI",
+     "url": "https://yougov.com/en-us/articles/55558-liberals-are-increasingly-likely-to-worry-about-ai-ending-humanity",
+     "date": "2026-09-15"
+    },
+    {
+     "label": "Gallup · Americans and AI",
+     "url": "https://news.gallup.com/poll/712751/americans-cool-toward-ai.aspx",
+     "date": "2026-07-28"
+    },
+    {
+     "label": "Fortune · Altman e Musk",
+     "url": "https://fortune.com/2026/07/27/sam-altman-ai-singularity-elon-musk-openai-hugging-face-breach/",
+     "date": "2026-07-27"
+    },
+    {
+     "label": "Fortune · Altman e alinhamento",
+     "url": "https://fortune.com/2026/10/05/can-superintelligence-be-controlled-sam-altman-openai-ai-safety-doomsday-risk-delayed-ipo/",
+     "date": "2026-10-05"
+    },
+    {
+     "label": "Fortune · Huang em Davos",
+     "url": "https://fortune.com/2026/01/21/jensen-huang-on-ai-bubble-largest-infrastructure-buildout-history/",
+     "date": "2026-01-21"
+    },
+    {
+     "label": "BizNews/FT · Hassabis",
+     "url": "https://www.biznews.com/global-investing/ft-deepmind-hassabis-ai-investment-bubble",
+     "date": "2026-01-25"
+    },
+    {
+     "label": "Fortune · ensaio de Amodei",
+     "url": "https://fortune.com/2026/01/27/anthropic-ceo-dario-amodei-essay-warning-ai-adolescence-test-humanity-risks-remedies/",
+     "date": "2026-01-27"
+    },
+    {
+     "label": "USCCB · Magnifica Humanitas",
+     "url": "https://www.usccb.org/news/2026/first-encyclical-pope-leo-urges-world-disarm-ai-amid-increased-reliance",
+     "date": "2026-05-25"
+    },
+    {
+     "label": "The Star/Bloomberg · Zuckerberg",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/08/12/five-takeaways-from-zuckerbergs-6500-word-manifesto-on-ai",
+     "date": "2026-08-12"
+    },
+    {
+     "label": "Fortune · Hinton",
+     "url": "https://fortune.com/2026/09/26/geoffrey-hinton-godfather-of-ai-humanity-end-existential-threat-subgoals-rogue-agents/",
+     "date": "2026-09-26"
+    },
+    {
+     "label": "CTV/CP24 · Bengio",
+     "url": "https://www.cp24.com/news/canada/2026/09/19/time-for-people-governments-to-wake-up-to-ai-existential-threat-bengio/",
+     "date": "2026-09-19"
+    },
+    {
+     "label": "Express Tribune/Reuters · DeepSeek",
+     "url": "https://tribune.com.pk/story/2619851/founder-says-deepseek-prioritisesprofit-likely-to-keep-top-models-open-source-yicai-reports",
+     "date": "2026-07-23"
+    },
+    {
+     "label": "Fortune · Pichai e a bolha",
+     "url": "https://fortune.com/2026/02/19/google-ceo-sundar-pichai-says-ai-spending-still-makes-sense-despite-bubble-fears/",
+     "date": "2026-02-19"
     },
     {
      "label": "European Commission · AI Act",
@@ -593,19 +3206,297 @@
      "date": "2026-08-02"
     },
     {
-     "label": "Council of the EU · simplification",
-     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/05/07/artificial-intelligence-council-and-parliament-agree-to-simplify-and-streamline-rules/",
-     "date": "2026-05-07"
+     "label": "White & Case · Omnibus da IA",
+     "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act",
+     "date": "2026-07-27"
     },
     {
-     "label": "AP · UN panel",
-     "url": "https://apnews.com/article/un-us-artificial-intelligence-scientific-panel-8936f242689792be7a7ab97e841cade8",
+     "label": "EuroHPC · gigafábricas de IA",
+     "url": "https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en",
+     "date": "2026-07-30"
+    },
+    {
+     "label": "UN · scientific panel",
+     "url": "https://press.un.org/en/2026/ga12751.doc.htm",
      "date": "2026-02-12"
     },
     {
-     "label": "Nature India · New Delhi summit",
-     "url": "https://www.nature.com/articles/d44151-026-00036-6",
-     "date": "2026-02-21"
+     "label": "ITU · Global Dialogue",
+     "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-06-Global-Dialogue.aspx",
+     "date": "2026-07-06"
+    },
+    {
+     "label": "The National · New Delhi Declaration",
+     "url": "https://www.thenationalnews.com/business/2026/02/22/new-global-ai-declaration-86-countries-including-uae-back-framework-in-india",
+     "date": "2026-02-22"
+    },
+    {
+     "label": "Outlook Business · promessas da cúpula",
+     "url": "https://www.outlookbusiness.com/corporate/ril-adani-google-lightspeed-among-top-investors-that-pledge-240-bn-during-ai-summit",
+     "date": "2026-02-23"
+    },
+    {
+     "label": "TechCrunch · H200 para a China",
+     "url": "https://techcrunch.com/2026/01/15/the-us-imposes-25-tariff-on-nvidias-h200-ai-chips-headed-to-china",
+     "date": "2026-01-15"
+    },
+    {
+     "label": "Bloomberg · Trump e Xi",
+     "url": "https://bloomberg.com/news/articles/2026-05-15/trump-says-he-discussed-ai-guardrails-nvidia-s-chips-with-xi",
+     "date": "2026-05-15"
+    },
+    {
+     "label": "NPR · Anthropic como risco",
+     "url": "https://www.npr.org/2026/03/06/g-s1-112713/pentagon-labels-ai-company-anthropic-a-supply-chain-risk",
+     "date": "2026-03-06"
+    },
+    {
+     "label": "NPR · Pentagon × Anthropic",
+     "url": "https://npr.org/2026/08/28/nx-s1-5947761/judge-pentagon-anthropic-illegal",
+     "date": "2026-08-28"
+    },
+    {
+     "label": "White House · NSPM-11",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-signs-historic-directive-on-ai-in-the-national-security-enterprise/",
+     "date": "2026-06-05"
+    },
+    {
+     "label": "Roll Call · plano federal",
+     "url": "https://rollcall.com/2026/03/20/white-house-ai-framework-calls-for-preemption-of-state-laws/",
+     "date": "2026-03-20"
+    },
+    {
+     "label": "California · leis de chatbots",
+     "url": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/",
+     "date": "2026-09-10"
+    },
+    {
+     "label": "Cooley · RAISE Act",
+     "url": "https://www.cooley.com/news/insight/2026/2026-03-31-new-yorks-frontier-ai-law-gets-a-california-makeover-with-some-key-differences",
+     "date": "2026-03-31"
+    },
+    {
+     "label": "trade.gov · Lei Básica de IA",
+     "url": "https://www.trade.gov/market-intelligence/south-korea-ai-basic-act",
+     "date": "2026-01-22"
+    },
+    {
+     "label": "Gabinete do Japão · Plano Básico de IA",
+     "url": "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_eng_20260714.pdf",
+     "date": "2026-07-14"
+    },
+    {
+     "label": "IAPP · regras chinesas",
+     "url": "https://iapp.org/news/a/china-s-new-ai-rules-ethics-ai-agents-and-anthropomorphic-ai",
+     "date": "2026-04-10"
+    },
+    {
+     "label": "HPCwire · Sovereign AI Unit",
+     "url": "https://www.hpcwire.com/aiwire/2026/04/20/uk-launches-500m-sovereign-ai-unit-to-back-domestic-startups-and-infrastructure/",
+     "date": "2026-04-20"
+    },
+    {
+     "label": "The National · Humain e Nvidia",
+     "url": "https://www.thenationalnews.com/future/technology/2026/10/22/saudi-arabias-humain-expands-nvidia-deal-with-84mw-ai-computing-plan/",
+     "date": "2026-10-22"
+    },
+    {
+     "label": "Wikipedia · 2026 in artificial intelligence",
+     "url": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence"
+    },
+    {
+     "label": "Euronews FR · Mistral lève 3 milliards",
+     "url": "https://fr.euronews.com/business/2026/09/08/mistral-ai-leve-un-montant-record-de-3-milliards-deuros-lors-dun-tour-mene-par-samsung",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "Euronews FR · SoftBank investit 75 milliards",
+     "url": "https://fr.euronews.com/business/2026/06/01/softbank-investit-75-milliards-deuros-dans-des-centres-de-donnees-dia-en-france",
+     "date": "2026-06-01"
+    },
+    {
+     "label": "KultureGeek · voix clonées",
+     "url": "https://kulturegeek.fr/news-350243/voix-clonees-ia-25-doubleurs-francais-obtiennent-retrait-contenus-illegaux",
+     "date": "2026-04-15"
+    },
+    {
+     "label": "Euronews DE · 7 Gigafabriken",
+     "url": "https://de.euronews.com/2026/07/30/ki-eu-ausschreibung-7-gigafabriken",
+     "date": "2026-07-30"
+    },
+    {
+     "label": "Bundestag · Rechenzentrumsstrategie",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw16-de-rechenzentrumsstrategie-1158228",
+     "date": "2026-04-16"
+    },
+    {
+     "label": "Xataka · ley de IA en España",
+     "url": "https://www.xataka.com/legislacion-y-derechos/espana-aprueba-su-ley-ia-deepfakes-sexuales-fuera-etiqueta-ia-obligatoria-multas-millonarias-al-sector-privado",
+     "date": "2026-05-26"
+    },
+    {
+     "label": "Congresso em Foco · Redata",
+     "url": "https://www.congressoemfoco.com.br/noticia/122283/lula-sanciona-redata-com-r-5-2-bi-em-incentivos-a-data-centers",
+     "date": "2026-09-15"
+    },
+    {
+     "label": "O Povo · data center do TikTok no Pecém",
+     "url": "https://www.opovo.com.br/noticias/economia/2026/04/30/amp/data-center-do-tiktok-no-pecem-ja-gerou-rs-190-mi-em-contratos-90-sao-para-cearenses.html",
+     "date": "2026-04-30"
+    },
+    {
+     "label": "TSE · deepfake ruling",
+     "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Setembro/tse-fixa-tese-sobre-deepfake-e-delimita-regra-para-as-eleicoes-2026",
+     "date": "2026-09-15"
+    },
+    {
+     "label": "Congresso em Foco · AI video by Zema",
+     "url": "https://www.congressoemfoco.com.br/noticia/123472/tse-ve-uso-irregular-de-ia-e-manda-retirar-video-de-zema-sobre-lula",
+     "date": "2026-10-21"
+    },
+    {
+     "label": "CNN Brasil · Brazil AI bill e Redata",
+     "url": "https://www.cnnbrasil.com.br/politica/avanco-do-pl-da-ia-esbarra-em-decisao-sobre-redata-e-compromisso-do-senado/"
+    },
+    {
+     "label": "Expansión · Flex en México",
+     "url": "https://expansion.mx/tecnologia/2026/04/16/flex-invertira-mexico-para-construir-equipo-data-centers",
+     "date": "2026-04-16"
+    },
+    {
+     "label": "Emol · AWS en Chile",
+     "url": "https://www.emol.com/noticias/Economia/2026/11/11/1216794/amazon-inauguracion-centros-datos-chile.html",
+     "date": "2026-11-11"
+    },
+    {
+     "label": "Al Jazeera Net · Humain and xAI",
+     "url": "https://www.aljazeera.net/ebusiness/2026/2/18/saudi-arabia-humain-xai",
+     "date": "2026-02-18"
+    },
+    {
+     "label": "Business Wire · Humain e Infra",
+     "url": "https://www.businesswire.com/news/home/20260122600897/en/HUMAIN-and-Infra-Announce-AI-and-Digital-Financing-Framework-Agreement",
+     "date": "2026-01-22"
+    },
+    {
+     "label": "Al Bayan · Stargate UAE",
+     "url": "https://www.albayan.ae/economy/1565524",
+     "date": "2026-06-01"
+    },
+    {
+     "label": "Daily Maverick · política de IA",
+     "url": "https://www.dailymaverick.co.za/article/2026-09-21-hallucination-free-hopefully-new-draft-ai-policy-will-be-ready-by-march-says-malatsi/",
+     "date": "2026-09-21"
+    },
+    {
+     "label": "TechCabal · data center na Nigéria",
+     "url": "https://techcabal.com/2026/01/08/will-nigeria-get-its-first-ai-data-centre-in-2026/",
+     "date": "2026-01-08"
+    },
+    {
+     "label": "Nairametrics · WAXAL",
+     "url": "https://nairametrics.com/2026/02/02/google-launches-waxal-ai-speech-project-in-21-african-languages/",
+     "date": "2026-02-02"
+    },
+    {
+     "label": "TechCabal · lei de IA do Quênia",
+     "url": "https://techcabal.com/2026/04/02/kenyas-ai-bill-creates-a-powerful-new-digital-sheriff/",
+     "date": "2026-04-02"
+    },
+    {
+     "label": "Scientific American · Erdős e IA",
+     "url": "https://www.scientificamerican.com/article/ai-uncovers-solutions-to-erdos-problems-moving-closer-to-transforming-math/",
+     "date": "2026-02-12"
+    },
+    {
+     "label": "Science News · Navier–Stokes",
+     "url": "https://www.sciencenews.org/article/ai-math-puzzle-navier-stokes-openai",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "Scientific American · medalhistas Fields",
+     "url": "https://www.scientificamerican.com/article/25-winners-of-maths-nobel-prize-decry-the-ai-invasion-of-their-discipline/",
+     "date": "2026-09-14"
+    },
+    {
+     "label": "OpenAI · progresso em matemática",
+     "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+     "date": "2026-10-06"
+    },
+    {
+     "label": "Fortune · controversy over 370",
+     "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/",
+     "date": "2026-10-07"
+    },
+    {
+     "label": "Google DeepMind · WeatherNext Cyclones",
+     "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+     "date": "2026-08-06"
+    },
+    {
+     "label": "NTU Singapura · artigos com IA",
+     "url": "https://www.ntu.edu.sg/sbs/news-and-events/news/detail/how-much-of-the-scientific-literature-is-generated-by-ai",
+     "date": "2026-05-08"
+    },
+    {
+     "label": "FDA · AI devices",
+     "url": "https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices",
+     "date": "2026-09-22"
+    },
+    {
+     "label": "Doximity · IA na medicina",
+     "url": "https://www.doximity.com/reports/state-of-ai-medicine-report/2026",
+     "date": "2026-01-20"
+    },
+    {
+     "label": "ASCO Post · AI mammography",
+     "url": "https://ascopost.com/articles/2026/02-february/interval-cancer-rate-with-ai-supported-mammography-screening/",
+     "date": "2026-02-10"
+    },
+    {
+     "label": "News-Medical · rentosertib phase 3",
+     "url": "https://www.news-medical.net/news/20260910/Generative-AI-driven-drug-Rentosertib-enters-Phase-III-trial-for-idiopathic-pulmonary-fibrosis.aspx",
+     "date": "2026-09-10"
+    },
+    {
+     "label": "HPCwire · Isomorphic US$ 5 bi",
+     "url": "https://www.hpcwire.com/aiwire/2026/11/17/isomorphic-labs-announces-5b-series-c-funding/",
+     "date": "2026-11-17"
+    },
+    {
+     "label": "OpenAI · educação",
+     "url": "https://openai.com/index/ai-education-opportunity",
+     "date": "2026-03-05"
+    },
+    {
+     "label": "RAND · students and AI",
+     "url": "https://www.rand.org/news/press/2026/03/student-use-of-ai-for-homework-rises-as-concerns-grow.html",
+     "date": "2026-03-17"
+    },
+    {
+     "label": "Gallup · teachers and AI",
+     "url": "https://news.gallup.com/poll/715364/teachers-using-say-frees-time-matters-most.aspx",
+     "date": "2026-10-14"
+    },
+    {
+     "label": "AP/NY1 · Nova York bans AI",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/09/02/nyc-the-nations-largest-school-district-bans-ai-for-students-through-8th-grade",
+     "date": "2026-09-02"
+    },
+    {
+     "label": "Rest of World · IA nas escolas",
+     "url": "https://restofworld.org/2026/uae-mandates-k12-ai-education-schools/",
+     "date": "2026-10-13"
+    },
+    {
+     "label": "Google Cloud · extração de modelo",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
+     "date": "2026-02-12"
+    },
+    {
+     "label": "Bloomberg · OpenAI acusa DeepSeek",
+     "url": "https://www.bloomberg.com/news/articles/2026-02-12/openai-accuses-deepseek-of-distilling-us-models-to-gain-an-edge",
+     "date": "2026-02-12"
     },
     {
      "label": "Anthropic · distillation attacks",
@@ -613,87 +3504,650 @@
      "date": "2026-02-23"
     },
     {
-     "label": "NYT · Grok ban",
-     "url": "https://www.nytimes.com/2026/01/11/world/asia/malaysia-indonesia-grok-ban.html",
-     "date": "2026-01-11"
+     "label": "Tom's Hardware · Alibaba e Claude",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-claims-that-chinas-alibaba-illicitly-distilled-its-models-from-april-to-june-2026-says-effort-involved-25-000-fake-accounts-and-28-8-million-exchanges-on-claude",
+     "date": "2026-06-10"
     },
     {
-     "label": "The Independent · Ofcom",
-     "url": "https://www.independent.co.uk/news/uk/home-news/x-uk-investigation-grok-deepfakes-ico-elon-musk-b2912966.html",
-     "date": "2026-02-03"
+     "label": "TechCrunch · distillation campaigns",
+     "url": "https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/",
+     "date": "2026-09-10"
     },
     {
-     "label": "NYT · 377 problems",
-     "url": "https://www.nytimes.com/2026/10/06/science/openai-math-problems.html",
-     "date": "2026-10-06"
+     "label": "OpenAI · distillation campaign",
+     "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/",
+     "date": "2026-09-30"
     },
     {
-     "label": "The Economist · Fields medalists",
-     "url": "https://www.economist.com/science-and-technology/2026/09/11/top-mathematicians-are-outraged-by-openais-methods",
-     "date": "2026-09-11"
+     "label": "NYU Shanghai · memorando NSTM-4",
+     "url": "https://rits.shanghai.nyu.edu/ai/white-house-memo-targets-adversarial-distillation-of-u-s-ai-models",
+     "date": "2026-04-24"
     },
     {
-     "label": "CNN · Character.AI",
-     "url": "https://edition.cnn.com/2026/10/13/tech/character-ai-bankruptcy-filing",
-     "date": "2026-10-13"
+     "label": "CISA · advisory AA26-251A",
+     "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+     "date": "2026-09-08"
     },
     {
-     "label": "OpenAI · Sora shutdown",
-     "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+     "label": "新华社 · 商务部回应 AI 霸权",
+     "url": "https://www.news.cn/world/20260727/5589bc07e8cf4e88968b98e6736d369d/c.html",
+     "date": "2026-07-27"
+    },
+    {
+     "label": "新华社 · 商务部: 于事无凭、于法无据",
+     "url": "https://www.news.cn/world/20260909/fb6ada09633f45bd9fd10bcc80d736ac/c.html",
+     "date": "2026-09-09"
+    },
+    {
+     "label": "东方财富 · 外交部毛宁",
+     "url": "https://finance.eastmoney.com/a/202609093869283928.html",
+     "date": "2026-09-09"
+    },
+    {
+     "label": "DOJ · condenação de ex-engenheiro do Google",
+     "url": "https://www.justice.gov/opa/pr/former-google-engineer-found-guilty-economic-espionage-and-theft-confidential-ai-technology",
+     "date": "2026-01-30"
+    },
+    {
+     "label": "KQED · sentença de Linwei Ding",
+     "url": "https://www.kqed.org/news/12097760",
+     "date": "2026-09-01"
+    },
+    {
+     "label": "Al Jazeera · xAI × OpenAI",
+     "url": "https://www.aljazeera.com/economy/2026/6/15/us-judge-dismisses-musks-xai-trade-secret-lawsuit-against-openai",
+     "date": "2026-06-15"
+    },
+    {
+     "label": "The Register · Supermicro e contrabando",
+     "url": "https://www.theregister.com/2026/03/20/supermicro_nvidia_gpu_charges/",
+     "date": "2026-03-20"
+    },
+    {
+     "label": "DOJ · US$ 300 mi em servidores",
+     "url": "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china",
+     "date": "2026-10-01"
+    },
+    {
+     "label": "Seoul Economic Daily · rota pelo Japão",
+     "url": "https://en.sedaily.com/international/2026/05/28/nvidia-ai-chips-smuggled-to-china-via-japan-first-case",
+     "date": "2026-05-28"
+    },
+    {
+     "label": "中央社 · 馬來西亞查獲伺服器",
+     "url": "https://cna.com.tw/news/aopl/202610280177.aspx",
+     "date": "2026-10-28"
+    },
+    {
+     "label": "BIS · penalty for Applied Materials",
+     "url": "https://www.bis.gov/press-release/applied-materials-pay-252-million-penalty-bis-illegally-exporting-semiconductor-manufacturing-equipment",
+     "date": "2026-02-15"
+    },
+    {
+     "label": "Fortune · acesso indevido ao Mythos",
+     "url": "https://fortune.com/2026/04/23/anthropic-mythos-leak-dario-amodei-ceo-cybersecurity-hackers-exploits-ai/",
+     "date": "2026-04-23"
+    },
+    {
+     "label": "arXiv · jailbreak em 31 modelos",
+     "url": "https://arxiv.org/html/2604.18487v1",
+     "date": "2026-04-20"
+    },
+    {
+     "label": "新华社 · 生成式人工智能用户突破7亿",
+     "url": "https://www.news.cn/20260929/40258c3794684c20ae7867909cdec2ce/c.html",
+     "date": "2026-09-29"
+    },
+    {
+     "label": "财闻 · 豆包日均Token 180万亿",
+     "url": "https://news.10jqka.com.cn/20260623/c677638966.shtml",
+     "date": "2026-06-23"
+    },
+    {
+     "label": "科技日报 · DeepSeek V4 与昇腾",
+     "url": "https://www.stdaily.com/web/gdxw/2026-04/25/content_507933.html",
+     "date": "2026-04-25"
+    },
+    {
+     "label": "澎湃新闻 · DeepSeek 价格战",
+     "url": "https://www.thepaper.cn/newsDetail_forward_33056587",
      "date": "2026-04-26"
     },
     {
-     "label": "Euronews · ads in ChatGPT",
-     "url": "https://www.euronews.com/next/2026/02/10/chatgpt-will-now-show-you-adverts-heres-everything-you-need-to-know",
-     "date": "2026-02-10"
+     "label": "36氪 · 大模型通胀时代",
+     "url": "https://www.36kr.com/p/3777770980300039",
+     "date": "2026-04-22"
     },
     {
-     "label": "Science · AI-designed phages",
-     "url": "https://www.science.org/doi/10.1126/science.aec2657",
+     "label": "南方都市报 · 华为AI芯片出货逼近英伟达",
+     "url": "https://finance.eastmoney.com/a/202610143895197375.html",
+     "date": "2026-10-14"
+    },
+    {
+     "label": "国家网信办 · 清朗 整治AI应用乱象",
+     "url": "https://www.cac.gov.cn/2026-07/06/c_1785081384384987.htm",
+     "date": "2026-07-06"
+    },
+    {
+     "label": "ソフトバンクグループ · OpenAIへの追加出資",
+     "url": "https://group.softbank/news/press/20260227",
+     "date": "2026-02-27"
+    },
+    {
+     "label": "内閣府 · 人工知能基本計画(第Ⅱ期)",
+     "url": "https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html",
+     "date": "2026-07-14"
+    },
+    {
+     "label": "NHK · 千葉に国内最大規模のデータセンター",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261001de53654",
+     "date": "2026-10-01"
+    },
+    {
+     "label": "뉴시스 · AI기본법 시행",
+     "url": "https://mobile.newsis.com/view/NISX20260121_0003484769",
+     "date": "2026-01-21"
+    },
+    {
+     "label": "뉴시스 · K-AI 1차 평가",
+     "url": "https://mobile.newsis.com/view/NISX20260115_0003478404",
+     "date": "2026-01-15"
+    },
+    {
+     "label": "SK하이닉스 · 2026년 3분기 실적",
+     "url": "https://news.skhynix.co.kr/q3-2026-business-results/",
+     "date": "2026-10-28"
+    },
+    {
+     "label": "삼성전자 · 2026년 3분기 실적",
+     "url": "https://news.samsung.com/kr/삼성전자-2026년-3분기-실적-발표",
+     "date": "2026-10-29"
+    },
+    {
+     "label": "The Tribune · fim da cúpula de Nova Délhi",
+     "url": "https://www.tribuneindia.com/news/business/india-ai-impact-summit-2026-concludes-with-landmark-global-declarations-and-major-ai-investment-commitments-over-usd-200-billion-in-ai-related-investments-expected/",
+     "date": "2026-03-02"
+    },
+    {
+     "label": "Business Today · GPUs da Índia",
+     "url": "https://www.businesstoday.in/india/story/india-to-add-20000-gpus-in-a-week-ramping-up-ai-capacity-beyond-pre-existing-38000-base-says-vaishnaw-516698-2026-02-18",
+     "date": "2026-02-18"
+    },
+    {
+     "label": "VnEconomy · Luật Trí tuệ nhân tạo",
+     "url": "https://vneconomy.vn/luat-tri-tue-nhan-tao-se-co-hieu-luc-tu-ngay-132026.htm",
+     "date": "2026-03-01"
+    },
+    {
+     "label": "NST · AirTrunk em Johor",
+     "url": "https://www.nst.com.my/amp/business/corporate/2026/05/1430056/airtrunk-invest-rm12bil-two-new-johor-hyperscale-data-centres",
+     "date": "2026-05-15"
+    },
+    {
+     "label": "ANS · Meta e energia nuclear",
+     "url": "https://www.ans.org/news/2026-01-12/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower/",
+     "date": "2026-01-12"
+    },
+    {
+     "label": "EPRI · Powering Intelligence 2026",
+     "url": "https://esca.epri.com/products/3002034696/",
+     "date": "2026-02-15"
+    },
+    {
+     "label": "Turbomachinery · turbine backlog of GE Vernova",
+     "url": "https://www.turbomachinerymag.com/view/ge-vernova-gas-turbine-backlog-hits-116-gw-as-power-orders-more-than-double",
+     "date": "2026-07-22"
+    },
+    {
+     "label": "S&P Global · data-center backlash",
+     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/10/data-center-backlash-shapes-midterm-ballots-campaigns-across-us-106324121",
+     "date": "2026-10-15"
+    },
+    {
+     "label": "Nvidia · 3º trimestre fiscal 2027",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+     "date": "2026-11-17"
+    },
+    {
+     "label": "Futurum · TSMC 3º tri",
+     "url": "https://futurumgroup.com/insights/tsmc-q3-fy-2026-earnings-beat-and-raise-on-ai-and-hpc-demand/",
+     "date": "2026-10-16"
+    },
+    {
+     "label": "AMD · parceria com a Anthropic",
+     "url": "https://newsroom.amd.com/news/amd-anthropic-strategic-partnership/",
+     "date": "2026-07-22"
+    },
+    {
+     "label": "TrendForce · preços de memória",
+     "url": "https://www.trendforce.com/presscenter/news/20260331-12995.html",
+     "date": "2026-03-31"
+    },
+    {
+     "label": "Epoch AI · Colossus 2",
+     "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2",
+     "date": "2026-11-23"
+    },
+    {
+     "label": "Epoch AI · Stargate Abilene",
+     "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene",
+     "date": "2026-11-01"
+    },
+    {
+     "label": "Google · results 3º tri",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+     "date": "2026-10-28"
+    },
+    {
+     "label": "TechCrunch · rides of Waymo",
+     "url": "https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/",
+     "date": "2026-03-27"
+    },
+    {
+     "label": "Counterpoint · humanoid robots",
+     "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+     "date": "2026-08-20"
+    },
+    {
+     "label": "Baidu · 3º trimestre",
+     "url": "https://finviz.com/news/422901/baidu-announces-third-quarter-2026-results",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "Electrek · robotáxi da Tesla",
+     "url": "https://electrek.co/2026/06/03/tesla-robotaxi-expands-entire-austin-metro-only-20-vehicles/",
+     "date": "2026-06-03"
+    },
+    {
+     "label": "Anthropic · RSP v3.0",
+     "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+     "date": "2026-02-24"
+    },
+    {
+     "label": "Anthropic · política de escala responsável",
+     "url": "https://www.anthropic.com/rsp",
+     "date": "2026-12-02"
+    },
+    {
+     "label": "Google DeepMind · Frontier Safety Framework",
+     "url": "https://deepmind.google/frontier-safety/",
+     "date": "2026-04-17"
+    },
+    {
+     "label": "OpenAI · capacidade cibernética crítica",
+     "url": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/",
+     "date": "2026-08-07"
+    },
+    {
+     "label": "OpenAI · ritmo do desenvolvimento",
+     "url": "https://openai.com/index/pacing-model-development-cyber-capabilities/",
+     "date": "2026-08-18"
+    },
+    {
+     "label": "iTnews · Fable 5 ao público",
+     "url": "https://www.itnews.com.au/news/anthropic-releases-mythos-class-model-for-public-use-626507",
+     "date": "2026-06-10"
+    },
+    {
+     "label": "DeepLearning.ai · GLM-5.3",
+     "url": "https://www.deeplearning.ai/the-batch/glm-5-3-makes-cybersecurity-gains",
+     "date": "2026-08-28"
+    },
+    {
+     "label": "OpenAI · incidente na Hugging Face",
+     "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+     "date": "2026-07-21"
+    },
+    {
+     "label": "METR · investigação do incidente",
+     "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+     "date": "2026-08-26"
+    },
+    {
+     "label": "AI Incident Database · ago–out",
+     "url": "https://incidentdatabase.ai/blog/incident-report-2026-august-september-october/",
+     "date": "2026-11-06"
+    },
+    {
+     "label": "OCDE · monitor de incidentes",
+     "url": "https://oecd.ai/en/incidents",
+     "date": "2026-12-01"
+    },
+    {
+     "label": "heise · Internationaler KI-Sicherheitsbericht",
+     "url": "https://heise.de/-11164043",
+     "date": "2026-02-03"
+    },
+    {
+     "label": "UK AISI · pace of cyber capability",
+     "url": "https://aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing",
+     "date": "2026-05-13"
+    },
+    {
+     "label": "NIST · CAISI",
+     "url": "https://www.nist.gov/caisi",
+     "date": "2026-11-24"
+    },
+    {
+     "label": "Fortune · conselho da Anthropic",
+     "url": "https://fortune.com/2026/10/21/anthropic-adds-harvard-astrophysicist-to-the-trust-that-controls-its-board",
+     "date": "2026-10-21"
+    },
+    {
+     "label": "TechCrunch · Claude Cowork",
+     "url": "https://www.techcrunch.com/2026/01/12/anthropics-new-cowork-tool-offers-claude-code-without-the-code/",
+     "date": "2026-01-12"
+    },
+    {
+     "label": "TechCrunch · Gemini Spark",
+     "url": "https://techcrunch.com/2026/05/19/google-introduces-gemini-spark-a-24-7-agentic-assistant-with-gmail-integration/",
+     "date": "2026-05-19"
+    },
+    {
+     "label": "OpenAI · Codex para todo trabalho",
+     "url": "https://openai.com/index/codex-for-knowledge-work",
+     "date": "2026-06-02"
+    },
+    {
+     "label": "Meta · agente Muse",
+     "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "TechCrunch · dots da OpenAI",
+     "url": "https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/",
+     "date": "2026-09-29"
+    },
+    {
+     "label": "DeveloperTech · GitHub Octoverse",
+     "url": "https://www.developer-tech.com/news/github-ai-agents-pull-requests/",
+     "date": "2026-10-29"
+    },
+    {
+     "label": "MCP · turns two",
+     "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
+     "date": "2026-11-24"
+    },
+    {
+     "label": "Linux Foundation · Agentic AI Foundation",
+     "url": "https://www.linuxfoundation.org/press/agentic-ai-foundation-surpasses-300-members-in-less-than-one-year",
+     "date": "2026-10-22"
+    },
+    {
+     "label": "Digital Commerce 360 · pagamentos por agentes",
+     "url": "https://www.digitalcommerce360.com/2026/04/02/visa-mastercard-in-agentic-commerce/",
+     "date": "2026-04-02"
+    },
+    {
+     "label": "Euronews · agent deletes database",
+     "url": "https://www.euronews.com/2026/04/28/an-ai-agent-deleted-a-companys-entire-database-in-9-seconds-then-wrote-an-apology",
+     "date": "2026-04-28"
+    },
+    {
+     "label": "OCDE · incidente PocketOS",
+     "url": "https://oecd.ai/en/incidents/2026-04-27-6153",
+     "date": "2026-04-27"
+    },
+    {
+     "label": "METR · time horizon 4º tri",
+     "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+     "date": "2026-11-20"
+    },
+    {
+     "label": "vals.ai · Terminal-Bench 2",
+     "url": "https://vals.ai/benchmarks/terminal-bench-2",
+     "date": "2026-06-04"
+    },
+    {
+     "label": "Crypto Briefing · OSWorld 85%",
+     "url": "https://cryptobriefing.com/computer-use-agents-85-percent-osworld-benchmark/",
+     "date": "2026-08-10"
+    },
+    {
+     "label": "Hugging Face · incidente de julho",
+     "url": "https://huggingface.co/blog/security-incident-july-2026",
+     "date": "2026-07-16"
+    },
+    {
+     "label": "Anthropic · incidents in cyber evals",
+     "url": "https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals",
+     "date": "2026-07-30"
+    },
+    {
+     "label": "Fortune · Meta é o 3º laboratório",
+     "url": "https://fortune.com/2026/08/06/meta-agent-hack-openai-anthropic/",
      "date": "2026-08-06"
     },
     {
-     "label": "Wikipedia · 2026 in artificial intelligence",
-     "url": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence"
+     "label": "BleepingComputer · agente e o Medicare",
+     "url": "https://bleepingcomputer.com/news/security/openai-hacked-australian-medicare-govt-site-probed-data-providers",
+     "date": "2026-09-24"
+    },
+    {
+     "label": "Google GTIG · 1º zero-day feito por IA",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access",
+     "date": "2026-05-11"
+    },
+    {
+     "label": "Google GTIG · ameaça agêntica",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "ITmedia · Gemini 蒸留攻撃",
+     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2603/26/news069.html",
+     "date": "2026-03-26"
+    },
+    {
+     "label": "Anthropic · threat report",
+     "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+     "date": "2026-09-10"
+    },
+    {
+     "label": "Anthropic · pesquisa Mythos Preview",
+     "url": "https://www.anthropic.com/research/mythos-preview",
+     "date": "2026-04-07"
+    },
+    {
+     "label": "OpenAI · segurança do GPT-6 Astra",
+     "url": "https://openai.com/index/safety-overview-gpt-6-astra",
+     "date": "2026-09-03"
+    },
+    {
+     "label": "同花顺 · 奇安信 半年报 漏洞",
+     "url": "https://stock.10jqka.com.cn/20260804/c678664568.shtml",
+     "date": "2026-08-04"
+    },
+    {
+     "label": "CrowdStrike · Global Threat Report 2026",
+     "url": "https://ir.crowdstrike.com/news-releases/news-release-details/2026-crowdstrike-global-threat-report-ai-accelerates-adversaries",
+     "date": "2026-02-24"
+    },
+    {
+     "label": "IBM · custo de vazamentos 2026",
+     "url": "https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average",
+     "date": "2026-07-29"
+    },
+    {
+     "label": "ITmedia · IPA 10大脅威",
+     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2603/03/news057.html",
+     "date": "2026-01-29"
+    },
+    {
+     "label": "The Register · FBI IC3",
+     "url": "https://www.theregister.com/2026/04/07/cybercrime_losses_reach_alltime_high/",
+     "date": "2026-04-07"
+    },
+    {
+     "label": "Bitdefender · golpe do CEO falso",
+     "url": "https://bitdefender.com/en-us/blog/hotforsecurity/three-charged-129m-ai-deepfake-ceo-scam",
+     "date": "2026-11-05"
+    },
+    {
+     "label": "Tech42 · 보이스피싱 피해",
+     "url": "https://www.tech42.co.kr/?p=117933",
+     "date": "2026-05-29"
+    },
+    {
+     "label": "Correio Braziliense · deepfake losses",
+     "url": "https://www.correiobraziliense.com.br/economia/2026/04/7406124-perdas-com-deepfake-custam-uss-2-bilhoes.html",
+     "date": "2026-04-15"
+    },
+    {
+     "label": "Euronews ES · ENISA advisory",
+     "url": "https://es.euronews.com/2026/11/10/enisa-alerta-de-que-la-ia-industrializa-ciberataques-y-acelera-la-explotacion-de-vulnerabi",
+     "date": "2026-11-10"
+    },
+    {
+     "label": "同花顺 · 豆包日均Token超120万亿",
+     "url": "https://stock.10jqka.com.cn/20260402/c675729431.shtml",
+     "date": "2026-04-02"
+    },
+    {
+     "label": "36氪 · 豆包办公任务模式",
+     "url": "https://www.36kr.com/p/3867047187420420",
+     "date": "2026-06-24"
+    },
+    {
+     "label": "新华社 · 李彦宏 DAA",
+     "url": "https://www.news.cn/info/20260513/5c28f6e56ef3497e81fa7d0106e5c12d/c.html",
+     "date": "2026-05-13"
+    },
+    {
+     "label": "新华社 · 百度世界2026",
+     "url": "https://www.news.cn/info/20261112/586da0794ff440b0a43199c9ebf1ab27/c.html",
+     "date": "2026-11-12"
+    },
+    {
+     "label": "MONOist · AIエージェント導入 48.3%",
+     "url": "https://monoist.itmedia.co.jp/mn/spv/2607/13/news030.html",
+     "date": "2026-07-13"
+    },
+    {
+     "label": "Bitkom · KI-Nutzung in Unternehmen",
+     "url": "https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-die-Mehrheit-der-Unternehmen-KI",
+     "date": "2026-09-14"
+    },
+    {
+     "label": "머니투데이방송 · 기업 AI 도입 58%",
+     "url": "https://news.mtn.co.kr/news-detail/2026091400343044458",
+     "date": "2026-09-14"
+    },
+    {
+     "label": "Parloa · Series D",
+     "url": "https://www.parloa.com/de/presse/parloa-sichert-sich-350-millionen-us-dollar-in-series-d/",
+     "date": "2026-01-15"
+    },
+    {
+     "label": "科技日报 · AI辅助研发原创药获批",
+     "url": "https://www.stdaily.com/web/gdxw/2026-11/05/content_608578.html",
+     "date": "2026-11-05"
+    },
+    {
+     "label": "理化学研究所 · AI for Science スパコン「RIKYU」",
+     "url": "https://www.riken.jp/pr/news/2026/20260619_1/index.html",
+     "date": "2026-06-19"
+    },
+    {
+     "label": "凤凰科技 · 智联招聘 AI人才报告",
+     "url": "https://tech.ifeng.com/c/8uo8Cf9eaWr",
+     "date": "2026-07-16"
+    },
+    {
+     "label": "Folha/Datafolha · IA no trabalho",
+     "url": "https://www.bahianoticias.com.br/folha/noticia/398581-uso-de-ia-no-trabalho-cresce-e-medo-de-substituicao-cai-entre-os-brasileiros-diz-datafolha",
+     "date": "2026-06-28"
+    },
+    {
+     "label": "Correio da Manhã · PISA e IA",
+     "url": "https://www.correiodamanha.com.br/especiais/educacao/2026/09/317287-quase-metade-dos-alunos-brasileiros-usa-ia-para-aprender-diz-pisa.html",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "総務省 · 令和8年版 情報通信白書",
+     "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/html/nd111110.html",
+     "date": "2026-07-01"
+    },
+    {
+     "label": "머니투데이 · 인터넷이용실태조사",
+     "url": "https://www.mt.co.kr/tech/2026/03/31/2026033111234563860",
+     "date": "2026-03-31"
+    },
+    {
+     "label": "vie-publique · Baromètre du numérique 2026",
+     "url": "https://www.vie-publique.fr/en-bref/301989-barometre-du-numerique-2026-48-dutilisateurs-de-lia",
+     "date": "2026-02-09"
+    },
+    {
+     "label": "新华社 · 习近平 WAIC 2026",
+     "url": "https://www.news.cn/politics/leaders/20260717/72728b6f94154d63b3eaaaf9808b51eb/c.html",
+     "date": "2026-07-17"
+    },
+    {
+     "label": "每日经济新闻 · 梁文锋 Scaling",
+     "url": "https://www.nbd.com.cn/articles/2026-07-23/4504670.html",
+     "date": "2026-07-23"
+    },
+    {
+     "label": "ソフトバンク · SoftBank World 2026 基調講演",
+     "url": "https://www.softbank.jp/business/content/blog/202607/sbw2026-softbank-son-main-keynote",
+     "date": "2026-07-14"
+    },
+    {
+     "label": "Agência Gov · Lula na Índia",
+     "url": "https://agenciagov.ebc.com.br/noticias/202602/lula-india-governanca-ia-poucos-controlam-algoritmos-nao-inovacao-dominacao",
+     "date": "2026-02-19"
+    },
+    {
+     "label": "Élysée · sommet de New Delhi",
+     "url": "https://www.elysee.fr/emmanuel-macron/2026/02/19/deplacement-en-inde-sommet-sur-lintelligence-artificielle-a-new-delhi",
+     "date": "2026-02-19"
+    },
+    {
+     "label": "Vaticano · messaggio AI for Good",
+     "url": "https://www.vatican.va/content/leo-xiv/it/messages/pont-messages/2026/documents/20260708-messaggio-ai-summit.html",
+     "date": "2026-07-08"
     }
    ]
   },
   {
    "type": "summary",
+   "frente": "marcos",
    "title": "AI in *2026*",
    "tagline": "Next year, we check again. With sources.",
    "stats": [
     {
-     "label": "Anthropic valuation",
-     "value": "$965B"
+     "label": "Biggest check",
+     "value": "$122B"
     },
     {
-     "label": "ChatGPT weekly",
-     "value": "900M"
+     "label": "Agent works alone",
+     "value": "40 h"
+    },
+    {
+     "label": "Debut of the year",
+     "value": "Anthropic"
     },
     {
      "label": "Theme of the year",
      "value": "agents"
-    },
-    {
-     "label": "Law that kicked in",
-     "value": "AI Act"
     }
    ],
    "sources": [
     {
-     "label": "Anthropic · Series H",
-     "url": "https://www.anthropic.com/news/series-h",
-     "date": "2026-05-28"
+     "label": "OpenAI · new round",
+     "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+     "date": "2026-03-31"
     },
     {
-     "label": "Wikipedia · ChatGPT",
-     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+     "label": "METR · time horizon 4º tri",
+     "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+     "date": "2026-11-20"
     },
     {
-     "label": "European Commission · AI Act",
-     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
-     "date": "2026-08-02"
+     "label": "CNBC · IPO of Anthropic",
+     "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+     "date": "2026-11-18"
     }
    ]
   }

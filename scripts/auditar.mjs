@@ -65,6 +65,10 @@ async function audit(file, [w, h]) {
       for (let a = 0; a < rects.length; a++) for (let b = a + 1; b < rects.length; b++) {
         const [ea, ra] = rects[a], [eb, rb] = rects[b];
         if (ea.contains(eb) || eb.contains(ea)) continue;
+        // cartas empilhadas no baralho se cobrem de propósito: só compara textos da mesma carta
+        const ca = ea.closest(".tc"), cb = eb.closest(".tc"); if (ca && cb && ca !== cb) continue;
+        // carta girando no meio da animação do baralho: a caixa delimitadora cresce e acusa sobreposição falsa
+        if (ca && ca === cb) { let rot = false; for (let q = ca; q && q !== sc; q = q.parentElement) { const qs = getComputedStyle(q), m = new DOMMatrix(qs.transform); if (Math.abs(m.b) > .01 || Math.abs(m.c) > .01 || (qs.rotate && !/^(none|0deg)$/.test(qs.rotate)) || qs.translate !== "none" && qs.translate !== "0px") { rot = true; break; } } if (rot) continue; }
         const ix = Math.min(ra.right, rb.right) - Math.max(ra.left, rb.left), iy = Math.min(ra.bottom, rb.bottom) - Math.max(ra.top, rb.top);
         // só conta quando as linhas de texto se cobrem de fato (a caixa de letras grandes tem folga acima das maiúsculas)
         if (ix > 3 && iy > .45 * Math.min(ra.height, rb.height)) out.push(`sobreposto: ${name(ea)} × ${name(eb)}`);

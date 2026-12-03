@@ -1,87 +1,114 @@
 # retro-skill
 
-Uma skill para o Claude que cria **retrospectivas animadas no estilo stories** (como o Spotify Wrapped): cenas em tela cheia, contagens animadas, cartas colecionáveis e fundos generativos em WebGL, para qualquer tema: WhatsApp, tempo de tela, pedidos da empresa, leitura, saúde, um projeto, um relacionamento e mais.
-
-Cada retro é um único arquivo HTML, sem dependências de JavaScript externas, que pode ser compartilhado ou exportado como vídeo vertical (1080×1920).
-
-## Exemplos
-
-Capas geradas a partir dos exemplos em `examples/` (dados fictícios, marcados com "Dados de exemplo"):
+A Claude skill that builds **navigable, stories-style retrospectives**, like Spotify Wrapped, about anything: your year on WhatsApp, food delivery or LinkedIn, a company's orders, your reading, your health, a project, or a whole public topic such as **the year of AI around the world**.
 
 <p align="center">
-  <img src="docs/images/whatsapp-familia.jpg" width="200" alt="Capa: O ano do grupo Família Oliveira">
-  <img src="docs/images/pedidos-empresa.jpg" width="200" alt="Capa: Café Aurora, o ano em pedidos">
-  <img src="docs/images/leitura.jpg" width="200" alt="Capa: Seu ano em livros">
-  <img src="docs/images/perda-de-peso.jpg" width="200" alt="Capa: Seu ano de cuidado">
+  <img src="docs/images/ia-teaser.webp" width="300" alt="Animated preview of the retro “2026, the year of AI”: cover, model cards, the held-back model, the biggest checks and the summary">
 </p>
 
-## Como funciona
+Every retro is **a single HTML file** that opens on a phone or a desktop, offline, with nothing to install. Viewers move at their own pace: swipe sideways or up and down, tap to advance, press and hold to see the scene without controls. The skill also exports images, video and a ready-to-post kit for Instagram, LinkedIn, X and TikTok.
 
-Toda retro é um `story.json`: uma lista de cenas, cada uma com um `type` (por exemplo `bigNumber`, `topList`, `countdown`, `hero`, `heatmap`, `trend`, `persona`, `summary`) e seus dados. O runtime sabe desenhar e animar as cenas; o conteúdo decide o que é mostrado.
+The skill itself speaks Portuguese (its instructions are in Portuguese) and produces retros in **Portuguese or English**.
 
-O fluxo da skill:
+## Example: 2026, the year of AI
 
-1. Entender o tema, o período e o tom.
-2. Reunir os dados (exportações oficiais, prints, planilhas, arquivos locais ou entrevista), ou montar dados de exemplo coerentes.
-3. Escolher de 8 a 12 cenas com arco narrativo.
-4. Gerar o HTML com `scripts/build.py`.
-5. Entregar pela galeria com `scripts/entregar.py`: HTML, capa, imagens de cada cena, vídeo opcional e uma página `index.html`.
+Built in **research mode**: 271 facts and 280 sources in 11 languages, organized into 13 chapters. Every number on screen links to its source through the ⓘ button of its scene.
 
-Os detalhes ficam em [`SKILL.md`](SKILL.md), [`references/coleta.md`](references/coleta.md) (como coletar dados) e [`references/jornada.md`](references/jornada.md) (estrutura narrativa).
+<p align="center">
+  <img src="docs/images/ia-cenas.jpg" alt="Six scenes from the AI retro: cover, the year in 12 covers, model cards, Claude Mythos Preview, the biggest checks, and US versus China">
+</p>
 
-## Instalação
+## More examples
 
-Clone o repositório na pasta de skills do Claude:
+Sample data, marked with a “sample data” badge:
 
-```bash
-git clone https://github.com/Everton-baptista/retro-skill.git
-```
+<p align="center">
+  <img src="docs/images/whatsapp-familia.jpg" width="180" alt="Cover: the Oliveira family group chat year">
+  <img src="docs/images/pedidos-empresa.jpg" width="180" alt="Cover: Café Aurora, a year of orders">
+  <img src="docs/images/leitura.jpg" width="180" alt="Cover: your year in books">
+  <img src="docs/images/perda-de-peso.jpg" width="180" alt="Cover: your year of self-care">
+</p>
 
-Para exportar vídeo e imagens, instale as dependências (Playwright) e tenha `ffmpeg` disponível:
+## Share it on social media
 
-```bash
-cd retro-skill
-npm install
-```
+`scripts/redes.py` picks the strongest scenes and renders them in each network's format, with captions within each character limit and alt text for every image:
 
-## Uso rápido
+<p align="center">
+  <img src="docs/images/redes.jpg" alt="Social kit: 9:16 stories, 4:5 carousel for Instagram and LinkedIn, square and 16:9 for X">
+</p>
 
-Gerar o HTML de um exemplo:
-
-```bash
-python3 scripts/build.py examples/whatsapp-familia.json
-```
-
-Entrega completa (HTML, capa, imagens e galeria):
-
-```bash
-python3 scripts/entregar.py examples/pedidos-empresa.json --out minhas-retros
-```
-
-Com vídeo MP4 e arquivo ZIP:
-
-```bash
-python3 scripts/entregar.py examples/leitura.json --out minhas-retros --video --zip
-```
-
-Para ver a galeria, sirva a pasta localmente:
-
-```bash
-python3 -m http.server -d minhas-retros
-```
-
-## Estrutura
-
-| Pasta | Conteúdo |
+| Network | Format |
 |---|---|
-| `SKILL.md` | Instruções da skill para o Claude |
-| `runtime/` | Motor de animação, estilos e fundos WebGL |
-| `scripts/` | Build, entrega, exportação, importação de dados e auditoria |
-| `examples/` | Histórias de exemplo com dados fictícios |
-| `retros/` | Retros de exemplo já geradas em JSON |
-| `references/` | Guias de coleta de dados e de roteiro |
-| `docs/images/` | Imagens usadas neste README |
+| Instagram and Facebook Stories, TikTok, WhatsApp Status, Shorts | 1080×1920 images and a teaser video |
+| Instagram feed | 1080×1350 (4:5) carousel and 4:5 video |
+| LinkedIn | PDF document that becomes a swipeable carousel, 4:5 images or video |
+| X | up to four 4:5 images, a 16:9 image, or video |
 
-## Dados de exemplo
+## What's inside
 
-Os arquivos em `examples/` usam dados fictícios e são marcados com o selo "Dados de exemplo" (`"mock": true`). Use-os como ponto de partida para criar a sua própria retro.
+- **30+ scene types:** giant numbers, rankings, countdowns, holographic collectible cards, clock, calendar heatmap, map, records, versus, headlines wall, quotes, the year in 12 months, chapters, receipt, summary and more.
+- **Visuals:** generative WebGL backgrounds, 3D objects (Fluent Emoji), brand logos (Simple Icons), icons (Lucide) and GSAP animation.
+- **Data without integrations:** importers for the official exports of WhatsApp, Spotify, Instagram, TikTok, YouTube, Netflix, Apple Health, Strava, Goodreads, calendars, email, photos, bank statements and git. It can also read an open LinkedIn analytics dashboard in the browser, read-only.
+- **Research mode for public topics:** a facts base with source, language and confidence for every fact. A checker flags thin topics, dead links, and any number on screen that isn't backed by the base.
+- **Portuguese and English**, with an automatic audit for clipped text on 5 screen sizes and a test suite.
+
+## Install
+
+Clone into Claude's skills folder:
+
+```bash
+git clone https://github.com/Everton-baptista/retro-skill.git ~/.claude/skills/retro
+```
+
+To export images, video and the social kit, install Playwright and Pillow and have `ffmpeg` on your PATH (Python 3.10+, Node 18+):
+
+```bash
+cd ~/.claude/skills/retro
+npm install && npx playwright install chromium
+pip install -r requirements.txt
+npm test
+```
+
+Then just ask Claude: *“make a retro of my year on WhatsApp”*, *“a year-in-review for the company from this spreadsheet”* or *“the 2026 retrospective of the Brazilian economy”*.
+
+## Use it directly
+
+```bash
+python3 scripts/build.py examples/whatsapp-familia.json                        # build the HTML
+python3 scripts/entregar.py examples/leitura.json --out my-retros              # HTML, cover, images and gallery
+python3 scripts/entregar.py examples/leitura.json --out my-retros --redes --video   # plus the social kit
+python3 -m http.server -d my-retros                                             # open the gallery
+```
+
+Research mode for public topics:
+
+```bash
+python3 scripts/pesquisa.py novo "AI in the world" --de 2026-01-01 --ate 2026-12-02 -o research.json
+python3 scripts/pesquisa.py conferir research.json --story retro.json --estrito   # every number on screen is in the base
+python3 scripts/pesquisa.py links research.json                                  # dead links
+```
+
+## Project layout
+
+| Path | Contents |
+|---|---|
+| `SKILL.md` | The skill's instructions for Claude |
+| `runtime/` | Player, styles, WebGL backgrounds and bundled libraries |
+| `scripts/` | Build, delivery, export, social kit, importers, research checker, audit and tests |
+| `references/` | Guides for data collection, storytelling and research mode |
+| `examples/` | Sample stories with made-up data |
+| `retros/` | The AI retro, with its facts base and generator |
+| `pessoal/` | Your own retros with personal data (git-ignored) |
+| `docs/images/` | Images for this README |
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Run `npm test` before opening a pull request.
+
+## Credits
+
+GSAP (GreenSock/Webflow no-charge license), canvas-confetti (ISC), Lucide (ISC), Simple Icons (CC0), Microsoft Fluent Emoji (MIT), Natural Earth via world-atlas (public domain), Google Fonts (SIL OFL 1.1) and the Rive mascot listed in `examples/assets/CREDITOS.txt`. Brand logos identify the companies and platforms mentioned and do not imply any affiliation.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Third-party libraries and assets under `runtime/vendor/` keep their own licenses.

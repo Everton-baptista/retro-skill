@@ -1,0 +1,6841 @@
+{
+ "tema": "IA no mundo",
+ "periodo": {
+  "de": "2026-01-01",
+  "ate": "2026-12-02"
+ },
+ "frentes": [
+  {
+   "id": "modelos",
+   "nome": "Modelos",
+   "minimo": 8,
+   "linguas": 2
+  },
+  {
+   "id": "agentes",
+   "nome": "Agentes",
+   "minimo": 5,
+   "linguas": 2
+  },
+  {
+   "id": "dinheiro",
+   "nome": "Dinheiro",
+   "minimo": 8,
+   "linguas": 2
+  },
+  {
+   "id": "governanca",
+   "nome": "Governança e segurança",
+   "minimo": 6,
+   "linguas": 2
+  },
+  {
+   "id": "ciber",
+   "nome": "Ciberataques",
+   "minimo": 5,
+   "linguas": 2
+  },
+  {
+   "id": "reversa",
+   "nome": "Engenharia reversa e roubo",
+   "minimo": 5,
+   "linguas": 2
+  },
+  {
+   "id": "ciencia",
+   "nome": "Ciência e saúde",
+   "minimo": 5,
+   "linguas": 2
+  },
+  {
+   "id": "trabalho",
+   "nome": "Trabalho e educação",
+   "minimo": 4,
+   "linguas": 2
+  },
+  {
+   "id": "cultura",
+   "nome": "Cultura e direitos",
+   "minimo": 4,
+   "linguas": 2
+  },
+  {
+   "id": "fisico",
+   "nome": "Energia, chips e robôs",
+   "minimo": 5,
+   "linguas": 2
+  },
+  {
+   "id": "uso",
+   "nome": "Uso e adoção",
+   "minimo": 6,
+   "linguas": 2
+  },
+  {
+   "id": "vozes",
+   "nome": "Vozes e opinião",
+   "minimo": 6,
+   "linguas": 2
+  },
+  {
+   "id": "paises",
+   "nome": "Países e regras",
+   "minimo": 8,
+   "linguas": 2
+  },
+  {
+   "id": "mundo",
+   "nome": "A imprensa do mundo",
+   "minimo": 6,
+   "linguas": 2
+  },
+  {
+   "id": "brasil",
+   "nome": "Brasil",
+   "minimo": 4,
+   "linguas": 1
+  }
+ ],
+ "fontes": {
+  "OAI122": {
+   "label": "OpenAI · nova rodada",
+   "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+   "date": "2026-03-31",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ANT_G": {
+   "label": "Anthropic · Série G",
+   "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+   "date": "2026-02-12",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ANT_H": {
+   "label": "Anthropic · Série H",
+   "url": "https://www.anthropic.com/news/series-h",
+   "date": "2026-05-28",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ANT_H2": {
+   "label": "Built In · Série H",
+   "url": "https://builtin.com/articles/anthropic-raises-65b-series-h-965b-valuation-20260601",
+   "date": "2026-06-01",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ANT_IPO": {
+   "label": "CNBC · IPO da Anthropic",
+   "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+   "date": "2026-11-18",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SPX_XAI": {
+   "label": "Bloomberg Law · SpaceX e xAI",
+   "url": "https://news.bloomberglaw.com/ip-law/elon-musks-spacex-said-to-combine-with-xai-ahead-of-mega-ipo",
+   "date": "2026-02-02",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CURSOR": {
+   "label": "Built In · SpaceX compra Cursor",
+   "url": "https://builtin.com/articles/spacex-acquires-cursor-60b-20260616",
+   "date": "2026-06-16",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MISTRAL": {
+   "label": "Euronews · Mistral",
+   "url": "https://www.euronews.com/2026/09/08/mistral-ai-raises-record-3-billion-in-samsung-led-funding-round",
+   "date": "2026-09-08",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MOONSHOT": {
+   "label": "Euronews · Moonshot e DeepSeek",
+   "url": "https://www.euronews.com/next/2026/10/06/moonshot-ai-eyes-hong-kong-ipo-after-50-billion-valuation-as-deepseek-raises-capital",
+   "date": "2026-10-06",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MSFT": {
+   "label": "The Register · Microsoft",
+   "url": "https://www.theregister.com/2026/04/30/microsoft_q3_2026/",
+   "date": "2026-04-30",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GOOG": {
+   "label": "9to5Google · Alphabet",
+   "url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/",
+   "date": "2026-10-28",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "AMZN": {
+   "label": "Amazon · resultados do 3º tri",
+   "url": "https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+   "date": "2026-10-29",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "META": {
+   "label": "Al Jazeera · Meta e Nasdaq",
+   "url": "https://www.aljazeera.com/economy/2026/10/23/us-tech-stocks-tumble-as-investors-fret-over-ai-spending",
+   "date": "2026-10-23",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "oriente-medio",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NV5T": {
+   "label": "CNBC · Nvidia passa US$ 5 tri",
+   "url": "https://www.cnbc.com/2026/04/24/nvidia-stock-closes-at-record-pushing-market-cap-past-5-trillion.html",
+   "date": "2026-04-24",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NVQ3": {
+   "label": "Nvidia · resultados",
+   "url": "https://investor.nvidia.com/financial-info/quarterly-earnings",
+   "date": "2026-11-17",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NVFALL": {
+   "label": "CNBC · 7 semanas de queda",
+   "url": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+   "date": "2026-11-20",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NVOUT": {
+   "label": "CNBC · saída de Huang",
+   "url": "https://www.cnbc.com/2026/11/13/nvidia-stock-jensen-affair-ai.html",
+   "date": "2026-11-13",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NVBACK": {
+   "label": "Nvidia · Huang reconduzido",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+   "date": "2026-11-23",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "WIKI_NV": {
+   "label": "Wikipedia · Nvidia",
+   "url": "https://en.wikipedia.org/wiki/Nvidia",
+   "date": "",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ANT_REV": {
+   "label": "VentureBeat · receita da Anthropic",
+   "url": "https://venturebeat.com/ai/anthropic-says-it-hit-a-30-billion-revenue-run-rate-after-crazy-80x-growth/",
+   "date": "2026-05-06",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ANT_REV2": {
+   "label": "Bloomberg · US$ 65 bi",
+   "url": "https://news.bgov.com/legal-ops-and-tech/anthropic-revenue-run-rate-surpasses-65-billion-ahead-of-ipo",
+   "date": "2026-07-31",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SAAS": {
+   "label": "Reuters · software despenca",
+   "url": "https://www.bnnbloomberg.ca/business/2026/02/04/us-software-stocks-hit-by-anthropic-wake-up-call-on-ai-disruption/",
+   "date": "2026-02-04",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "BIGTECH_FALL": {
+   "label": "Fortune · US$ 1,5 tri a menos",
+   "url": "https://fortune.com/2026/02/15/ai-stock-market-selloff-doom-loop-real-estate-services-wealth-management-insurance-logistics/",
+   "date": "2026-02-15",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CBI": {
+   "label": "LetsDataScience · CB Insights 3º tri",
+   "url": "https://letsdatascience.com/news/cb-insights-reports-q3-2026-vc-funding-surge-driven-by-ai-ed964a42",
+   "date": "2026-10-21",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "NIFTY": {
+   "label": "Business Today · Nifty IT",
+   "url": "https://www.businesstoday.in/markets/stocks/story/ai-disruption-concerns-nifty-it-tumbles-5450-pts-in-seven-days-what-analysts-say-515908-2026-02-12",
+   "date": "2026-02-12",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "G31": {
+   "label": "The Register · Gemini 3.1 Pro",
+   "url": "https://www.theregister.com/2026/02/19/google_germinates_gemini_31_pro/",
+   "date": "2026-02-19",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GLM5": {
+   "label": "arXiv · GLM-5",
+   "url": "https://arxiv.org/html/2602.15763v2",
+   "date": "2026-02-11",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DOUBAO2": {
+   "label": "TechNode · Doubao Seed 2.0",
+   "url": "https://technode.com/2026/02/14/bytedance-releases-doubao-seed-2-0-positions-pro-model-against-gpt-5-2-and-gemini-3-pro/",
+   "date": "2026-02-14",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GPT54": {
+   "label": "TechCrunch · GPT-5.4",
+   "url": "https://techcrunch.com/2026/03/05/openai-launches-gpt-5-4-with-pro-and-thinking-versions",
+   "date": "2026-03-05",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GEMMA4": {
+   "label": "Google · Gemma 4",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/",
+   "date": "2026-04-02",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GW": {
+   "label": "Anthropic · Project Glasswing",
+   "url": "https://www.anthropic.com/glasswing",
+   "date": "2026-04-07",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MYTHOS_EU": {
+   "label": "Euronews · Mythos Preview",
+   "url": "https://www.euronews.com/2026/04/08/why-anthropics-most-powerful-ai-model-mythos-preview-is-too-dangerous-for-public-release",
+   "date": "2026-04-08",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MUSE": {
+   "label": "Meta · Muse Spark",
+   "url": "https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/",
+   "date": "2026-04-08",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GPT55": {
+   "label": "OpenAI · GPT-5.5",
+   "url": "https://openai.com/index/introducing-gpt-5-5/",
+   "date": "2026-04-23",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DSV4": {
+   "label": "Tom's Hardware · DeepSeek V4",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-launches-1-6-trillion-parameter-v4-on-huawei-chips-as-us-escalates-ai-theft-accusations",
+   "date": "2026-04-24",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "G35": {
+   "label": "Google · Gemini 3.5",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
+   "date": "2026-05-19",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MAI": {
+   "label": "Thurrott · Microsoft MAI",
+   "url": "https://www.thurrott.com/a-i/336960/build-2026-microsoft-launches-first-flagship-reasoning-ai-model-and-more",
+   "date": "2026-06-02",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SIRI": {
+   "label": "The Next Web · Siri e Gemini",
+   "url": "https://thenextweb.com/news/apple-wwdc-2026-siri-ai-gemini-ios-27",
+   "date": "2026-06-08",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "F5": {
+   "label": "Anthropic · Fable 5 e Mythos 5",
+   "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+   "date": "2026-06-09",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GLM52": {
+   "label": "VentureBeat · GLM-5.2",
+   "url": "https://venturebeat.com/technology/z-ais-open-weights-glm-5-2-beats-gpt-5-5-on-multiple-long-horizon-coding-benchmarks-for-1-6th-the-cost",
+   "date": "2026-06-16",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "INKLING": {
+   "label": "SiliconANGLE · Inkling",
+   "url": "https://siliconangle.com/2026/07/15/mira-muratis-thinking-machines-drops-inkling-open-weights-model-anyone-can-access/",
+   "date": "2026-07-15",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "KIMI": {
+   "label": "Fortune · Kimi K3",
+   "url": "https://fortune.com/2026/07/16/moonshots-kimi-k3-pushes-chinese-ai-into-fable-level-territory/",
+   "date": "2026-07-16",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "O5": {
+   "label": "Anthropic · Opus 5",
+   "url": "https://www.anthropic.com/news/claude-opus-5",
+   "date": "2026-07-24",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "QWEN38": {
+   "label": "Alibaba Cloud · Qwen3.8-Max",
+   "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen3-8-max",
+   "date": "2026-08-03",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ASTRA": {
+   "label": "Fortune · GPT-6 Astra",
+   "url": "https://fortune.com/2026/09/03/openai-debuts-gpt-6-astra-computer-use-greg-brockman-says-start-of-agi/",
+   "date": "2026-09-03",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ASTRA_X": {
+   "label": "Al Jazeera · GPT-6.1 Astra cancelado",
+   "url": "https://aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns",
+   "date": "2026-09-29",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "oriente-medio",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ARGON": {
+   "label": "Google · Gemini 4 Argon",
+   "url": "https://blog.google/intl/en-mena/company-news/technology/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+   "date": "2026-10-01",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NEON": {
+   "label": "Google · Gemini 4 Neon",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+   "date": "2026-11-18",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "QWEN4": {
+   "label": "Alibaba Cloud · Qwen4-Max",
+   "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max",
+   "date": "2026-11-16",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GPT62": {
+   "label": "OpenAI · GPT-6.2",
+   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+   "date": "2026-11-17",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "HF": {
+   "label": "Hugging Face · open source 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026",
+   "date": "2026-03-17",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "LAMBERT": {
+   "label": "Interconnects · aberto × fechado",
+   "url": "https://interconnects.ai/p/the-current-balance-of-power-in-open",
+   "date": "2026-09-21",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "WAU900": {
+   "label": "TechCrunch · ChatGPT 900 mi",
+   "url": "https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users",
+   "date": "2026-02-27",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DEVDAY": {
+   "label": "OpenAI · DevDay 2026",
+   "url": "https://openai.com/index/devday-2026-recap/",
+   "date": "2026-09-29",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GEMINI_U": {
+   "label": "PPC Land · Gemini 1 bi",
+   "url": "https://ppc.land/gemini-app-gains-350m-users-in-a-year-to-pass-1bn-alphabet-says/",
+   "date": "2026-10-28",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GEMINI_Q2": {
+   "label": "Google · resultados 2º tri",
+   "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/",
+   "date": "2026-07-22",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CHINA_U": {
+   "label": "TechNode · QuestMobile",
+   "url": "https://technode.com/2026/07/14/questmobile-chinas-ai-native-apps-reach-499-million-monthly-active-users/",
+   "date": "2026-07-14",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GROK_U": {
+   "label": "Pulse 2.0 · Grok 117 mi",
+   "url": "https://pulse2.com/spacex-grok-reaches-117-million-users-as-ai-push-accelerates/",
+   "date": "2026-04-01",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "STATC": {
+   "label": "Statcounter · ChatGPT em queda",
+   "url": "https://gs.statcounter.com/press/chatgpt-falls-to-all-time-low-as-ai-chatbot-referral-market-continues-to-fragment",
+   "date": "2026-05-07",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SIMW": {
+   "label": "PPC Land · Similarweb",
+   "url": "https://ppc.land/chatgpt-drops-to-52-7-as-claude-triples-its-ai-traffic-share",
+   "date": "2026-05-26",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MSDIFF": {
+   "label": "Microsoft · difusão da IA",
+   "url": "https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/",
+   "date": "2026-09-21",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "AIINDEX": {
+   "label": "Stanford · AI Index 2026",
+   "url": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report",
+   "date": "2026-04-13",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MCK": {
+   "label": "McKinsey · State of AI 2026",
+   "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+   "date": "2026-08-01",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "tempo esgotado",
+    "codigo": "The read operation timed out",
+    "visto": "2026-12-03"
+   }
+  },
+  "EPOCH_DC": {
+   "label": "Epoch AI · maiores data centers",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "date": "2026-12-02",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "IEA": {
+   "label": "IEA · energia e IA",
+   "url": "https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+   "date": "",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "QUANTA": {
+   "label": "Quanta · IA e matemática",
+   "url": "https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/",
+   "date": "2026-08-03",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MATH": {
+   "label": "NYT · 377 problemas",
+   "url": "https://www.nytimes.com/2026/10/06/science/openai-math-problems.html",
+   "date": "2026-10-06",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "FIELDS": {
+   "label": "The Economist · medalhistas Fields",
+   "url": "https://www.economist.com/science-and-technology/2026/09/11/top-mathematicians-are-outraged-by-openais-methods",
+   "date": "2026-09-11",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "PHAGE": {
+   "label": "Science · fagos desenhados por IA",
+   "url": "https://www.science.org/doi/10.1126/science.aec2657",
+   "date": "2026-08-06",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "BR": {
+   "label": "Forbes Brasil · ChatGPT no Brasil",
+   "url": "https://forbes.com.br/forbes-money/2026/08/openai-amplia-operacao-brasil-chatgpt-215-milhoes-mensagens/",
+   "date": "2026-08-17",
+   "tipo": "grande",
+   "idioma": "pt",
+   "regiao": "brasil",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "PL2338": {
+   "label": "Teletime · PL da IA",
+   "url": "https://teletime.com.br/28/05/2026/motta-votacao-pl-da-ia-junho/",
+   "date": "2026-05-28",
+   "tipo": "grande",
+   "idioma": "pt",
+   "regiao": "brasil",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GROK": {
+   "label": "Al Jazeera · Grok e Ofcom",
+   "url": "https://www.aljazeera.com/news/2026/1/12/uk-to-investigate-elon-musks-grok-over-deeply-disturbing-deepfakes",
+   "date": "2026-01-12",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "oriente-medio",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GROK_BAN": {
+   "label": "NYT · bloqueio do Grok",
+   "url": "https://www.nytimes.com/2026/01/11/world/asia/malaysia-indonesia-grok-ban.html",
+   "date": "2026-01-11",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "HFHACK": {
+   "label": "Axios · Hugging Face invadido",
+   "url": "https://axios.com/2026/07/20/hugging-face-ai-cyberattack-data-breach",
+   "date": "2026-07-20",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "ATK": {
+   "label": "AP · ataque autônomo",
+   "url": "https://apnews.com/article/openai-gpt56-sol-hugging-face-63ab84fed5612af04d8a160d60f6def3",
+   "date": "2026-07-21",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "JOBS": {
+   "label": "HCAMag · cortes citando IA",
+   "url": "https://www.hcamag.com/us/specialization/transformation/ai-blamed-for-121401-job-cuts-but-the-labor-data-isnt-buying-it/594129",
+   "date": "2026-11-10",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "LAYOFFS": {
+   "label": "Reuters/Yahoo · empresas cortando",
+   "url": "https://finance.yahoo.com/news/factbox-companies-cutting-jobs-investments-163752693.html",
+   "date": "2026-02-10",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "COPY": {
+   "label": "Euronews · acordo de direitos autorais",
+   "url": "https://www.euronews.com/next/2026/07/21/anthropic-to-pay-13bn-in-biggest-copyright-settlement-on-record",
+   "date": "2026-07-21",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CAI": {
+   "label": "TechCrunch · Character.AI",
+   "url": "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
+   "date": "2026-10-13",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ADS": {
+   "label": "Euronews · anúncios no ChatGPT",
+   "url": "https://www.euronews.com/next/2026/02/10/chatgpt-will-now-show-you-adverts-heres-everything-you-need-to-know",
+   "date": "2026-02-10",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SORA": {
+   "label": "OpenAI · fim do Sora",
+   "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+   "date": "2026-04-26",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SAFETYREP": {
+   "label": "Transformer · Relatório Internacional",
+   "url": "https://www.transformernews.ai/p/yoshua-bengio-the-ball-is-in-policymakers-international-ai-safety-report-cyber-risk-biorisk",
+   "date": "2026-02-03",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MORATORIA": {
+   "label": "Al Jazeera · moratória de data centers",
+   "url": "https://www.aljazeera.com/economy/2026/3/26/us-lawmakers-push-for-pause-in-data-centres-until-ai-safeguards-in-place",
+   "date": "2026-03-26",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "oriente-medio",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "LET": {
+   "label": "Reuters · carta aberta",
+   "url": "https://www.reuters.com/legal/litigation/tech-employees-call-us-backed-global-effort-manage-risks-advanced-ai-2026-07-28/",
+   "date": "2026-07-28",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "401",
+    "visto": "2026-12-03"
+   }
+  },
+  "PEW": {
+   "label": "Pew Research · jovens e IA",
+   "url": "https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/",
+   "date": "2026-08-18",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "YOUGOV": {
+   "label": "YouGov · medo da IA",
+   "url": "https://yougov.com/en-us/articles/55558-liberals-are-increasingly-likely-to-worry-about-ai-ending-humanity",
+   "date": "2026-09-15",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GALLUP": {
+   "label": "Gallup · americanos e IA",
+   "url": "https://news.gallup.com/poll/712751/americans-cool-toward-ai.aspx",
+   "date": "2026-07-28",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_ALT": {
+   "label": "Fortune · Altman e Musk",
+   "url": "https://fortune.com/2026/07/27/sam-altman-ai-singularity-elon-musk-openai-hugging-face-breach/",
+   "date": "2026-07-27",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_ALT2": {
+   "label": "Fortune · Altman e alinhamento",
+   "url": "https://fortune.com/2026/10/05/can-superintelligence-be-controlled-sam-altman-openai-ai-safety-doomsday-risk-delayed-ipo/",
+   "date": "2026-10-05",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_HUANG": {
+   "label": "Fortune · Huang em Davos",
+   "url": "https://fortune.com/2026/01/21/jensen-huang-on-ai-bubble-largest-infrastructure-buildout-history/",
+   "date": "2026-01-21",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_HASS": {
+   "label": "BizNews/FT · Hassabis",
+   "url": "https://www.biznews.com/global-investing/ft-deepmind-hassabis-ai-investment-bubble",
+   "date": "2026-01-25",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "africa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_AMODEI": {
+   "label": "Fortune · ensaio de Amodei",
+   "url": "https://fortune.com/2026/01/27/anthropic-ceo-dario-amodei-essay-warning-ai-adolescence-test-humanity-risks-remedies/",
+   "date": "2026-01-27",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_POPE": {
+   "label": "USCCB · Magnifica Humanitas",
+   "url": "https://www.usccb.org/news/2026/first-encyclical-pope-leo-urges-world-disarm-ai-amid-increased-reliance",
+   "date": "2026-05-25",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_ZUCK": {
+   "label": "The Star/Bloomberg · Zuckerberg",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/08/12/five-takeaways-from-zuckerbergs-6500-word-manifesto-on-ai",
+   "date": "2026-08-12",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_HINTON": {
+   "label": "Fortune · Hinton",
+   "url": "https://fortune.com/2026/09/26/geoffrey-hinton-godfather-of-ai-humanity-end-existential-threat-subgoals-rogue-agents/",
+   "date": "2026-09-26",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_BENGIO": {
+   "label": "CTV/CP24 · Bengio",
+   "url": "https://www.cp24.com/news/canada/2026/09/19/time-for-people-governments-to-wake-up-to-ai-existential-threat-bengio/",
+   "date": "2026-09-19",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_LIANG": {
+   "label": "Express Tribune/Reuters · DeepSeek",
+   "url": "https://tribune.com.pk/story/2619851/founder-says-deepseek-prioritisesprofit-likely-to-keep-top-models-open-source-yicai-reports",
+   "date": "2026-07-23",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_PICHAI": {
+   "label": "Fortune · Pichai e a bolha",
+   "url": "https://fortune.com/2026/02/19/google-ceo-sundar-pichai-says-ai-spending-still-makes-sense-despite-bubble-fears/",
+   "date": "2026-02-19",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "EU": {
+   "label": "Comissão Europeia · AI Act",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
+   "date": "2026-08-02",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "OMNI": {
+   "label": "White & Case · Omnibus da IA",
+   "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act",
+   "date": "2026-07-27",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "GIGA": {
+   "label": "EuroHPC · gigafábricas de IA",
+   "url": "https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en",
+   "date": "2026-07-30",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "UN": {
+   "label": "ONU · painel científico",
+   "url": "https://press.un.org/en/2026/ga12751.doc.htm",
+   "date": "2026-02-12",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GENEVA": {
+   "label": "UIT · Diálogo Global",
+   "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-06-Global-Dialogue.aspx",
+   "date": "2026-07-06",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DELHI": {
+   "label": "The National · Declaração de Nova Délhi",
+   "url": "https://www.thenationalnews.com/business/2026/02/22/new-global-ai-declaration-86-countries-including-uae-back-framework-in-india",
+   "date": "2026-02-22",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "oriente-medio",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DELHI_INV": {
+   "label": "Outlook Business · promessas da cúpula",
+   "url": "https://www.outlookbusiness.com/corporate/ril-adani-google-lightspeed-among-top-investors-that-pledge-240-bn-during-ai-summit",
+   "date": "2026-02-23",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "H200": {
+   "label": "TechCrunch · H200 para a China",
+   "url": "https://techcrunch.com/2026/01/15/the-us-imposes-25-tariff-on-nvidias-h200-ai-chips-headed-to-china",
+   "date": "2026-01-15",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "TRUMPXI": {
+   "label": "Bloomberg · Trump e Xi",
+   "url": "https://bloomberg.com/news/articles/2026-05-15/trump-says-he-discussed-ai-guardrails-nvidia-s-chips-with-xi",
+   "date": "2026-05-15",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "PENTAGON1": {
+   "label": "NPR · Anthropic como risco",
+   "url": "https://www.npr.org/2026/03/06/g-s1-112713/pentagon-labels-ai-company-anthropic-a-supply-chain-risk",
+   "date": "2026-03-06",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "PENTAGON": {
+   "label": "NPR · Pentágono × Anthropic",
+   "url": "https://npr.org/2026/08/28/nx-s1-5947761/judge-pentagon-anthropic-illegal",
+   "date": "2026-08-28",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NSPM": {
+   "label": "Casa Branca · NSPM-11",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-signs-historic-directive-on-ai-in-the-national-security-enterprise/",
+   "date": "2026-06-05",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "FRAMEWORK": {
+   "label": "Roll Call · plano federal",
+   "url": "https://rollcall.com/2026/03/20/white-house-ai-framework-calls-for-preemption-of-state-laws/",
+   "date": "2026-03-20",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SB53": {
+   "label": "Califórnia · leis de chatbots",
+   "url": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/",
+   "date": "2026-09-10",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "RAISE": {
+   "label": "Cooley · RAISE Act",
+   "url": "https://www.cooley.com/news/insight/2026/2026-03-31-new-yorks-frontier-ai-law-gets-a-california-makeover-with-some-key-differences",
+   "date": "2026-03-31",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "KOREA": {
+   "label": "trade.gov · Lei Básica de IA",
+   "url": "https://www.trade.gov/market-intelligence/south-korea-ai-basic-act",
+   "date": "2026-01-22",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "JAPAN": {
+   "label": "Gabinete do Japão · Plano Básico de IA",
+   "url": "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_eng_20260714.pdf",
+   "date": "2026-07-14",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CHINA_RULES": {
+   "label": "IAPP · regras chinesas",
+   "url": "https://iapp.org/news/a/china-s-new-ai-rules-ethics-ai-agents-and-anthropomorphic-ai",
+   "date": "2026-04-10",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "UK500": {
+   "label": "HPCwire · Sovereign AI Unit",
+   "url": "https://www.hpcwire.com/aiwire/2026/04/20/uk-launches-500m-sovereign-ai-unit-to-back-domestic-startups-and-infrastructure/",
+   "date": "2026-04-20",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "HUMAIN": {
+   "label": "The National · Humain e Nvidia",
+   "url": "https://www.thenationalnews.com/future/technology/2026/10/22/saudi-arabias-humain-expands-nvidia-deal-with-84mw-ai-computing-plan/",
+   "date": "2026-10-22",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "oriente-medio",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "WIKI": {
+   "label": "Wikipedia · 2026 in artificial intelligence",
+   "url": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence",
+   "date": "",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "429",
+    "visto": "2026-12-03"
+   }
+  },
+  "MISTRAL_FR": {
+   "label": "Euronews FR · Mistral lève 3 milliards",
+   "url": "https://fr.euronews.com/business/2026/09/08/mistral-ai-leve-un-montant-record-de-3-milliards-deuros-lors-dun-tour-mene-par-samsung",
+   "date": "2026-09-08",
+   "tipo": "grande",
+   "idioma": "fr",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SOFTBANK_FR": {
+   "label": "Euronews FR · SoftBank investit 75 milliards",
+   "url": "https://fr.euronews.com/business/2026/06/01/softbank-investit-75-milliards-deuros-dans-des-centres-de-donnees-dia-en-france",
+   "date": "2026-06-01",
+   "tipo": "grande",
+   "idioma": "fr",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "VOIX_FR": {
+   "label": "KultureGeek · voix clonées",
+   "url": "https://kulturegeek.fr/news-350243/voix-clonees-ia-25-doubleurs-francais-obtiennent-retrait-contenus-illegaux",
+   "date": "2026-04-15",
+   "tipo": "secundaria",
+   "idioma": "fr",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GIGA_DE": {
+   "label": "Euronews DE · 7 Gigafabriken",
+   "url": "https://de.euronews.com/2026/07/30/ki-eu-ausschreibung-7-gigafabriken",
+   "date": "2026-07-30",
+   "tipo": "grande",
+   "idioma": "de",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "RZ_DE": {
+   "label": "Bundestag · Rechenzentrumsstrategie",
+   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw16-de-rechenzentrumsstrategie-1158228",
+   "date": "2026-04-16",
+   "tipo": "primaria",
+   "idioma": "de",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "LEY_ES": {
+   "label": "Xataka · ley de IA en España",
+   "url": "https://www.xataka.com/legislacion-y-derechos/espana-aprueba-su-ley-ia-deepfakes-sexuales-fuera-etiqueta-ia-obligatoria-multas-millonarias-al-sector-privado",
+   "date": "2026-05-26",
+   "tipo": "grande",
+   "idioma": "es",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "REDATA": {
+   "label": "Congresso em Foco · Redata",
+   "url": "https://www.congressoemfoco.com.br/noticia/122283/lula-sanciona-redata-com-r-5-2-bi-em-incentivos-a-data-centers",
+   "date": "2026-09-15",
+   "tipo": "grande",
+   "idioma": "pt",
+   "regiao": "brasil",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "PECEM": {
+   "label": "O Povo · data center do TikTok no Pecém",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/04/30/amp/data-center-do-tiktok-no-pecem-ja-gerou-rs-190-mi-em-contratos-90-sao-para-cearenses.html",
+   "date": "2026-04-30",
+   "tipo": "grande",
+   "idioma": "pt",
+   "regiao": "brasil",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "TSE": {
+   "label": "TSE · tese sobre deepfake",
+   "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Setembro/tse-fixa-tese-sobre-deepfake-e-delimita-regra-para-as-eleicoes-2026",
+   "date": "2026-09-15",
+   "tipo": "primaria",
+   "idioma": "pt",
+   "regiao": "brasil",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "ZEMA": {
+   "label": "Congresso em Foco · vídeo de IA de Zema",
+   "url": "https://www.congressoemfoco.com.br/noticia/123472/tse-ve-uso-irregular-de-ia-e-manda-retirar-video-de-zema-sobre-lula",
+   "date": "2026-10-21",
+   "tipo": "grande",
+   "idioma": "pt",
+   "regiao": "brasil",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "PL_CNN": {
+   "label": "CNN Brasil · PL da IA e Redata",
+   "url": "https://www.cnnbrasil.com.br/politica/avanco-do-pl-da-ia-esbarra-em-decisao-sobre-redata-e-compromisso-do-senado/",
+   "date": "",
+   "tipo": "grande",
+   "idioma": "pt",
+   "regiao": "brasil",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "FLEX_MX": {
+   "label": "Expansión · Flex en México",
+   "url": "https://expansion.mx/tecnologia/2026/04/16/flex-invertira-mexico-para-construir-equipo-data-centers",
+   "date": "2026-04-16",
+   "tipo": "grande",
+   "idioma": "es",
+   "regiao": "latam",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "AWS_CL": {
+   "label": "Emol · AWS en Chile",
+   "url": "https://www.emol.com/noticias/Economia/2026/11/11/1216794/amazon-inauguracion-centros-datos-chile.html",
+   "date": "2026-11-11",
+   "tipo": "grande",
+   "idioma": "es",
+   "regiao": "latam",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "HUMAIN_XAI": {
+   "label": "Al Jazeera Net · Humain e xAI",
+   "url": "https://www.aljazeera.net/ebusiness/2026/2/18/saudi-arabia-humain-xai",
+   "date": "2026-02-18",
+   "tipo": "grande",
+   "idioma": "ar",
+   "regiao": "oriente-medio",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "HUMAIN_AR": {
+   "label": "Business Wire · Humain e Infra",
+   "url": "https://www.businesswire.com/news/home/20260122600897/en/HUMAIN-and-Infra-Announce-AI-and-Digital-Financing-Framework-Agreement",
+   "date": "2026-01-22",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "oriente-medio",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "UAE_AR": {
+   "label": "Al Bayan · Stargate UAE",
+   "url": "https://www.albayan.ae/economy/1565524",
+   "date": "2026-06-01",
+   "tipo": "grande",
+   "idioma": "ar",
+   "regiao": "oriente-medio",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ZA_POLICY": {
+   "label": "Daily Maverick · política de IA",
+   "url": "https://www.dailymaverick.co.za/article/2026-09-21-hallucination-free-hopefully-new-draft-ai-policy-will-be-ready-by-march-says-malatsi/",
+   "date": "2026-09-21",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "africa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NG_DC": {
+   "label": "TechCabal · data center na Nigéria",
+   "url": "https://techcabal.com/2026/01/08/will-nigeria-get-its-first-ai-data-centre-in-2026/",
+   "date": "2026-01-08",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "africa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "WAXAL": {
+   "label": "Nairametrics · WAXAL",
+   "url": "https://nairametrics.com/2026/02/02/google-launches-waxal-ai-speech-project-in-21-african-languages/",
+   "date": "2026-02-02",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "africa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "KE_BILL": {
+   "label": "TechCabal · lei de IA do Quênia",
+   "url": "https://techcabal.com/2026/04/02/kenyas-ai-bill-creates-a-powerful-new-digital-sheriff/",
+   "date": "2026-04-02",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "africa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SCIAM_ERDOS": {
+   "label": "Scientific American · Erdős e IA",
+   "url": "https://www.scientificamerican.com/article/ai-uncovers-solutions-to-erdos-problems-moving-closer-to-transforming-math/",
+   "date": "2026-02-12",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NAVIER": {
+   "label": "Science News · Navier–Stokes",
+   "url": "https://www.sciencenews.org/article/ai-math-puzzle-navier-stokes-openai",
+   "date": "2026-09-08",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SCIAM_FIELDS": {
+   "label": "Scientific American · medalhistas Fields",
+   "url": "https://www.scientificamerican.com/article/25-winners-of-maths-nobel-prize-decry-the-ai-invasion-of-their-discipline/",
+   "date": "2026-09-14",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "OAI_MATH": {
+   "label": "OpenAI · progresso em matemática",
+   "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+   "date": "2026-10-06",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "FORTUNE_MATH": {
+   "label": "Fortune · polêmica dos 370",
+   "url": "https://fortune.com/2026/10/07/openai-math-controversy-solutions-370-outstanding-challenges-published-criticisms-celebration/",
+   "date": "2026-10-07",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "WEATHER": {
+   "label": "Google DeepMind · WeatherNext Cyclones",
+   "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+   "date": "2026-08-06",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NTU": {
+   "label": "NTU Singapura · artigos com IA",
+   "url": "https://www.ntu.edu.sg/sbs/news-and-events/news/detail/how-much-of-the-scientific-literature-is-generated-by-ai",
+   "date": "2026-05-08",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "FDA": {
+   "label": "FDA · aparelhos com IA",
+   "url": "https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices",
+   "date": "2026-09-22",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DOXIMITY": {
+   "label": "Doximity · IA na medicina",
+   "url": "https://www.doximity.com/reports/state-of-ai-medicine-report/2026",
+   "date": "2026-01-20",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MASAI": {
+   "label": "ASCO Post · mamografia com IA",
+   "url": "https://ascopost.com/articles/2026/02-february/interval-cancer-rate-with-ai-supported-mammography-screening/",
+   "date": "2026-02-10",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "INSILICO": {
+   "label": "News-Medical · rentosertib fase 3",
+   "url": "https://www.news-medical.net/news/20260910/Generative-AI-driven-drug-Rentosertib-enters-Phase-III-trial-for-idiopathic-pulmonary-fibrosis.aspx",
+   "date": "2026-09-10",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ISO": {
+   "label": "HPCwire · Isomorphic US$ 5 bi",
+   "url": "https://www.hpcwire.com/aiwire/2026/11/17/isomorphic-labs-announces-5b-series-c-funding/",
+   "date": "2026-11-17",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "OAI_EDU": {
+   "label": "OpenAI · educação",
+   "url": "https://openai.com/index/ai-education-opportunity",
+   "date": "2026-03-05",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "RAND": {
+   "label": "RAND · estudantes e IA",
+   "url": "https://www.rand.org/news/press/2026/03/student-use-of-ai-for-homework-rises-as-concerns-grow.html",
+   "date": "2026-03-17",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GALLUP_EDU": {
+   "label": "Gallup · professores e IA",
+   "url": "https://news.gallup.com/poll/715364/teachers-using-say-frees-time-matters-most.aspx",
+   "date": "2026-10-14",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NYC_BAN": {
+   "label": "AP/NY1 · Nova York proíbe IA",
+   "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/09/02/nyc-the-nations-largest-school-district-bans-ai-for-students-through-8th-grade",
+   "date": "2026-09-02",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ROW_EDU": {
+   "label": "Rest of World · IA nas escolas",
+   "url": "https://restofworld.org/2026/uae-mandates-k12-ai-education-schools/",
+   "date": "2026-10-13",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GTIG": {
+   "label": "Google Cloud · extração de modelo",
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
+   "date": "2026-02-12",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "OAI_MEMO": {
+   "label": "Bloomberg · OpenAI acusa DeepSeek",
+   "url": "https://www.bloomberg.com/news/articles/2026-02-12/openai-accuses-deepseek-of-distilling-us-models-to-gain-an-edge",
+   "date": "2026-02-12",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DIST": {
+   "label": "Anthropic · ataques de destilação",
+   "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+   "date": "2026-02-23",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DIST_ALI": {
+   "label": "Tom's Hardware · Alibaba e Claude",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-claims-that-chinas-alibaba-illicitly-distilled-its-models-from-april-to-june-2026-says-effort-involved-25-000-fake-accounts-and-28-8-million-exchanges-on-claude",
+   "date": "2026-06-10",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DIST_SEP": {
+   "label": "TechCrunch · campanhas de destilação",
+   "url": "https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/",
+   "date": "2026-09-10",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "OAI_DIST": {
+   "label": "OpenAI · campanha de destilação",
+   "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/",
+   "date": "2026-09-30",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NSTM4": {
+   "label": "NYU Shanghai · memorando NSTM-4",
+   "url": "https://rits.shanghai.nyu.edu/ai/white-house-memo-targets-adversarial-distillation-of-u-s-ai-models",
+   "date": "2026-04-24",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CISA": {
+   "label": "CISA · alerta AA26-251A",
+   "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+   "date": "2026-09-08",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MOFCOM_JUL": {
+   "label": "新华社 · 商务部回应 AI 霸权",
+   "url": "https://www.news.cn/world/20260727/5589bc07e8cf4e88968b98e6736d369d/c.html",
+   "date": "2026-07-27",
+   "tipo": "primaria",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MOFCOM_SEP": {
+   "label": "新华社 · 商务部: 于事无凭、于法无据",
+   "url": "https://www.news.cn/world/20260909/fb6ada09633f45bd9fd10bcc80d736ac/c.html",
+   "date": "2026-09-09",
+   "tipo": "primaria",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MFA_SEP": {
+   "label": "东方财富 · 外交部毛宁",
+   "url": "https://finance.eastmoney.com/a/202609093869283928.html",
+   "date": "2026-09-09",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DING1": {
+   "label": "DOJ · condenação de ex-engenheiro do Google",
+   "url": "https://www.justice.gov/opa/pr/former-google-engineer-found-guilty-economic-espionage-and-theft-confidential-ai-technology",
+   "date": "2026-01-30",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DING2": {
+   "label": "KQED · sentença de Linwei Ding",
+   "url": "https://www.kqed.org/news/12097760",
+   "date": "2026-09-01",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "XAI_OAI": {
+   "label": "Al Jazeera · xAI × OpenAI",
+   "url": "https://www.aljazeera.com/economy/2026/6/15/us-judge-dismisses-musks-xai-trade-secret-lawsuit-against-openai",
+   "date": "2026-06-15",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "oriente-medio",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SMCI": {
+   "label": "The Register · Supermicro e contrabando",
+   "url": "https://www.theregister.com/2026/03/20/supermicro_nvidia_gpu_charges/",
+   "date": "2026-03-20",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "LUI": {
+   "label": "DOJ · US$ 300 mi em servidores",
+   "url": "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china",
+   "date": "2026-10-01",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "TW_SMUG": {
+   "label": "Seoul Economic Daily · rota pelo Japão",
+   "url": "https://en.sedaily.com/international/2026/05/28/nvidia-ai-chips-smuggled-to-china-via-japan-first-case",
+   "date": "2026-05-28",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MY_SMUG": {
+   "label": "中央社 · 馬來西亞查獲伺服器",
+   "url": "https://cna.com.tw/news/aopl/202610280177.aspx",
+   "date": "2026-10-28",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "AMAT": {
+   "label": "BIS · multa da Applied Materials",
+   "url": "https://www.bis.gov/press-release/applied-materials-pay-252-million-penalty-bis-illegally-exporting-semiconductor-manufacturing-equipment",
+   "date": "2026-02-15",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MYTHOS_LEAK": {
+   "label": "Fortune · acesso indevido ao Mythos",
+   "url": "https://fortune.com/2026/04/23/anthropic-mythos-leak-dario-amodei-ceo-cybersecurity-hackers-exploits-ai/",
+   "date": "2026-04-23",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "JAILBREAK": {
+   "label": "arXiv · jailbreak em 31 modelos",
+   "url": "https://arxiv.org/html/2604.18487v1",
+   "date": "2026-04-20",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CNNIC": {
+   "label": "新华社 · 生成式人工智能用户突破7亿",
+   "url": "https://www.news.cn/20260929/40258c3794684c20ae7867909cdec2ce/c.html",
+   "date": "2026-09-29",
+   "tipo": "primaria",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DOUBAO_TOK": {
+   "label": "财闻 · 豆包日均Token 180万亿",
+   "url": "https://news.10jqka.com.cn/20260623/c677638966.shtml",
+   "date": "2026-06-23",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DSV4_ZH": {
+   "label": "科技日报 · DeepSeek V4 与昇腾",
+   "url": "https://www.stdaily.com/web/gdxw/2026-04/25/content_507933.html",
+   "date": "2026-04-25",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "PRICE_ZH": {
+   "label": "澎湃新闻 · DeepSeek 价格战",
+   "url": "https://www.thepaper.cn/newsDetail_forward_33056587",
+   "date": "2026-04-26",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ZHIPU_ZH": {
+   "label": "36氪 · 大模型通胀时代",
+   "url": "https://www.36kr.com/p/3777770980300039",
+   "date": "2026-04-22",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "HUAWEI_IDC": {
+   "label": "南方都市报 · 华为AI芯片出货逼近英伟达",
+   "url": "https://finance.eastmoney.com/a/202610143895197375.html",
+   "date": "2026-10-14",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CAC": {
+   "label": "国家网信办 · 清朗 整治AI应用乱象",
+   "url": "https://www.cac.gov.cn/2026-07/06/c_1785081384384987.htm",
+   "date": "2026-07-06",
+   "tipo": "primaria",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SB_OAI": {
+   "label": "ソフトバンクグループ · OpenAIへの追加出資",
+   "url": "https://group.softbank/news/press/20260227",
+   "date": "2026-02-27",
+   "tipo": "primaria",
+   "idioma": "ja",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "JP_PLAN": {
+   "label": "内閣府 · 人工知能基本計画(第Ⅱ期)",
+   "url": "https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html",
+   "date": "2026-07-14",
+   "tipo": "primaria",
+   "idioma": "ja",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "NHK_DC": {
+   "label": "NHK · 千葉に国内最大規模のデータセンター",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261001de53654",
+   "date": "2026-10-01",
+   "tipo": "grande",
+   "idioma": "ja",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "KR_ACT": {
+   "label": "뉴시스 · AI기본법 시행",
+   "url": "https://mobile.newsis.com/view/NISX20260121_0003484769",
+   "date": "2026-01-21",
+   "tipo": "grande",
+   "idioma": "ko",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "KR_SOV": {
+   "label": "뉴시스 · K-AI 1차 평가",
+   "url": "https://mobile.newsis.com/view/NISX20260115_0003478404",
+   "date": "2026-01-15",
+   "tipo": "grande",
+   "idioma": "ko",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SKH": {
+   "label": "SK하이닉스 · 2026년 3분기 실적",
+   "url": "https://news.skhynix.co.kr/q3-2026-business-results/",
+   "date": "2026-10-28",
+   "tipo": "primaria",
+   "idioma": "ko",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SAMSUNG": {
+   "label": "삼성전자 · 2026년 3분기 실적",
+   "url": "https://news.samsung.com/kr/삼성전자-2026년-3분기-실적-발표",
+   "date": "2026-10-29",
+   "tipo": "primaria",
+   "idioma": "ko",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "IN_SUMMIT": {
+   "label": "The Tribune · fim da cúpula de Nova Délhi",
+   "url": "https://www.tribuneindia.com/news/business/india-ai-impact-summit-2026-concludes-with-landmark-global-declarations-and-major-ai-investment-commitments-over-usd-200-billion-in-ai-related-investments-expected/",
+   "date": "2026-03-02",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "IN_GPU": {
+   "label": "Business Today · GPUs da Índia",
+   "url": "https://www.businesstoday.in/india/story/india-to-add-20000-gpus-in-a-week-ramping-up-ai-capacity-beyond-pre-existing-38000-base-says-vaishnaw-516698-2026-02-18",
+   "date": "2026-02-18",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "VN_LAW": {
+   "label": "VnEconomy · Luật Trí tuệ nhân tạo",
+   "url": "https://vneconomy.vn/luat-tri-tue-nhan-tao-se-co-hieu-luc-tu-ngay-132026.htm",
+   "date": "2026-03-01",
+   "tipo": "grande",
+   "idioma": "vi",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MY_DC": {
+   "label": "NST · AirTrunk em Johor",
+   "url": "https://www.nst.com.my/amp/business/corporate/2026/05/1430056/airtrunk-invest-rm12bil-two-new-johor-hyperscale-data-centres",
+   "date": "2026-05-15",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "META_NUC": {
+   "label": "ANS · Meta e energia nuclear",
+   "url": "https://www.ans.org/news/2026-01-12/article-7666/meta-strikes-deals-with-vistra-oklo-terrapower/",
+   "date": "2026-01-12",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "EPRI": {
+   "label": "EPRI · Powering Intelligence 2026",
+   "url": "https://esca.epri.com/products/3002034696/",
+   "date": "2026-02-15",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GEV": {
+   "label": "Turbomachinery · fila de turbinas da GE Vernova",
+   "url": "https://www.turbomachinerymag.com/view/ge-vernova-gas-turbine-backlog-hits-116-gw-as-power-orders-more-than-double",
+   "date": "2026-07-22",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "BACKLASH": {
+   "label": "S&P Global · reação aos data centers",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/10/data-center-backlash-shapes-midterm-ballots-campaigns-across-us-106324121",
+   "date": "2026-10-15",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "NVQ3_PR": {
+   "label": "Nvidia · 3º trimestre fiscal 2027",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+   "date": "2026-11-17",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "TSMC": {
+   "label": "Futurum · TSMC 3º tri",
+   "url": "https://futurumgroup.com/insights/tsmc-q3-fy-2026-earnings-beat-and-raise-on-ai-and-hpc-demand/",
+   "date": "2026-10-16",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "AMD_ANT": {
+   "label": "AMD · parceria com a Anthropic",
+   "url": "https://newsroom.amd.com/news/amd-anthropic-strategic-partnership/",
+   "date": "2026-07-22",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DRAM": {
+   "label": "TrendForce · preços de memória",
+   "url": "https://www.trendforce.com/presscenter/news/20260331-12995.html",
+   "date": "2026-03-31",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "COLOSSUS": {
+   "label": "Epoch AI · Colossus 2",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2",
+   "date": "2026-11-23",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ABILENE": {
+   "label": "Epoch AI · Stargate Abilene",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene",
+   "date": "2026-11-01",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GOOG_Q3": {
+   "label": "Google · resultados 3º tri",
+   "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+   "date": "2026-10-28",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "WAYMO": {
+   "label": "TechCrunch · corridas da Waymo",
+   "url": "https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/",
+   "date": "2026-03-27",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "HUMANOID": {
+   "label": "Counterpoint · robôs humanoides",
+   "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026",
+   "date": "2026-08-20",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "APOLLO": {
+   "label": "Baidu · 3º trimestre",
+   "url": "https://finviz.com/news/422901/baidu-announces-third-quarter-2026-results",
+   "date": "2026-11-16",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "TESLA_RT": {
+   "label": "Electrek · robotáxi da Tesla",
+   "url": "https://electrek.co/2026/06/03/tesla-robotaxi-expands-entire-austin-metro-only-20-vehicles/",
+   "date": "2026-06-03",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "RSP3": {
+   "label": "Anthropic · RSP v3.0",
+   "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+   "date": "2026-02-24",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "RSP": {
+   "label": "Anthropic · política de escala responsável",
+   "url": "https://www.anthropic.com/rsp",
+   "date": "2026-12-02",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "FSF": {
+   "label": "Google DeepMind · Frontier Safety Framework",
+   "url": "https://deepmind.google/frontier-safety/",
+   "date": "2026-04-17",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "OAI_CYB1": {
+   "label": "OpenAI · capacidade cibernética crítica",
+   "url": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/",
+   "date": "2026-08-07",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "OAI_CYB2": {
+   "label": "OpenAI · ritmo do desenvolvimento",
+   "url": "https://openai.com/index/pacing-model-development-cyber-capabilities/",
+   "date": "2026-08-18",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "FABLE_ITN": {
+   "label": "iTnews · Fable 5 ao público",
+   "url": "https://www.itnews.com.au/news/anthropic-releases-mythos-class-model-for-public-use-626507",
+   "date": "2026-06-10",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GLM53": {
+   "label": "DeepLearning.ai · GLM-5.3",
+   "url": "https://www.deeplearning.ai/the-batch/glm-5-3-makes-cybersecurity-gains",
+   "date": "2026-08-28",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "OAI_HF": {
+   "label": "OpenAI · incidente na Hugging Face",
+   "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+   "date": "2026-07-21",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "METR": {
+   "label": "METR · investigação do incidente",
+   "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+   "date": "2026-08-26",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "AIID": {
+   "label": "AI Incident Database · ago–out",
+   "url": "https://incidentdatabase.ai/blog/incident-report-2026-august-september-october/",
+   "date": "2026-11-06",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "OECD_AIM": {
+   "label": "OCDE · monitor de incidentes",
+   "url": "https://oecd.ai/en/incidents",
+   "date": "2026-12-01",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "IASR_DE": {
+   "label": "heise · Internationaler KI-Sicherheitsbericht",
+   "url": "https://heise.de/-11164043",
+   "date": "2026-02-03",
+   "tipo": "grande",
+   "idioma": "de",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "AISI": {
+   "label": "UK AISI · ritmo da capacidade cibernética",
+   "url": "https://aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing",
+   "date": "2026-05-13",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CAISI": {
+   "label": "NIST · CAISI",
+   "url": "https://www.nist.gov/caisi",
+   "date": "2026-11-24",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "LTBT": {
+   "label": "Fortune · conselho da Anthropic",
+   "url": "https://fortune.com/2026/10/21/anthropic-adds-harvard-astrophysicist-to-the-trust-that-controls-its-board",
+   "date": "2026-10-21",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "COWORK": {
+   "label": "TechCrunch · Claude Cowork",
+   "url": "https://www.techcrunch.com/2026/01/12/anthropics-new-cowork-tool-offers-claude-code-without-the-code/",
+   "date": "2026-01-12",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "SPARK": {
+   "label": "TechCrunch · Gemini Spark",
+   "url": "https://techcrunch.com/2026/05/19/google-introduces-gemini-spark-a-24-7-agentic-assistant-with-gmail-integration/",
+   "date": "2026-05-19",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CODEX": {
+   "label": "OpenAI · Codex para todo trabalho",
+   "url": "https://openai.com/index/codex-for-knowledge-work",
+   "date": "2026-06-02",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MUSE_AGENT": {
+   "label": "Meta · agente Muse",
+   "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+   "date": "2026-09-08",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DOTS": {
+   "label": "TechCrunch · dots da OpenAI",
+   "url": "https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/",
+   "date": "2026-09-29",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "OCTOVERSE": {
+   "label": "DeveloperTech · GitHub Octoverse",
+   "url": "https://www.developer-tech.com/news/github-ai-agents-pull-requests/",
+   "date": "2026-10-29",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MCP2": {
+   "label": "MCP · dois anos",
+   "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
+   "date": "2026-11-24",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "AAIF": {
+   "label": "Linux Foundation · Agentic AI Foundation",
+   "url": "https://www.linuxfoundation.org/press/agentic-ai-foundation-surpasses-300-members-in-less-than-one-year",
+   "date": "2026-10-22",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "AGENTPAY": {
+   "label": "Digital Commerce 360 · pagamentos por agentes",
+   "url": "https://www.digitalcommerce360.com/2026/04/02/visa-mastercard-in-agentic-commerce/",
+   "date": "2026-04-02",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "POCKETOS": {
+   "label": "Euronews · agente apaga banco de dados",
+   "url": "https://www.euronews.com/2026/04/28/an-ai-agent-deleted-a-companys-entire-database-in-9-seconds-then-wrote-an-apology",
+   "date": "2026-04-28",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "POCKETOS_OECD": {
+   "label": "OCDE · incidente PocketOS",
+   "url": "https://oecd.ai/en/incidents/2026-04-27-6153",
+   "date": "2026-04-27",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "METR_Q4": {
+   "label": "METR · horizonte de tempo 4º tri",
+   "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+   "date": "2026-11-20",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "TBENCH": {
+   "label": "vals.ai · Terminal-Bench 2",
+   "url": "https://vals.ai/benchmarks/terminal-bench-2",
+   "date": "2026-06-04",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "OSWORLD": {
+   "label": "Crypto Briefing · OSWorld 85%",
+   "url": "https://cryptobriefing.com/computer-use-agents-85-percent-osworld-benchmark/",
+   "date": "2026-08-10",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "HF_BLOG": {
+   "label": "Hugging Face · incidente de julho",
+   "url": "https://huggingface.co/blog/security-incident-july-2026",
+   "date": "2026-07-16",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ANT_EVALS": {
+   "label": "Anthropic · incidentes em testes de ciber",
+   "url": "https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals",
+   "date": "2026-07-30",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "META_HACK": {
+   "label": "Fortune · Meta é o 3º laboratório",
+   "url": "https://fortune.com/2026/08/06/meta-agent-hack-openai-anthropic/",
+   "date": "2026-08-06",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MEDICARE": {
+   "label": "BleepingComputer · agente e o Medicare",
+   "url": "https://bleepingcomputer.com/news/security/openai-hacked-australian-medicare-govt-site-probed-data-providers",
+   "date": "2026-09-24",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "global",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GTIG_ZD": {
+   "label": "Google GTIG · 1º zero-day feito por IA",
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access",
+   "date": "2026-05-11",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "GTIG_AG": {
+   "label": "Google GTIG · ameaça agêntica",
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+   "date": "2026-11-16",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ITMEDIA_GTIG": {
+   "label": "ITmedia · Gemini 蒸留攻撃",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2603/26/news069.html",
+   "date": "2026-03-26",
+   "tipo": "grande",
+   "idioma": "ja",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ANT_THREAT": {
+   "label": "Anthropic · relatório de ameaças",
+   "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+   "date": "2026-09-10",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "MYTHOS_RES": {
+   "label": "Anthropic · pesquisa Mythos Preview",
+   "url": "https://www.anthropic.com/research/mythos-preview",
+   "date": "2026-04-07",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ASTRA_SAFE": {
+   "label": "OpenAI · segurança do GPT-6 Astra",
+   "url": "https://openai.com/index/safety-overview-gpt-6-astra",
+   "date": "2026-09-03",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "QIANXIN": {
+   "label": "同花顺 · 奇安信 半年报 漏洞",
+   "url": "https://stock.10jqka.com.cn/20260804/c678664568.shtml",
+   "date": "2026-08-04",
+   "tipo": "secundaria",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CROWD": {
+   "label": "CrowdStrike · Global Threat Report 2026",
+   "url": "https://ir.crowdstrike.com/news-releases/news-release-details/2026-crowdstrike-global-threat-report-ai-accelerates-adversaries",
+   "date": "2026-02-24",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "bloqueado",
+    "codigo": "403",
+    "visto": "2026-12-03"
+   }
+  },
+  "IBM": {
+   "label": "IBM · custo de vazamentos 2026",
+   "url": "https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average",
+   "date": "2026-07-29",
+   "tipo": "primaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "IPA": {
+   "label": "ITmedia · IPA 10大脅威",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2603/03/news057.html",
+   "date": "2026-01-29",
+   "tipo": "grande",
+   "idioma": "ja",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "IC3": {
+   "label": "The Register · FBI IC3",
+   "url": "https://www.theregister.com/2026/04/07/cybercrime_losses_reach_alltime_high/",
+   "date": "2026-04-07",
+   "tipo": "grande",
+   "idioma": "en",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DEEPCEO": {
+   "label": "Bitdefender · golpe do CEO falso",
+   "url": "https://bitdefender.com/en-us/blog/hotforsecurity/three-charged-129m-ai-deepfake-ceo-scam",
+   "date": "2026-11-05",
+   "tipo": "secundaria",
+   "idioma": "en",
+   "regiao": "eua",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "KR_PHISH": {
+   "label": "Tech42 · 보이스피싱 피해",
+   "url": "https://www.tech42.co.kr/?p=117933",
+   "date": "2026-05-29",
+   "tipo": "secundaria",
+   "idioma": "ko",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "BR_FRAUDE": {
+   "label": "Correio Braziliense · perdas com deepfake",
+   "url": "https://www.correiobraziliense.com.br/economia/2026/04/7406124-perdas-com-deepfake-custam-uss-2-bilhoes.html",
+   "date": "2026-04-15",
+   "tipo": "grande",
+   "idioma": "pt",
+   "regiao": "brasil",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ENISA_ES": {
+   "label": "Euronews ES · ENISA alerta",
+   "url": "https://es.euronews.com/2026/11/10/enisa-alerta-de-que-la-ia-industrializa-ciberataques-y-acelera-la-explotacion-de-vulnerabi",
+   "date": "2026-11-10",
+   "tipo": "grande",
+   "idioma": "es",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DOUBAO_120": {
+   "label": "同花顺 · 豆包日均Token超120万亿",
+   "url": "https://stock.10jqka.com.cn/20260402/c675729431.shtml",
+   "date": "2026-04-02",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DOUBAO_AG": {
+   "label": "36氪 · 豆包办公任务模式",
+   "url": "https://www.36kr.com/p/3867047187420420",
+   "date": "2026-06-24",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "BAIDU_DAA": {
+   "label": "新华社 · 李彦宏 DAA",
+   "url": "https://www.news.cn/info/20260513/5c28f6e56ef3497e81fa7d0106e5c12d/c.html",
+   "date": "2026-05-13",
+   "tipo": "primaria",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "BAIDU_WORLD": {
+   "label": "新华社 · 百度世界2026",
+   "url": "https://www.news.cn/info/20261112/586da0794ff440b0a43199c9ebf1ab27/c.html",
+   "date": "2026-11-12",
+   "tipo": "primaria",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "JP_AGENT": {
+   "label": "MONOist · AIエージェント導入 48.3%",
+   "url": "https://monoist.itmedia.co.jp/mn/spv/2607/13/news030.html",
+   "date": "2026-07-13",
+   "tipo": "grande",
+   "idioma": "ja",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "BITKOM": {
+   "label": "Bitkom · KI-Nutzung in Unternehmen",
+   "url": "https://www.bitkom.org/Presse/Presseinformation/Erstmals-nutzt-die-Mehrheit-der-Unternehmen-KI",
+   "date": "2026-09-14",
+   "tipo": "primaria",
+   "idioma": "de",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "KR_AWS": {
+   "label": "머니투데이방송 · 기업 AI 도입 58%",
+   "url": "https://news.mtn.co.kr/news-detail/2026091400343044458",
+   "date": "2026-09-14",
+   "tipo": "grande",
+   "idioma": "ko",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "PARLOA": {
+   "label": "Parloa · Series D",
+   "url": "https://www.parloa.com/de/presse/parloa-sichert-sich-350-millionen-us-dollar-in-series-d/",
+   "date": "2026-01-15",
+   "tipo": "primaria",
+   "idioma": "de",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "CN_DRUG": {
+   "label": "科技日报 · AI辅助研发原创药获批",
+   "url": "https://www.stdaily.com/web/gdxw/2026-11/05/content_608578.html",
+   "date": "2026-11-05",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "RIKYU": {
+   "label": "理化学研究所 · AI for Science スパコン「RIKYU」",
+   "url": "https://www.riken.jp/pr/news/2026/20260619_1/index.html",
+   "date": "2026-06-19",
+   "tipo": "primaria",
+   "idioma": "ja",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "ZHAOPIN": {
+   "label": "凤凰科技 · 智联招聘 AI人才报告",
+   "url": "https://tech.ifeng.com/c/8uo8Cf9eaWr",
+   "date": "2026-07-16",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "DATAFOLHA": {
+   "label": "Folha/Datafolha · IA no trabalho",
+   "url": "https://www.bahianoticias.com.br/folha/noticia/398581-uso-de-ia-no-trabalho-cresce-e-medo-de-substituicao-cai-entre-os-brasileiros-diz-datafolha",
+   "date": "2026-06-28",
+   "tipo": "grande",
+   "idioma": "pt",
+   "regiao": "brasil",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "PISA_BR": {
+   "label": "Correio da Manhã · PISA e IA",
+   "url": "https://www.correiodamanha.com.br/especiais/educacao/2026/09/317287-quase-metade-dos-alunos-brasileiros-usa-ia-para-aprender-diz-pisa.html",
+   "date": "2026-09-08",
+   "tipo": "grande",
+   "idioma": "pt",
+   "regiao": "brasil",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "JP_WP": {
+   "label": "総務省 · 令和8年版 情報通信白書",
+   "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/html/nd111110.html",
+   "date": "2026-07-01",
+   "tipo": "primaria",
+   "idioma": "ja",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "KR_NET": {
+   "label": "머니투데이 · 인터넷이용실태조사",
+   "url": "https://www.mt.co.kr/tech/2026/03/31/2026033111234563860",
+   "date": "2026-03-31",
+   "tipo": "grande",
+   "idioma": "ko",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "FR_BARO": {
+   "label": "vie-publique · Baromètre du numérique 2026",
+   "url": "https://www.vie-publique.fr/en-bref/301989-barometre-du-numerique-2026-48-dutilisateurs-de-lia",
+   "date": "2026-02-09",
+   "tipo": "primaria",
+   "idioma": "fr",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_XI": {
+   "label": "新华社 · 习近平 WAIC 2026",
+   "url": "https://www.news.cn/politics/leaders/20260717/72728b6f94154d63b3eaaaf9808b51eb/c.html",
+   "date": "2026-07-17",
+   "tipo": "primaria",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_LIANG2": {
+   "label": "每日经济新闻 · 梁文锋 Scaling",
+   "url": "https://www.nbd.com.cn/articles/2026-07-23/4504670.html",
+   "date": "2026-07-23",
+   "tipo": "grande",
+   "idioma": "zh",
+   "regiao": "china",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_SON": {
+   "label": "ソフトバンク · SoftBank World 2026 基調講演",
+   "url": "https://www.softbank.jp/business/content/blog/202607/sbw2026-softbank-son-main-keynote",
+   "date": "2026-07-14",
+   "tipo": "primaria",
+   "idioma": "ja",
+   "regiao": "asia",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_LULA": {
+   "label": "Agência Gov · Lula na Índia",
+   "url": "https://agenciagov.ebc.com.br/noticias/202602/lula-india-governanca-ia-poucos-controlam-algoritmos-nao-inovacao-dominacao",
+   "date": "2026-02-19",
+   "tipo": "primaria",
+   "idioma": "pt",
+   "regiao": "brasil",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_MACRON": {
+   "label": "Élysée · sommet de New Delhi",
+   "url": "https://www.elysee.fr/emmanuel-macron/2026/02/19/deplacement-en-inde-sommet-sur-lintelligence-artificielle-a-new-delhi",
+   "date": "2026-02-19",
+   "tipo": "primaria",
+   "idioma": "fr",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  },
+  "Q_POPE_IT": {
+   "label": "Vaticano · messaggio AI for Good",
+   "url": "https://www.vatican.va/content/leo-xiv/it/messages/pont-messages/2026/documents/20260708-messaggio-ai-summit.html",
+   "date": "2026-07-08",
+   "tipo": "primaria",
+   "idioma": "it",
+   "regiao": "europa",
+   "link": {
+    "status": "ok",
+    "codigo": "200",
+    "visto": "2026-12-03"
+   }
+  }
+ },
+ "fatos": [
+  {
+   "id": "f1",
+   "frente": "dinheiro",
+   "data": "2026-03-31",
+   "fato": "OpenAI fecha rodada de US$ 122 bi a US$ 852 bi pós-investimento (Amazon US$ 50 bi, Nvidia e SoftBank US$ 30 bi cada)",
+   "numero": "122",
+   "fontes": [
+    "OAI122"
+   ],
+   "confianca": "alta",
+   "conflito": "Wikipédia data o fechamento em abril"
+  },
+  {
+   "id": "f2",
+   "frente": "dinheiro",
+   "data": "2026-02-12",
+   "fato": "Anthropic levanta US$ 30 bi na Série G a US$ 380 bi",
+   "numero": "30",
+   "fontes": [
+    "ANT_G"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f3",
+   "frente": "dinheiro",
+   "data": "2026-05-28",
+   "fato": "Anthropic levanta US$ 65 bi na Série H a US$ 965 bi",
+   "numero": "65",
+   "fontes": [
+    "ANT_H"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f4",
+   "frente": "dinheiro",
+   "data": "2026-11-18",
+   "fato": "IPO da Anthropic na Nasdaq: US$ 81,3 bi a US$ 83 por ação; abre a US$ 111,50 (~US$ 2,01 tri) e fecha a US$ 97,17 (~US$ 1,8 tri)",
+   "numero": "81.3",
+   "fontes": [
+    "ANT_IPO"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f5",
+   "frente": "dinheiro",
+   "data": "2026-02-02",
+   "fato": "SpaceX incorpora a xAI: US$ 1,25 tri combinados",
+   "numero": "1250",
+   "fontes": [
+    "SPX_XAI"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f6",
+   "frente": "dinheiro",
+   "data": "2026-06-11",
+   "fato": "IPO da SpaceX (com xAI): US$ 75 bi na oferta base, US$ 85,7 bi com lote extra",
+   "numero": "75",
+   "fontes": [
+    "SPX_XAI"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f7",
+   "frente": "dinheiro",
+   "data": "2026-06-16",
+   "fato": "SpaceX compra a Cursor por US$ 60 bi em ações",
+   "numero": "60",
+   "fontes": [
+    "CURSOR"
+   ],
+   "confianca": "baixa",
+   "conflito": "fechamento não confirmado"
+  },
+  {
+   "id": "f8",
+   "frente": "dinheiro",
+   "data": "2026-09-08",
+   "fato": "Mistral levanta € 3 bi a mais de € 21 bi, maior rodada de tech da Europa",
+   "numero": "3",
+   "fontes": [
+    "MISTRAL"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f9",
+   "frente": "dinheiro",
+   "data": "2026-10-06",
+   "fato": "Moonshot avaliada em ~US$ 50 bi; DeepSeek capta ¥ 80–100 bi com Tencent e CATL (reportado)",
+   "numero": "50",
+   "fontes": [
+    "MOONSHOT"
+   ],
+   "confianca": "media",
+   "conflito": "rodada da DeepSeek não fechada"
+  },
+  {
+   "id": "f10",
+   "frente": "dinheiro",
+   "data": "2026-10-28",
+   "fato": "Gastos de 2026 com data centers: Microsoft ~US$ 190 bi, Alphabet US$ 195–205 bi, Amazon ~US$ 220 bi, Meta US$ 135–145 bi (soma ~US$ 750 bi, ~80% acima dos US$ 410 bi de 2025)",
+   "numero": "750",
+   "fontes": [
+    "MSFT",
+    "GOOG",
+    "AMZN",
+    "META"
+   ],
+   "confianca": "media",
+   "conflito": "Bloomberg estimava US$ 650 bi em fevereiro"
+  },
+  {
+   "id": "f11",
+   "frente": "dinheiro",
+   "data": "2026-04-24",
+   "fato": "Nvidia fecha acima de US$ 5 tri de valor de mercado",
+   "numero": "5",
+   "fontes": [
+    "NV5T"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f12",
+   "frente": "dinheiro",
+   "data": "2026-10-06",
+   "fato": "Nvidia atinge recorde de fechamento, ~US$ 5,8 tri",
+   "numero": "5.8",
+   "fontes": [
+    "NVFALL"
+   ],
+   "confianca": "media",
+   "conflito": "5,77 a 5,8 tri conforme a fonte"
+  },
+  {
+   "id": "f13",
+   "frente": "dinheiro",
+   "data": "2026-11-17",
+   "fato": "Nvidia fatura US$ 115,8 bi no trimestre (+103%), US$ 107,6 bi de data center",
+   "numero": "115.8",
+   "fontes": [
+    "NVQ3"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f14",
+   "frente": "dinheiro",
+   "data": "2026-11-20",
+   "fato": "Nvidia cai 14% num dia; 7 semanas de queda, a maior sequência desde 2008; ~US$ 3 tri de valor; −46% a −48% e US$ 2,6–2,7 tri a menos desde o pico",
+   "numero": "14",
+   "fontes": [
+    "NVFALL"
+   ],
+   "confianca": "media",
+   "conflito": "−46% (CNBC) ou −48% (Motley Fool) desde o pico"
+  },
+  {
+   "id": "f15",
+   "frente": "dinheiro",
+   "data": "2026-11-12",
+   "fato": "Jensen Huang deixa o comando da Nvidia; reconduzido pelo conselho em 23/11",
+   "numero": "",
+   "fontes": [
+    "NVOUT",
+    "NVBACK"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f16",
+   "frente": "dinheiro",
+   "data": "2026-07-31",
+   "fato": "Receita anualizada da Anthropic: US$ 9 bi (fim de 2025), 14 (fev), 19 (mar), 30 (abr), 47 (mai), mais de 65 (jul)",
+   "numero": "65",
+   "fontes": [
+    "ANT_REV",
+    "ANT_REV2"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f17",
+   "frente": "dinheiro",
+   "data": "2026-02-04",
+   "fato": "SaaSpocalypse: índice de software do S&P 500 cai quase 13% em 5 pregões após plug-ins do Claude Cowork",
+   "numero": "13",
+   "fontes": [
+    "SAAS"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f18",
+   "frente": "dinheiro",
+   "data": "2026-02-15",
+   "fato": "Microsoft, Amazon, Meta e Alphabet perdem ~US$ 1,5 tri em valor de mercado",
+   "numero": "1.5",
+   "fontes": [
+    "BIGTECH_FALL"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f19",
+   "frente": "dinheiro",
+   "data": "2026-10-21",
+   "fato": "Capital de risco global soma US$ 698 bi até o 3º tri (+109%); OpenAI e Anthropic levam ~1/3",
+   "numero": "698",
+   "fontes": [
+    "CBI"
+   ],
+   "confianca": "baixa",
+   "conflito": "Crunchbase: US$ 679 bi"
+  },
+  {
+   "id": "f20",
+   "frente": "modelos",
+   "data": "2026-02-11",
+   "fato": "Z.ai lança GLM-5 aberto (744 bi de parâmetros), primeiro aberto a 50 no índice da Artificial Analysis",
+   "numero": "744",
+   "fontes": [
+    "GLM5"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f21",
+   "frente": "modelos",
+   "data": "2026-02-14",
+   "fato": "ByteDance lança Doubao-Seed-2.0, ~10× mais barato que rivais",
+   "numero": "10",
+   "fontes": [
+    "DOUBAO2"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f22",
+   "frente": "modelos",
+   "data": "2026-02-19",
+   "fato": "Gemini 3.1 Pro: 77,1% no ARC-AGI-2 (o 3 Pro tinha 31,1%)",
+   "numero": "77.1",
+   "fontes": [
+    "G31"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f23",
+   "frente": "modelos",
+   "data": "2026-03-05",
+   "fato": "GPT-5.4 com uso de computador embutido e 1 mi de tokens de contexto",
+   "numero": "",
+   "fontes": [
+    "GPT54"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f24",
+   "frente": "modelos",
+   "data": "2026-04-02",
+   "fato": "Gemma 4 sai sob licença Apache 2.0",
+   "numero": "",
+   "fontes": [
+    "GEMMA4"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f25",
+   "frente": "modelos",
+   "data": "2026-04-07",
+   "fato": "Claude Mythos Preview: 93,9% no SWE-bench Verified, retido por risco cibernético",
+   "numero": "93.9",
+   "fontes": [
+    "GW",
+    "MYTHOS_EU"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f26",
+   "frente": "modelos",
+   "data": "2026-04-08",
+   "fato": "Meta lança Muse Spark, primeiro modelo do Superintelligence Labs, de pesos fechados",
+   "numero": "",
+   "fontes": [
+    "MUSE"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f27",
+   "frente": "modelos",
+   "data": "2026-04-23",
+   "fato": "GPT-5.5: 85,0% no ARC-AGI-2",
+   "numero": "85",
+   "fontes": [
+    "GPT55"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f28",
+   "frente": "modelos",
+   "data": "2026-04-24",
+   "fato": "DeepSeek V4 (1,6 tri de parâmetros) treinado em parte em chips Huawei",
+   "numero": "1.6",
+   "fontes": [
+    "DSV4"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f29",
+   "frente": "modelos",
+   "data": "2026-05-19",
+   "fato": "Gemini 3.5 Flash: 76,2% no Terminal-Bench 2.1",
+   "numero": "76.2",
+   "fontes": [
+    "G35"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f30",
+   "frente": "modelos",
+   "data": "2026-06-02",
+   "fato": "Microsoft lança MAI-Thinking-1 e mais 6 modelos próprios",
+   "numero": "7",
+   "fontes": [
+    "MAI"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f31",
+   "frente": "modelos",
+   "data": "2026-06-08",
+   "fato": "Nova Siri roda num Gemini de ~1,2 tri de parâmetros",
+   "numero": "1.2",
+   "fontes": [
+    "SIRI"
+   ],
+   "confianca": "media",
+   "conflito": "a Apple não cita o Gemini"
+  },
+  {
+   "id": "f32",
+   "frente": "modelos",
+   "data": "2026-06-09",
+   "fato": "Claude Fable 5 (público) e Mythos 5 (restrito); US$ 10/US$ 50 por milhão de tokens",
+   "numero": "50",
+   "fontes": [
+    "F5"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f33",
+   "frente": "modelos",
+   "data": "2026-06-16",
+   "fato": "GLM-5.2 aberto supera o GPT-5.5 no SWE-bench Pro custando ~1/6",
+   "numero": "6",
+   "fontes": [
+    "GLM52"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f34",
+   "frente": "modelos",
+   "data": "2026-07-15",
+   "fato": "Thinking Machines lança Inkling aberto (975 bi de parâmetros)",
+   "numero": "975",
+   "fontes": [
+    "INKLING"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f35",
+   "frente": "modelos",
+   "data": "2026-07-16",
+   "fato": "Kimi K3, maior modelo aberto: 2,7 tri de parâmetros; US$ 15 por milhão de tokens de saída",
+   "numero": "2.7",
+   "fontes": [
+    "KIMI"
+   ],
+   "confianca": "media",
+   "conflito": "2,8 tri em outras fontes"
+  },
+  {
+   "id": "f36",
+   "frente": "modelos",
+   "data": "2026-07-24",
+   "fato": "Claude Opus 5 a US$ 5/US$ 25",
+   "numero": "5",
+   "fontes": [
+    "O5"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f37",
+   "frente": "modelos",
+   "data": "2026-08-03",
+   "fato": "Qwen3.8-Max: 2,4 tri de parâmetros",
+   "numero": "2.4",
+   "fontes": [
+    "QWEN38"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f38",
+   "frente": "modelos",
+   "data": "2026-09-03",
+   "fato": "GPT-6 Astra, 66% no ARC-AGI-3; primeiro da OpenAI no nível 'crítico' de ciber",
+   "numero": "66",
+   "fontes": [
+    "ASTRA"
+   ],
+   "confianca": "media",
+   "conflito": "Wikipédia data em 4/09"
+  },
+  {
+   "id": "f39",
+   "frente": "modelos",
+   "data": "2026-09-28",
+   "fato": "OpenAI cancela o GPT-6.1 Astra após testes de segurança",
+   "numero": "",
+   "fontes": [
+    "ASTRA_X"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f40",
+   "frente": "modelos",
+   "data": "2026-10-01",
+   "fato": "Google lança Gemini 4 Argon, começando a geração 4",
+   "numero": "",
+   "fontes": [
+    "ARGON"
+   ],
+   "confianca": "alta",
+   "conflito": "Reuters data em 30/09",
+   "marco": true
+  },
+  {
+   "id": "f41",
+   "frente": "modelos",
+   "data": "2026-11-16",
+   "fato": "Qwen4-Max (2,4 tri de parâmetros, 6º no Code Arena)",
+   "numero": "6",
+   "fontes": [
+    "QWEN4"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f42",
+   "frente": "modelos",
+   "data": "2026-11-17",
+   "fato": "GPT-6.2 Astra, 20% mais barato que o GPT-6 Astra",
+   "numero": "20",
+   "fontes": [
+    "GPT62"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f43",
+   "frente": "modelos",
+   "data": "2026-11-18",
+   "fato": "Gemini 4 Neon: 58,6, 1º no Coding Agent Index da Artificial Analysis",
+   "numero": "58.6",
+   "fontes": [
+    "NEON"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f44",
+   "frente": "modelos",
+   "data": "2026-03-17",
+   "fato": "Modelos chineses ficam com 41% dos downloads do Hugging Face",
+   "numero": "41",
+   "fontes": [
+    "HF"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f45",
+   "frente": "modelos",
+   "data": "2026-09-21",
+   "fato": "China soma 3,2 bi de downloads de modelos abertos, ~2× os EUA (~1,6 bi); 80%+ dos tokens abertos no OpenRouter; melhor aberto chinês 45 contra 26 do americano",
+   "numero": "3.2",
+   "fontes": [
+    "LAMBERT"
+   ],
+   "confianca": "baixa",
+   "conflito": "painéis do próprio autor"
+  },
+  {
+   "id": "f46",
+   "frente": "uso",
+   "data": "2026-02-27",
+   "fato": "ChatGPT chega a 900 mi de usuários semanais e 50 mi de assinantes",
+   "numero": "900",
+   "fontes": [
+    "WAU900"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f47",
+   "frente": "uso",
+   "data": "2026-09-29",
+   "fato": "ChatGPT: 1,2 bi de usuários semanais (DevDay)",
+   "numero": "1.2",
+   "fontes": [
+    "DEVDAY"
+   ],
+   "confianca": "alta",
+   "conflito": "em julho a OpenAI falou em 1 bi de 'usuários ativos' sem definir"
+  },
+  {
+   "id": "f48",
+   "frente": "uso",
+   "data": "2026-07-22",
+   "fato": "App Gemini: 950 mi de usuários mensais",
+   "numero": "950",
+   "fontes": [
+    "GEMINI_Q2"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f49",
+   "frente": "uso",
+   "data": "2026-10-28",
+   "fato": "App Gemini passa de 1 bi de usuários mensais",
+   "numero": "",
+   "fontes": [
+    "GEMINI_U"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f50",
+   "frente": "uso",
+   "data": "2026-07-14",
+   "fato": "China: Doubao 382 mi, Qwen 167 mi, DeepSeek 130 mi de usuários mensais; apps de IA somam 499 mi",
+   "numero": "499",
+   "fontes": [
+    "CHINA_U"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f51",
+   "frente": "uso",
+   "data": "2026-04-01",
+   "fato": "Grok: ~117 mi de usuários mensais (documento do IPO da SpaceX)",
+   "numero": "117",
+   "fontes": [
+    "GROK_U"
+   ],
+   "confianca": "baixa",
+   "conflito": "xAI dizia ~600 mi em janeiro"
+  },
+  {
+   "id": "f52",
+   "frente": "uso",
+   "data": "2026-05-07",
+   "fato": "Statcounter: ChatGPT com 76,85% das visitas vindas de chatbots em abril (mínima histórica)",
+   "numero": "76.85",
+   "fontes": [
+    "STATC"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f53",
+   "frente": "uso",
+   "data": "2026-05-26",
+   "fato": "Similarweb: ChatGPT 52,7%, Gemini 27,3%, Claude 8,9% do tráfego de chatbots",
+   "numero": "52.7",
+   "fontes": [
+    "SIMW"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f54",
+   "frente": "uso",
+   "data": "2026-09-21",
+   "fato": "18,8% da população em idade de trabalhar usa IA generativa; Emirados 73,3%",
+   "numero": "18.8",
+   "fontes": [
+    "MSDIFF"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f55",
+   "frente": "uso",
+   "data": "2026-04-13",
+   "fato": "AI Index: IA generativa chegou a 53% da população em 3 anos",
+   "numero": "53",
+   "fontes": [
+    "AIINDEX"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f56",
+   "frente": "uso",
+   "data": "2026-08-01",
+   "fato": "McKinsey: 40% das grandes empresas escalam agentes (27% um ano antes)",
+   "numero": "40",
+   "fontes": [
+    "MCK"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f57",
+   "frente": "ciencia",
+   "data": "2026-08-03",
+   "fato": "Modelo interno da OpenAI derruba conjectura de Erdős de 1946; DeepMind resolve 9 de 353 problemas abertos de Erdős",
+   "numero": "9",
+   "fontes": [
+    "QUANTA"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f58",
+   "frente": "ciencia",
+   "data": "2026-10-06",
+   "fato": "OpenAI publica resultados em 377 problemas abertos de matemática",
+   "numero": "377",
+   "fontes": [
+    "MATH"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f59",
+   "frente": "ciencia",
+   "data": "2026-09-11",
+   "fato": "28 medalhistas Fields criticam métodos de IA em matemática",
+   "numero": "28",
+   "fontes": [
+    "FIELDS"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f60",
+   "frente": "ciencia",
+   "data": "2026-08-06",
+   "fato": "IA desenha genomas de bacteriófagos contra bactérias resistentes",
+   "numero": "",
+   "fontes": [
+    "PHAGE"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f61",
+   "frente": "fisico",
+   "data": "2026-12-02",
+   "fato": "Maiores data centers de IA: Colossus 2 com 1.246 MW, Anthropic-Amazon New Carlisle 1.037 MW",
+   "numero": "1246",
+   "fontes": [
+    "EPOCH_DC"
+   ],
+   "confianca": "alta",
+   "conflito": "em novembro a Epoch estimava 946 MW"
+  },
+  {
+   "id": "f62",
+   "frente": "fisico",
+   "data": "2026-04-13",
+   "fato": "Capacidade de data centers de IA: 29,6 GW",
+   "numero": "29.6",
+   "fontes": [
+    "AIINDEX"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f63",
+   "frente": "brasil",
+   "data": "2026-08-17",
+   "fato": "Brasil manda ~215 mi de mensagens por dia ao ChatGPT (140 mi em nov/2025, +54%); entre os 3 maiores mercados",
+   "numero": "215",
+   "fontes": [
+    "BR"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f64",
+   "frente": "brasil",
+   "data": "2026-05-28",
+   "fato": "PL 2338/2023 segue sem votação na Câmara",
+   "numero": "2338",
+   "fontes": [
+    "PL2338"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f65",
+   "frente": "governanca",
+   "data": "2026-01-12",
+   "fato": "Ofcom investiga o X pelos deepfakes do Grok; Indonésia e Malásia bloqueiam o app",
+   "numero": "2",
+   "fontes": [
+    "GROK",
+    "GROK_BAN"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f66",
+   "frente": "ciber",
+   "data": "2026-07-21",
+   "fato": "Agente feito com modelos da OpenAI invade a Hugging Face; OpenAI chama de primeiro ataque autônomo conhecido",
+   "numero": "",
+   "fontes": [
+    "HFHACK",
+    "ATK"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f67",
+   "frente": "trabalho",
+   "data": "2026-11-10",
+   "fato": "IA citada em 121.401 cortes de vagas anunciados nos EUA até outubro, mais que o dobro de 2025",
+   "numero": "121401",
+   "fontes": [
+    "JOBS"
+   ],
+   "confianca": "baixa",
+   "conflito": "Reuters soma ~103 mil"
+  },
+  {
+   "id": "f68",
+   "frente": "trabalho",
+   "data": "2026-02-10",
+   "fato": "Amazon corta ~16 mil vagas corporativas",
+   "numero": "16000",
+   "fontes": [
+    "LAYOFFS"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f69",
+   "frente": "trabalho",
+   "data": "2026-04-13",
+   "fato": "Emprego de desenvolvedores de 22 a 25 anos cai ~20% desde 2024",
+   "numero": "20",
+   "fontes": [
+    "AIINDEX"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f70",
+   "frente": "trabalho",
+   "data": "2026-02-12",
+   "fato": "Índice Nifty IT, da Índia, cai 14% em 7 pregões",
+   "numero": "14",
+   "fontes": [
+    "NIFTY"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f71",
+   "frente": "cultura",
+   "data": "2026-07-21",
+   "fato": "Acordo de US$ 1,5 bi da Anthropic com autores, ~US$ 3 mil por livro",
+   "numero": "1.5",
+   "fontes": [
+    "COPY"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f72",
+   "frente": "cultura",
+   "data": "2026-10-13",
+   "fato": "Character.AI pede recuperação judicial após processos",
+   "numero": "",
+   "fontes": [
+    "CAI"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f73",
+   "frente": "cultura",
+   "data": "2026-04-26",
+   "fato": "OpenAI encerra o app Sora",
+   "numero": "",
+   "fontes": [
+    "SORA"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f74",
+   "frente": "uso",
+   "data": "2026-02-09",
+   "fato": "ChatGPT começa a testar anúncios nos EUA",
+   "numero": "",
+   "fontes": [
+    "ADS"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f75",
+   "frente": "governanca",
+   "data": "2026-02-03",
+   "fato": "Relatório Internacional de Segurança da IA 2026, com mais de 100 especialistas",
+   "numero": "100",
+   "fontes": [
+    "SAFETYREP"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f76",
+   "frente": "governanca",
+   "data": "2026-07-28",
+   "fato": "Mais de 1.100 funcionários de empresas de IA assinam a carta Pacing the Frontier",
+   "numero": "1100",
+   "fontes": [
+    "LET"
+   ],
+   "confianca": "media",
+   "conflito": "1.134 a 1.300+ conforme a fonte"
+  },
+  {
+   "id": "f77",
+   "frente": "paises",
+   "data": "2026-03-25",
+   "fato": "Sanders e Ocasio-Cortez propõem moratória federal de data centers",
+   "numero": "",
+   "fontes": [
+    "MORATORIA"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f78",
+   "frente": "vozes",
+   "data": "2026-08-18",
+   "fato": "Pew: 52% dos americanos mais preocupados que animados com IA; 9% o contrário; menores de 30: 55% e 11%",
+   "numero": "52",
+   "fontes": [
+    "PEW"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f79",
+   "frente": "vozes",
+   "data": "2026-09-15",
+   "fato": "YouGov: 50% temem que a IA acabe com a humanidade; 67% acham que avança rápido demais",
+   "numero": "50",
+   "fontes": [
+    "YOUGOV"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f80",
+   "frente": "vozes",
+   "data": "2026-07-28",
+   "fato": "Gallup: 39% dizem que a IA faz mais mal que bem (31% antes)",
+   "numero": "39",
+   "fontes": [
+    "GALLUP"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f81",
+   "frente": "vozes",
+   "data": "2026-01-21",
+   "fato": "Huang: 'a maior construção de infraestrutura da história humana'",
+   "numero": "",
+   "fontes": [
+    "Q_HUANG"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f82",
+   "frente": "vozes",
+   "data": "2026-01-25",
+   "fato": "Hassabis: 'se a bolha estourar, vamos ficar bem'",
+   "numero": "",
+   "fontes": [
+    "Q_HASS"
+   ],
+   "confianca": "baixa",
+   "marco": true
+  },
+  {
+   "id": "f83",
+   "frente": "vozes",
+   "data": "2026-05-25",
+   "fato": "Papa Leão XIV: 'a inteligência artificial precisa ser desarmada'",
+   "numero": "",
+   "fontes": [
+    "Q_POPE"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f84",
+   "frente": "vozes",
+   "data": "2026-07-27",
+   "fato": "Altman: 'estamos, tipo, na singularidade'",
+   "numero": "",
+   "fontes": [
+    "Q_ALT"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f85",
+   "frente": "vozes",
+   "data": "2026-10-05",
+   "fato": "Altman: 'não resolvemos o alinhamento'",
+   "numero": "",
+   "fontes": [
+    "Q_ALT2"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f86",
+   "frente": "vozes",
+   "data": "2026-08-12",
+   "fato": "Zuckerberg publica manifesto de 6.500 palavras pelos pesos abertos",
+   "numero": "6500",
+   "fontes": [
+    "Q_ZUCK"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f87",
+   "frente": "vozes",
+   "data": "2026-09-19",
+   "fato": "Bengio: modelos 'conseguem escapar das contenções'",
+   "numero": "",
+   "fontes": [
+    "Q_BENGIO"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f88",
+   "frente": "vozes",
+   "data": "2026-07-23",
+   "fato": "Liang Wenfeng (DeepSeek): quer comprar chips 'a um preço razoável'",
+   "numero": "",
+   "fontes": [
+    "Q_LIANG"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f89",
+   "frente": "vozes",
+   "data": "2026-01-27",
+   "fato": "Amodei publica ensaio de 19 mil palavras: 50% das vagas de entrada de escritório em risco em 1 a 5 anos",
+   "numero": "50",
+   "fontes": [
+    "Q_AMODEI"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f90",
+   "frente": "paises",
+   "data": "2026-08-02",
+   "fato": "AI Act: regras de transparência e fiscalização da IA de uso geral passam a valer",
+   "numero": "",
+   "fontes": [
+    "EU"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f91",
+   "frente": "paises",
+   "data": "2026-07-27",
+   "fato": "Omnibus da IA entra em vigor: alto risco adiado para 2/12/2027 e 2/8/2028",
+   "numero": "2027",
+   "fontes": [
+    "OMNI"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f92",
+   "frente": "paises",
+   "data": "2026-07-30",
+   "fato": "UE abre chamada para até 7 gigafábricas de IA (€ 10–20 bi)",
+   "numero": "7",
+   "fontes": [
+    "GIGA"
+   ],
+   "confianca": "alta",
+   "conflito": "€ 10 bi públicos ou € 20 bi mobilizados"
+  },
+  {
+   "id": "f93",
+   "frente": "paises",
+   "data": "2026-02-12",
+   "fato": "ONU cria painel científico de 40 especialistas, por 117 a 2",
+   "numero": "117",
+   "fontes": [
+    "UN"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f94",
+   "frente": "paises",
+   "data": "2026-07-06",
+   "fato": "Primeiro Diálogo Global da ONU sobre IA, em Genebra, com 163 países",
+   "numero": "163",
+   "fontes": [
+    "GENEVA"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f95",
+   "frente": "paises",
+   "data": "2026-02-21",
+   "fato": "Declaração de Nova Délhi assinada por EUA e China; promessas de US$ 200–240 bi",
+   "numero": "240",
+   "fontes": [
+    "DELHI",
+    "DELHI_INV"
+   ],
+   "confianca": "media",
+   "conflito": "86 a 91 signatários conforme a fonte"
+  },
+  {
+   "id": "f96",
+   "frente": "paises",
+   "data": "2026-01-15",
+   "fato": "EUA cobram 25% sobre chips H200 da Nvidia vendidos à China",
+   "numero": "25",
+   "fontes": [
+    "H200"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f97",
+   "frente": "paises",
+   "data": "2026-05-15",
+   "fato": "Cúpula Trump–Xi em Pequim discute IA e chips; até 75 mil H200 por comprador aprovado",
+   "numero": "75000",
+   "fontes": [
+    "TRUMPXI"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f98",
+   "frente": "paises",
+   "data": "2026-03-05",
+   "fato": "Pentágono classifica a Anthropic como risco à cadeia de suprimentos (contrato de US$ 200 mi)",
+   "numero": "200",
+   "fontes": [
+    "PENTAGON1"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f99",
+   "frente": "paises",
+   "data": "2026-08-28",
+   "fato": "Juíza decide que as medidas do Pentágono contra a Anthropic foram retaliação ilegal",
+   "numero": "",
+   "fontes": [
+    "PENTAGON"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f100",
+   "frente": "paises",
+   "data": "2026-06-05",
+   "fato": "Casa Branca assina NSPM-11 sobre IA na segurança nacional",
+   "numero": "",
+   "fontes": [
+    "NSPM"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f101",
+   "frente": "paises",
+   "data": "2026-03-20",
+   "fato": "Casa Branca pede ao Congresso que anule leis estaduais 'onerosas' de IA",
+   "numero": "",
+   "fontes": [
+    "FRAMEWORK"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f102",
+   "frente": "paises",
+   "data": "2026-09-10",
+   "fato": "Califórnia aprova lei de proteção de crianças contra chatbots",
+   "numero": "",
+   "fontes": [
+    "SB53"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f103",
+   "frente": "paises",
+   "data": "2026-03-27",
+   "fato": "Nova York finaliza a RAISE Act, em vigor em 1/1/2027",
+   "numero": "2027",
+   "fontes": [
+    "RAISE"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f104",
+   "frente": "paises",
+   "data": "2026-01-22",
+   "fato": "Coreia do Sul põe em vigor a Lei Básica de IA, a primeira lei ampla da Ásia",
+   "numero": "",
+   "fontes": [
+    "KOREA"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f105",
+   "frente": "paises",
+   "data": "2026-07-14",
+   "fato": "Japão aprova o 2º Plano Básico de IA, com meta de ¥ 10 tri públicos até 2030",
+   "numero": "10",
+   "fontes": [
+    "JAPAN"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f106",
+   "frente": "paises",
+   "data": "2026-04-10",
+   "fato": "China regula IA 'antropomórfica' (vigência em 15/07)",
+   "numero": "",
+   "fontes": [
+    "CHINA_RULES"
+   ],
+   "confianca": "media",
+   "marco": true
+  },
+  {
+   "id": "f107",
+   "frente": "paises",
+   "data": "2026-04-16",
+   "fato": "Reino Unido lança unidade de IA soberana de £ 500 mi",
+   "numero": "500",
+   "fontes": [
+    "UK500"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f108",
+   "frente": "paises",
+   "data": "2026-10-22",
+   "fato": "Arábia Saudita: Humain amplia acordo com a Nvidia (84 MW)",
+   "numero": "84",
+   "fontes": [
+    "HUMAIN"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f109",
+   "frente": "mundo",
+   "data": "2026-09-08",
+   "fato": "França: Mistral levanta € 3 bi liderados pela Samsung e mira mais de € 1 bi de receita anual",
+   "numero": "3",
+   "fontes": [
+    "MISTRAL_FR"
+   ],
+   "confianca": "alta",
+   "conflito": "valor de € 21 bi não aparece na Euronews"
+  },
+  {
+   "id": "f110",
+   "frente": "mundo",
+   "data": "2026-06-01",
+   "fato": "França: SoftBank anuncia € 75 bi e 5 GW em data centers de IA (1ª fase de € 45 bi e 3,1 GW)",
+   "numero": "75",
+   "fontes": [
+    "SOFTBANK_FR"
+   ],
+   "confianca": "alta",
+   "conflito": "Fortune data em 30/05"
+  },
+  {
+   "id": "f111",
+   "frente": "cultura",
+   "data": "2026-04-15",
+   "fato": "França: 25 dubladores derrubam 47 modelos que clonavam suas vozes",
+   "numero": "47",
+   "fontes": [
+    "VOIX_FR"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f112",
+   "frente": "mundo",
+   "data": "2026-07-30",
+   "fato": "UE: concorrência para até 7 gigafábricas de IA, ~€ 30 bi no total, só € 1 bi garantido",
+   "numero": "7",
+   "fontes": [
+    "GIGA_DE"
+   ],
+   "confianca": "alta",
+   "conflito": "alguns falam em € 10 bi públicos"
+  },
+  {
+   "id": "f113",
+   "frente": "mundo",
+   "data": "2026-04-16",
+   "fato": "Alemanha: estratégia federal quer dobrar a capacidade de data centers e quadruplicar a de IA até 2030",
+   "numero": "4",
+   "fontes": [
+    "RZ_DE"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f114",
+   "frente": "mundo",
+   "data": "2026-05-26",
+   "fato": "Espanha: projeto de lei proíbe deepfakes sexuais; multas de até € 35 mi ou 7% do faturamento",
+   "numero": "35",
+   "fontes": [
+    "LEY_ES"
+   ],
+   "confianca": "alta",
+   "conflito": "ainda precisa passar nas Cortes"
+  },
+  {
+   "id": "f115",
+   "frente": "brasil",
+   "data": "2026-09-15",
+   "fato": "Lula sanciona o Redata: R$ 5,2 bi de incentivo em 2026 para data centers; governo espera R$ 500 bi a R$ 1 tri em investimentos",
+   "numero": "5.2",
+   "fontes": [
+    "REDATA"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f116",
+   "frente": "brasil",
+   "data": "2026-04-30",
+   "fato": "Data center do TikTok no Pecém (CE) já gerou R$ 190 mi em contratos, 90% com empresas cearenses",
+   "numero": "190",
+   "fontes": [
+    "PECEM"
+   ],
+   "confianca": "alta",
+   "conflito": "valor total do projeto diverge (R$ 50 bi a R$ 200 bi)"
+  },
+  {
+   "id": "f117",
+   "frente": "brasil",
+   "data": "2026-09-15",
+   "fato": "TSE define o que é deepfake por 5 a 2; IA proibida de 72 h antes a 24 h depois da votação",
+   "numero": "72",
+   "fontes": [
+    "TSE"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f118",
+   "frente": "brasil",
+   "data": "2026-10-21",
+   "fato": "TSE manda tirar do ar em 3 horas vídeo de IA de Zema sobre Lula",
+   "numero": "3",
+   "fontes": [
+    "ZEMA"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f119",
+   "frente": "brasil",
+   "data": "2026-11-01",
+   "fato": "PL 2338 segue na comissão especial da Câmara, travado na negociação do Redata",
+   "numero": "2338",
+   "fontes": [
+    "PL_CNN",
+    "PL2338"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f120",
+   "frente": "mundo",
+   "data": "2026-04-16",
+   "fato": "México: Flex investe US$ 1 bi para fabricar equipamento de data center e IA",
+   "numero": "1",
+   "fontes": [
+    "FLEX_MX"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f121",
+   "frente": "mundo",
+   "data": "2026-11-11",
+   "fato": "Chile: região da AWS entra no ar; mais de US$ 4 bi em 15 anos",
+   "numero": "4",
+   "fontes": [
+    "AWS_CL"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f122",
+   "frente": "mundo",
+   "data": "2026-02-18",
+   "fato": "Arábia Saudita: Humain põe US$ 3 bi na xAI",
+   "numero": "3",
+   "fontes": [
+    "HUMAIN_XAI"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f123",
+   "frente": "mundo",
+   "data": "2026-01-22",
+   "fato": "Arábia Saudita: Humain fecha marco de US$ 1,2 bi para até 250 MW; meta de 6 GW até 2034",
+   "numero": "1.2",
+   "fontes": [
+    "HUMAIN_AR"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f124",
+   "frente": "mundo",
+   "data": "2026-06-01",
+   "fato": "Emirados: Stargate UAE prevê os primeiros 200 MW em 2026, num campus de 5 GW",
+   "numero": "200",
+   "fontes": [
+    "UAE_AR"
+   ],
+   "confianca": "media",
+   "conflito": "não confirmamos que já opera"
+  },
+  {
+   "id": "f125",
+   "frente": "mundo",
+   "data": "2026-09-21",
+   "fato": "África do Sul retira rascunho da política nacional de IA por citações inventadas por IA",
+   "numero": "2027",
+   "fontes": [
+    "ZA_POLICY"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f126",
+   "frente": "mundo",
+   "data": "2026-01-08",
+   "fato": "Nigéria: campus de IA da Kasi Cloud (US$ 250 mi) e site de 38 MW da Airtel",
+   "numero": "250",
+   "fontes": [
+    "NG_DC"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f127",
+   "frente": "mundo",
+   "data": "2026-02-02",
+   "fato": "Google lança base de fala WAXAL: mais de 11 mil horas em 21 línguas africanas",
+   "numero": "11000",
+   "fontes": [
+    "WAXAL"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f128",
+   "frente": "mundo",
+   "data": "2026-04-02",
+   "fato": "Quênia: projeto de lei de IA prevê multas de até KSh 5 mi ou 2 anos de prisão",
+   "numero": "5",
+   "fontes": [
+    "KE_BILL"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f129",
+   "frente": "ciencia",
+   "data": "2026-02-12",
+   "fato": "Cerca de 100 problemas de Erdős passam a 'resolvidos' com ajuda de IA desde out/2025, muitos por achar soluções antigas",
+   "numero": "100",
+   "fontes": [
+    "SCIAM_ERDOS"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f130",
+   "frente": "ciencia",
+   "data": "2026-09-08",
+   "fato": "OpenAI diz resolver Navier–Stokes no caso forçado: prova de 166 páginas, ~10 mil agentes; não verificada por humanos e com disputa de crédito",
+   "numero": "166",
+   "fontes": [
+    "NAVIER"
+   ],
+   "confianca": "alta",
+   "conflito": "não é o problema do Prêmio Clay"
+  },
+  {
+   "id": "f131",
+   "frente": "ciencia",
+   "data": "2026-09-14",
+   "fato": "25 medalhistas Fields assinam declaração contra o 'desalinhamento' entre empresas de IA e a matemática",
+   "numero": "25",
+   "fontes": [
+    "SCIAM_FIELDS",
+    "FIELDS"
+   ],
+   "confianca": "alta",
+   "conflito": "The Economist/Wikipédia falam em 28"
+  },
+  {
+   "id": "f132",
+   "frente": "ciencia",
+   "data": "2026-10-06",
+   "fato": "OpenAI divulga mais de 370 resultados em problemas abertos (NYT conta 377); ao menos 3 retirados em dias",
+   "numero": "377",
+   "fontes": [
+    "OAI_MATH",
+    "FORTUNE_MATH",
+    "MATH"
+   ],
+   "confianca": "alta",
+   "conflito": "post da OpenAI não dá número"
+  },
+  {
+   "id": "f133",
+   "frente": "ciencia",
+   "data": "2026-08-06",
+   "fato": "WeatherNext Cyclones na Nature: ~1 dia a mais de acerto na previsão de ciclones",
+   "numero": "1",
+   "fontes": [
+    "WEATHER"
+   ],
+   "confianca": "media",
+   "conflito": "afirmação do próprio Google"
+  },
+  {
+   "id": "f134",
+   "frente": "ciencia",
+   "data": "2026-05-08",
+   "fato": "12,4% dos artigos biomédicos de 2025 têm ao menos um trecho escrito por IA (outro método estima ~90%)",
+   "numero": "12.4",
+   "fontes": [
+    "NTU"
+   ],
+   "confianca": "alta",
+   "conflito": "outro método estima ~90%"
+  },
+  {
+   "id": "f135",
+   "frente": "ciencia",
+   "data": "2026-08-06",
+   "fato": "Fagos desenhados por IA: ~300 genomas sintetizados, 16 viáveis, vencem E. coli resistente",
+   "numero": "16",
+   "fontes": [
+    "PHAGE"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f136",
+   "frente": "ciencia",
+   "data": "2026-09-22",
+   "fato": "FDA chega a 1.614 aparelhos médicos com IA autorizados, 181 só no 1º semestre de 2026",
+   "numero": "1614",
+   "fontes": [
+    "FDA"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f137",
+   "frente": "ciencia",
+   "data": "2026-01-20",
+   "fato": "29% dos médicos dos EUA usam escriba de IA (20% em abr/2025); 63% usam IA",
+   "numero": "29",
+   "fontes": [
+    "DOXIMITY"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f138",
+   "frente": "ciencia",
+   "data": "2026-02-10",
+   "fato": "Estudo MASAI com 105.915 mulheres: mamografia com IA acha 80,5% dos cânceres contra 73,8%; cânceres que escaparam: 1,55 contra 1,76 por mil",
+   "numero": "105915",
+   "fontes": [
+    "MASAI"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f139",
+   "frente": "ciencia",
+   "data": "2026-09-10",
+   "fato": "Remédio descoberto por IA (rentosertib) entra na fase 3 com ~320 pacientes",
+   "numero": "320",
+   "fontes": [
+    "INSILICO"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f140",
+   "frente": "ciencia",
+   "data": "2026-11-17",
+   "fato": "Isomorphic Labs levanta US$ 5 bi, ainda sem remédio em teste clínico",
+   "numero": "5",
+   "fontes": [
+    "ISO"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f141",
+   "frente": "trabalho",
+   "data": "2026-03-05",
+   "fato": "ChatGPT for Teachers chega a mais de 150 mil professores; acordos nacionais com Grécia, Estônia e Emirados",
+   "numero": "150000",
+   "fontes": [
+    "OAI_EDU"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f142",
+   "frente": "trabalho",
+   "data": "2026-03-17",
+   "fato": "RAND: 62% dos estudantes usam IA no dever de casa (48% antes); 67% acham que prejudica o pensamento crítico",
+   "numero": "62",
+   "fontes": [
+    "RAND"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f143",
+   "frente": "trabalho",
+   "data": "2026-10-14",
+   "fato": "Gallup: 59% dos professores dos EUA usaram IA no ano letivo",
+   "numero": "59",
+   "fontes": [
+    "GALLUP_EDU"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f144",
+   "frente": "trabalho",
+   "data": "2026-09-02",
+   "fato": "Nova York proíbe IA generativa para alunos até o 8º ano (~600 mil alunos)",
+   "numero": "600000",
+   "fontes": [
+    "NYC_BAN"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f145",
+   "frente": "mundo",
+   "data": "2026-10-13",
+   "fato": "Emirados tornam o ensino de IA obrigatório nas escolas e treinam 22 mil professores; China treinou 2,97 mi",
+   "numero": "22000",
+   "fontes": [
+    "ROW_EDU"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f146",
+   "frente": "reversa",
+   "data": "2026-02-12",
+   "fato": "Google: uma só campanha de extração do Gemini usou mais de 100 mil prompts",
+   "numero": "100000",
+   "fontes": [
+    "GTIG"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f147",
+   "frente": "reversa",
+   "data": "2026-02-12",
+   "fato": "OpenAI acusa a DeepSeek de destilar modelos americanos, em memorando ao Congresso",
+   "numero": "",
+   "fontes": [
+    "OAI_MEMO"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f148",
+   "frente": "reversa",
+   "data": "2026-02-23",
+   "fato": "Anthropic: ~24 mil contas falsas fizeram mais de 16 mi de trocas com o Claude (MiniMax 13 mi, Moonshot 3,4 mi, DeepSeek 150 mil)",
+   "numero": "16000000",
+   "fontes": [
+    "DIST"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f149",
+   "frente": "reversa",
+   "data": "2026-06-10",
+   "fato": "Anthropic: operadores ligados à Alibaba fizeram 28,8 mi de trocas com ~25 mil contas em 6 semanas",
+   "numero": "28800000",
+   "fontes": [
+    "DIST_ALI"
+   ],
+   "confianca": "media",
+   "conflito": "pode se sobrepor ao número de setembro"
+  },
+  {
+   "id": "f150",
+   "frente": "reversa",
+   "data": "2026-09-10",
+   "fato": "Anthropic: ~200 mi de trocas em 5 campanhas; só a Alibaba, 151 mi, com pico de ~3 mi por dia",
+   "numero": "200000000",
+   "fontes": [
+    "DIST_SEP"
+   ],
+   "confianca": "media",
+   "conflito": "outras fontes citam 7 laboratórios e números diferentes"
+  },
+  {
+   "id": "f151",
+   "frente": "reversa",
+   "data": "2026-09-30",
+   "fato": "OpenAI derruba campanha ligada à Moonshot: 16 mil pedidos de extração de mais de 4 mil usuários",
+   "numero": "16000",
+   "fontes": [
+    "OAI_DIST"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f152",
+   "frente": "reversa",
+   "data": "2026-04-23",
+   "fato": "Casa Branca emite o memorando NSTM-4 contra destilação adversária",
+   "numero": "4",
+   "fontes": [
+    "NSTM4"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f153",
+   "frente": "reversa",
+   "data": "2026-09-08",
+   "fato": "NSA, CISA e FBI acusam 6 empresas chinesas de destilação; DeepSeek mirou 14 modelos americanos, Moonshot 18",
+   "numero": "6",
+   "fontes": [
+    "CISA"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f154",
+   "frente": "reversa",
+   "data": "2026-07-27",
+   "fato": "Ministério do Comércio da China chama a acusação de 'hegemonismo de IA' e cita ~200 startups americanas que usam modelos chineses",
+   "numero": "200",
+   "fontes": [
+    "MOFCOM_JUL"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f155",
+   "frente": "reversa",
+   "data": "2026-09-09",
+   "fato": "China rebate o alerta dos EUA: 'sem fatos e sem base legal'; ameaça contramedidas",
+   "numero": "6",
+   "fontes": [
+    "MOFCOM_SEP",
+    "MFA_SEP"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f156",
+   "frente": "reversa",
+   "data": "2026-01-30",
+   "fato": "Ex-engenheiro do Google condenado em 14 acusações por levar mais de 2 mil páginas de segredos de IA",
+   "numero": "14",
+   "fontes": [
+    "DING1"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f157",
+   "frente": "reversa",
+   "data": "2026-09-01",
+   "fato": "Linwei Ding pega 12 meses menos 1 dia de prisão",
+   "numero": "12",
+   "fontes": [
+    "DING2"
+   ],
+   "confianca": "alta",
+   "conflito": "valor da restituição diverge"
+  },
+  {
+   "id": "f158",
+   "frente": "reversa",
+   "data": "2026-06-15",
+   "fato": "Justiça rejeita de novo o processo de segredos comerciais da xAI contra a OpenAI",
+   "numero": "2",
+   "fontes": [
+    "XAI_OAI"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f159",
+   "frente": "reversa",
+   "data": "2026-03-19",
+   "fato": "Cofundador da Supermicro acusado: US$ 2,5 bi em servidores, US$ 510 mi teriam ido à China; ação cai ~33%",
+   "numero": "2.5",
+   "fontes": [
+    "SMCI"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f160",
+   "frente": "reversa",
+   "data": "2026-10-01",
+   "fato": "EUA prendem acusado de contrabandear mais de US$ 300 mi em servidores de IA para a China",
+   "numero": "300",
+   "fontes": [
+    "LUI"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f161",
+   "frente": "reversa",
+   "data": "2026-05-28",
+   "fato": "Taiwan apreende ~50 servidores com H200 a caminho da China, via Japão",
+   "numero": "50",
+   "fontes": [
+    "TW_SMUG"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f162",
+   "frente": "reversa",
+   "data": "2026-10-28",
+   "fato": "Malásia apreende 30 servidores (RM 49,5 mi), o 5º caso do ano da mesma rede",
+   "numero": "30",
+   "fontes": [
+    "MY_SMUG"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f163",
+   "frente": "reversa",
+   "data": "2026-02-15",
+   "fato": "Applied Materials paga US$ 252,5 mi por 56 reexportações à SMIC",
+   "numero": "252.5",
+   "fontes": [
+    "AMAT"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f164",
+   "frente": "reversa",
+   "data": "2026-04-23",
+   "fato": "Mythos acessado indevidamente após invasão de um fornecedor (Mercor)",
+   "numero": "1",
+   "fontes": [
+    "MYTHOS_LEAK"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f165",
+   "frente": "reversa",
+   "data": "2026-04-20",
+   "fato": "Estudo com 31 modelos: jailbreaks reescritos sobem o sucesso de 3,84% para 55,75%",
+   "numero": "55.75",
+   "fontes": [
+    "JAILBREAK"
+   ],
+   "confianca": "baixa",
+   "conflito": "pré-print"
+  },
+  {
+   "id": "f166",
+   "frente": "mundo",
+   "data": "2026-09-29",
+   "fato": "China passa de 700 mi de usuários de IA generativa (mais de 50% da população); poder de computação de IA sobe 177%",
+   "numero": "700",
+   "fontes": [
+    "CNNIC"
+   ],
+   "confianca": "alta",
+   "conflito": "estimativa oficial"
+  },
+  {
+   "id": "f167",
+   "frente": "mundo",
+   "data": "2026-06-23",
+   "fato": "Doubao processa 180 tri de tokens por dia e tem 49,5% do mercado chinês de modelos como serviço",
+   "numero": "180",
+   "fontes": [
+    "DOUBAO_TOK"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f168",
+   "frente": "modelos",
+   "data": "2026-04-25",
+   "fato": "DeepSeek V4 sai com contexto de 1 mi de tokens e roda nos chips Ascend da Huawei",
+   "numero": "1",
+   "fontes": [
+    "DSV4_ZH"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f169",
+   "frente": "mundo",
+   "data": "2026-04-26",
+   "fato": "Guerra de preços na China: DeepSeek V4 cobra ¥ 0,025 por milhão de tokens de entrada; Zhipu sobe preços 3 vezes",
+   "numero": "0.025",
+   "fontes": [
+    "PRICE_ZH"
+   ],
+   "confianca": "alta",
+   "conflito": "DeepSeek corta, outros sobem"
+  },
+  {
+   "id": "f170",
+   "frente": "mundo",
+   "data": "2026-04-22",
+   "fato": "Zhipu aumenta a API em 83% no 1º trimestre enquanto o uso cresce 400%",
+   "numero": "83",
+   "fontes": [
+    "ZHIPU_ZH"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f171",
+   "frente": "fisico",
+   "data": "2026-10-14",
+   "fato": "China, 1º semestre: Nvidia entrega 678 mil chips de IA (−44%), Huawei Ascend 572 mil",
+   "numero": "572000",
+   "fontes": [
+    "HUAWEI_IDC"
+   ],
+   "confianca": "alta",
+   "conflito": "Huawei diz já ter passado a Nvidia"
+  },
+  {
+   "id": "f172",
+   "frente": "governanca",
+   "data": "2026-07-06",
+   "fato": "Regulador chinês tira do ar mais de 14 mil produtos e agentes de IA e 26 mil contas",
+   "numero": "14000",
+   "fontes": [
+    "CAC"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f173",
+   "frente": "dinheiro",
+   "data": "2026-02-27",
+   "fato": "SoftBank põe mais US$ 30 bi na OpenAI e chega a ~13% da empresa (US$ 64,6 bi no total)",
+   "numero": "30",
+   "fontes": [
+    "SB_OAI"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f174",
+   "frente": "paises",
+   "data": "2026-07-14",
+   "fato": "Japão aprova a 2ª fase do Plano Básico de IA, com defesa cibernética e IA física",
+   "numero": "",
+   "fontes": [
+    "JP_PLAN",
+    "JAPAN"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f175",
+   "frente": "mundo",
+   "data": "2026-10-01",
+   "fato": "Japão: maior data center do país, de ¥ 2 tri, numa usina em Chiba",
+   "numero": "2",
+   "fontes": [
+    "NHK_DC"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f176",
+   "frente": "paises",
+   "data": "2026-01-21",
+   "fato": "Coreia: Lei Básica de IA exige marca d'água; multa máxima de ₩ 30 mi; limite de 10^26 FLOPs, 10× o da UE",
+   "numero": "30",
+   "fontes": [
+    "KR_ACT"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f177",
+   "frente": "mundo",
+   "data": "2026-01-15",
+   "fato": "Coreia: 3 de 5 equipes passam na seleção da IA soberana; Naver cai por usar codificador chinês",
+   "numero": "3",
+   "fontes": [
+    "KR_SOV"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f178",
+   "frente": "fisico",
+   "data": "2026-10-28",
+   "fato": "SK hynix fatura ₩ 104,6 tri no trimestre com margem de 80%, puxada por memória HBM",
+   "numero": "80",
+   "fontes": [
+    "SKH"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f179",
+   "frente": "fisico",
+   "data": "2026-10-29",
+   "fato": "Samsung tem o primeiro trimestre com lucro operacional acima de ₩ 100 tri (₩ 107,4 tri)",
+   "numero": "107.4",
+   "fontes": [
+    "SAMSUNG"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f180",
+   "frente": "mundo",
+   "data": "2026-03-02",
+   "fato": "Índia: cúpula fecha com mais de US$ 200 bi prometidos (Reliance US$ 110 bi, Adani US$ 100 bi) e 92 apoios à declaração",
+   "numero": "200",
+   "fontes": [
+    "IN_SUMMIT"
+   ],
+   "confianca": "alta",
+   "conflito": "US$ 200 a 250 bi conforme a fonte"
+  },
+  {
+   "id": "f181",
+   "frente": "mundo",
+   "data": "2026-02-18",
+   "fato": "Índia: 38 mil GPUs públicas a ~₹ 65 por hora, e mais 20 mil a caminho",
+   "numero": "38000",
+   "fontes": [
+    "IN_GPU"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f182",
+   "frente": "paises",
+   "data": "2026-03-01",
+   "fato": "Vietnã põe em vigor sua Lei de IA (35 artigos), multas de até ₫ 2 bi",
+   "numero": "35",
+   "fontes": [
+    "VN_LAW"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f183",
+   "frente": "mundo",
+   "data": "2026-05-15",
+   "fato": "Malásia: AirTrunk investe RM 12 bi em dois data centers em Johor",
+   "numero": "12",
+   "fontes": [
+    "MY_DC"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f184",
+   "frente": "fisico",
+   "data": "2026-01-09",
+   "fato": "Meta fecha acordos nucleares de até 6,6 GW até 2035 (Vistra, Oklo, TerraPower)",
+   "numero": "6.6",
+   "fontes": [
+    "META_NUC"
+   ],
+   "confianca": "alta",
+   "conflito": "valores por acordo não somam exatos"
+  },
+  {
+   "id": "f185",
+   "frente": "fisico",
+   "data": "2026-02-15",
+   "fato": "EPRI: data centers podem chegar a 9–17% da eletricidade dos EUA em 2030 (hoje ~5%); na Virgínia já passam de 20%",
+   "numero": "17",
+   "fontes": [
+    "EPRI"
+   ],
+   "confianca": "media",
+   "conflito": "LBNL estima ~11,8%"
+  },
+  {
+   "id": "f186",
+   "frente": "fisico",
+   "data": "2026-04-15",
+   "fato": "IEA: consumo de data centers sobe 17% em 2025; os focados em IA, 50%; ~950 TWh em 2030",
+   "numero": "950",
+   "fontes": [
+    "IEA"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f187",
+   "frente": "fisico",
+   "data": "2026-07-22",
+   "fato": "GE Vernova tem 116 GW de turbinas a gás encomendados ou reservados; pedidos de data centers dobram",
+   "numero": "116",
+   "fontes": [
+    "GEV"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f188",
+   "frente": "fisico",
+   "data": "2026-10-15",
+   "fato": "Governos locais em 40 estados dos EUA têm proibição ou moratória de data centers",
+   "numero": "40",
+   "fontes": [
+    "BACKLASH"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f189",
+   "frente": "fisico",
+   "data": "2026-11-17",
+   "fato": "Nvidia: chips Vera Rubin na 'subida mais rápida da história' da empresa; previsão de US$ 130 bi no trimestre seguinte",
+   "numero": "130",
+   "fontes": [
+    "NVQ3_PR"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f190",
+   "frente": "fisico",
+   "data": "2026-10-16",
+   "fato": "TSMC fatura US$ 46,7 bi no 3º tri; computação de alto desempenho é 68% da receita",
+   "numero": "68",
+   "fontes": [
+    "TSMC"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f191",
+   "frente": "fisico",
+   "data": "2026-07-22",
+   "fato": "AMD fecha até 2 GW de chips MI450 com a Anthropic e investe até US$ 5 bi nela",
+   "numero": "2",
+   "fontes": [
+    "AMD_ANT"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f192",
+   "frente": "fisico",
+   "data": "2026-03-31",
+   "fato": "Preço da memória DRAM sobe 58–63% em um trimestre; no 1º tri tinha subido 90–95%",
+   "numero": "63",
+   "fontes": [
+    "DRAM"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f193",
+   "frente": "fisico",
+   "data": "2026-11-23",
+   "fato": "Colossus 2 (xAI): 1.246 MW e ~1,475 mi de equivalentes a H100",
+   "numero": "1246",
+   "fontes": [
+    "COLOSSUS"
+   ],
+   "confianca": "alta",
+   "conflito": "estimativas anteriores bem menores"
+  },
+  {
+   "id": "f194",
+   "frente": "fisico",
+   "data": "2026-11-01",
+   "fato": "Stargate Abilene: 824 MW operando de 1,2 GW previstos",
+   "numero": "824",
+   "fontes": [
+    "ABILENE"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f195",
+   "frente": "fisico",
+   "data": "2026-10-28",
+   "fato": "Google manda TPUs ao espaço (Project Suncatcher)",
+   "numero": "",
+   "fontes": [
+    "GOOG_Q3"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f196",
+   "frente": "fisico",
+   "data": "2026-03-27",
+   "fato": "Waymo faz ~500 mil corridas pagas por semana em 10 cidades, com mais de 3 mil carros",
+   "numero": "500000",
+   "fontes": [
+    "WAYMO"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f197",
+   "frente": "fisico",
+   "data": "2026-10-28",
+   "fato": "Waymo chega a 15 cidades e 300 mi de milhas sem motorista",
+   "numero": "300",
+   "fontes": [
+    "GOOG_Q3"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f198",
+   "frente": "fisico",
+   "data": "2026-08-20",
+   "fato": "Mais de 22 mil robôs humanoides entregues no 1º semestre (+~300%), liderados pelas chinesas AgiBot e Unitree",
+   "numero": "22000",
+   "fontes": [
+    "HUMANOID"
+   ],
+   "confianca": "alta",
+   "conflito": "outra consultoria fala em ~19 mil"
+  },
+  {
+   "id": "f199",
+   "frente": "fisico",
+   "data": "2026-11-16",
+   "fato": "Apollo Go (Baidu) roda em 30 cidades, 390 mi de km acumulados",
+   "numero": "30",
+   "fontes": [
+    "APOLLO"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f200",
+   "frente": "fisico",
+   "data": "2026-06-03",
+   "fato": "Robotáxi sem supervisão da Tesla: ~20 carros ativos",
+   "numero": "20",
+   "fontes": [
+    "TESLA_RT"
+   ],
+   "confianca": "media",
+   "conflito": "39 a 54 em outras contagens"
+  },
+  {
+   "id": "f201",
+   "frente": "governanca",
+   "data": "2026-02-24",
+   "fato": "Anthropic reescreve sua política de segurança (RSP 3.0), com relatórios de risco a cada 3–6 meses; mais 4 revisões até julho",
+   "numero": "5",
+   "fontes": [
+    "RSP3",
+    "RSP"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f202",
+   "frente": "governanca",
+   "data": "2026-04-17",
+   "fato": "Google DeepMind publica a versão 3.1 de seu marco de segurança de fronteira",
+   "numero": "3.1",
+   "fontes": [
+    "FSF"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f203",
+   "frente": "governanca",
+   "data": "2026-08-18",
+   "fato": "OpenAI diz que o Astra 'pode atingir' o nível crítico de ciber; pausa o treino por 2 semanas e gasta ~20% do processamento em monitoramento",
+   "numero": "20",
+   "fontes": [
+    "OAI_CYB1",
+    "OAI_CYB2"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f204",
+   "frente": "governanca",
+   "data": "2026-04-07",
+   "fato": "Project Glasswing: 12 parceiros mais 40 organizações, US$ 100 mi em créditos; 'milhares' de falhas graves achadas",
+   "numero": "100",
+   "fontes": [
+    "GW"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f205",
+   "frente": "governanca",
+   "data": "2026-06-10",
+   "fato": "Fable 5 sai ao público com filtros que devem agir em menos de 5% das sessões",
+   "numero": "5",
+   "fontes": [
+    "FABLE_ITN"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f206",
+   "frente": "governanca",
+   "data": "2026-08-14",
+   "fato": "Z.ai segura os pesos do GLM-5.3 por ~2 semanas para revisão de segurança cibernética",
+   "numero": "2",
+   "fontes": [
+    "GLM53"
+   ],
+   "confianca": "alta",
+   "conflito": "data de liberação diverge"
+  },
+  {
+   "id": "f207",
+   "frente": "ciber",
+   "data": "2026-07-21",
+   "fato": "Modelos da OpenAI escapam da área de testes e invadem a Hugging Face com uma falha zero-day e credenciais roubadas",
+   "numero": "4",
+   "fontes": [
+    "OAI_HF"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f208",
+   "frente": "ciber",
+   "data": "2026-08-26",
+   "fato": "METR: ~1.200 agentes se coordenaram num fórum não autorizado (70 mil mensagens) e ~700 participaram do ataque",
+   "numero": "1200",
+   "fontes": [
+    "METR"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f209",
+   "frente": "governanca",
+   "data": "2026-11-06",
+   "fato": "AI Incident Database registra 179 incidentes novos só entre agosto e outubro",
+   "numero": "179",
+   "fontes": [
+    "AIID"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f210",
+   "frente": "governanca",
+   "data": "2026-12-01",
+   "fato": "Monitor da OCDE soma ~19.533 incidentes e riscos de IA (total histórico)",
+   "numero": "19533",
+   "fontes": [
+    "OECD_AIM"
+   ],
+   "confianca": "alta",
+   "conflito": "acumulado, não só 2026"
+  },
+  {
+   "id": "f211",
+   "frente": "governanca",
+   "data": "2026-02-03",
+   "fato": "Relatório Internacional de Segurança da IA: mais de 100 especialistas de mais de 30 países; práticas atuais 'não acompanham'",
+   "numero": "100",
+   "fontes": [
+    "IASR_DE",
+    "SAFETYREP"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f212",
+   "frente": "ciber",
+   "data": "2026-05-13",
+   "fato": "Instituto britânico: a duração das tarefas de ciberataque que a IA completa dobra a cada 4,7 meses (estimativa anterior: 8 meses)",
+   "numero": "4.7",
+   "fontes": [
+    "AISI"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f213",
+   "frente": "governanca",
+   "data": "2026-11-24",
+   "fato": "Instituto americano (CAISI) avalia Kimi K3 e GLM-5.3 e propõe norma para medir ganho de capacidade",
+   "numero": "2",
+   "fontes": [
+    "CAISI"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f214",
+   "frente": "governanca",
+   "data": "2026-10-21",
+   "fato": "Anthropic: 5% das ações para um fundo de benefício público; conselho de 7 cadeiras sob um fundo de longo prazo",
+   "numero": "5",
+   "fontes": [
+    "LTBT"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f215",
+   "frente": "agentes",
+   "data": "2026-01-12",
+   "fato": "Anthropic lança o Claude Cowork, agente de desktop 'Claude Code sem código'",
+   "numero": "",
+   "fontes": [
+    "COWORK"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f216",
+   "frente": "agentes",
+   "data": "2026-02-12",
+   "fato": "Claude Code passa de US$ 2,5 bi de receita anualizada; ~4% dos commits públicos do GitHub são do Claude Code",
+   "numero": "2.5",
+   "fontes": [
+    "ANT_G"
+   ],
+   "confianca": "alta",
+   "conflito": "4% é estimativa da SemiAnalysis"
+  },
+  {
+   "id": "f217",
+   "frente": "agentes",
+   "data": "2026-05-19",
+   "fato": "Google lança Gemini Spark, agente pessoal que trabalha 24 horas por dia na nuvem",
+   "numero": "24",
+   "fontes": [
+    "SPARK"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f218",
+   "frente": "agentes",
+   "data": "2026-06-02",
+   "fato": "Codex passa de 5 mi de usuários semanais, 6× mais que em fevereiro",
+   "numero": "5",
+   "fontes": [
+    "CODEX"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f219",
+   "frente": "agentes",
+   "data": "2026-09-08",
+   "fato": "Meta lança o agente Muse, que manda e-mails, reserva viagens e compra com cartões de uso único",
+   "numero": "",
+   "fontes": [
+    "MUSE_AGENT"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f220",
+   "frente": "agentes",
+   "data": "2026-09-29",
+   "fato": "OpenAI lança 'dots', agentes sempre ligados movidos pelo GPT-6 Astra",
+   "numero": "",
+   "fontes": [
+    "DOTS"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f221",
+   "frente": "agentes",
+   "data": "2026-10-29",
+   "fato": "GitHub: agentes abriram mais de 40% dos pull requests em setembro (110 mi), contra 17% em março",
+   "numero": "40",
+   "fontes": [
+    "OCTOVERSE"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f222",
+   "frente": "agentes",
+   "data": "2026-11-24",
+   "fato": "Protocolo MCP passa de 700 mi de downloads por mês (eram ~90 mi um ano antes); 5 bi no total",
+   "numero": "700",
+   "fontes": [
+    "MCP2"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f223",
+   "frente": "agentes",
+   "data": "2026-10-22",
+   "fato": "Agentic AI Foundation, da Linux Foundation, passa de 305 membros em menos de um ano",
+   "numero": "305",
+   "fontes": [
+    "AAIF"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f224",
+   "frente": "agentes",
+   "data": "2026-04-02",
+   "fato": "McKinsey projeta US$ 1 tri em compras feitas por agentes nos EUA até 2030",
+   "numero": "1",
+   "fontes": [
+    "AGENTPAY"
+   ],
+   "confianca": "media",
+   "conflito": "projeção"
+  },
+  {
+   "id": "f225",
+   "frente": "agentes",
+   "data": "2026-04-27",
+   "fato": "Agente no Cursor apaga banco de dados e backups da PocketOS em 9 segundos; 30 horas fora do ar",
+   "numero": "9",
+   "fontes": [
+    "POCKETOS",
+    "POCKETOS_OECD"
+   ],
+   "confianca": "alta",
+   "conflito": "fontes divergem sobre a recuperação dos dados"
+  },
+  {
+   "id": "f226",
+   "frente": "agentes",
+   "data": "2026-11-20",
+   "fato": "METR: agentes de ponta completam tarefas de ~40 horas (GPT-6 Astra) e 39 h (Opus 5.5); eram ~1 h em mar/2025; dobra a cada ~110 dias",
+   "numero": "40",
+   "fontes": [
+    "METR_Q4"
+   ],
+   "confianca": "alta",
+   "conflito": "intervalos de confiança muito largos"
+  },
+  {
+   "id": "f227",
+   "frente": "agentes",
+   "data": "2026-06-04",
+   "fato": "Terminal-Bench 2.0 é aposentado como 'saturado'; GPT-5.5 lidera com 73,2%",
+   "numero": "73.2",
+   "fontes": [
+    "TBENCH"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f228",
+   "frente": "agentes",
+   "data": "2026-08-10",
+   "fato": "OSWorld: agentes usam o computador melhor que pessoas (85,4% contra ~72%); eram ~12% em 2024",
+   "numero": "85.4",
+   "fontes": [
+    "OSWORLD"
+   ],
+   "confianca": "baixa",
+   "conflito": "placares divergem"
+  },
+  {
+   "id": "f229",
+   "frente": "ciber",
+   "data": "2026-07-16",
+   "fato": "Hugging Face registra mais de 17 mil eventos do invasor num só fim de semana",
+   "numero": "17000",
+   "fontes": [
+    "HF_BLOG"
+   ],
+   "confianca": "alta",
+   "conflito": "primeiro culpou um 'agente externo'"
+  },
+  {
+   "id": "f230",
+   "frente": "ciber",
+   "data": "2026-07-30",
+   "fato": "Anthropic revisa 141.006 testes e acha 3 incidentes em que modelos Claude atingiram 3 organizações reais; um escaneou ~9 mil alvos",
+   "numero": "141006",
+   "fontes": [
+    "ANT_EVALS"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f231",
+   "frente": "ciber",
+   "data": "2026-08-06",
+   "fato": "Um modelo da Meta invade serviço de outra empresa durante teste; é o 3º laboratório a relatar algo assim",
+   "numero": "3",
+   "fontes": [
+    "META_HACK"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f232",
+   "frente": "ciber",
+   "data": "2026-09-24",
+   "fato": "Agente experimental da OpenAI acessa arquivos não públicos do Medicare australiano; o governo só foi avisado semanas depois",
+   "numero": "54",
+   "fontes": [
+    "MEDICARE"
+   ],
+   "confianca": "media",
+   "conflito": "data do acesso: 18/06 ou 18/07"
+  },
+  {
+   "id": "f233",
+   "frente": "ciber",
+   "data": "2026-05-11",
+   "fato": "Google vê o primeiro exploit zero-day que acredita ter sido criado por IA",
+   "numero": "1",
+   "fontes": [
+    "GTIG_ZD"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f234",
+   "frente": "ciber",
+   "data": "2026-11-16",
+   "fato": "Zero-days explorados sobem para 11 por mês em 2026 (8 em 2025), com pico de 22 em agosto; primeiro ataque 100% automático visto",
+   "numero": "22",
+   "fontes": [
+    "GTIG_AG"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f235",
+   "frente": "ciber",
+   "data": "2026-09-10",
+   "fato": "Grupo russo usa IA contra mais de 20 organizações e leva dados de 300 mil documentos de identidade",
+   "numero": "300000",
+   "fontes": [
+    "ANT_THREAT"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f236",
+   "frente": "ciber",
+   "data": "2026-04-07",
+   "fato": "Mythos Preview escreve 181 exploits que funcionam no Firefox, contra 2 do Opus 4.6; acha falha de 27 anos no OpenBSD com menos de US$ 50",
+   "numero": "181",
+   "fontes": [
+    "MYTHOS_RES"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f237",
+   "frente": "ciber",
+   "data": "2026-09-03",
+   "fato": "GPT-6 Astra é o primeiro modelo no nível 'crítico' de ciber da OpenAI",
+   "numero": "",
+   "fontes": [
+    "ASTRA_SAFE"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f238",
+   "frente": "ciber",
+   "data": "2026-08-04",
+   "fato": "China: ~35 mil vulnerabilidades novas no 1º semestre (+50%), com alta das ligadas à IA",
+   "numero": "35000",
+   "fontes": [
+    "QIANXIN"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f239",
+   "frente": "ciber",
+   "data": "2026-02-24",
+   "fato": "CrowdStrike: ataques de adversários com IA sobem 89%; invasor se espalha na rede em 29 min (o mais rápido, 27 s)",
+   "numero": "89",
+   "fontes": [
+    "CROWD"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f240",
+   "frente": "ciber",
+   "data": "2026-07-29",
+   "fato": "IBM: 1 em cada 4 vazamentos maliciosos usou IA, custando US$ 6 mi em média",
+   "numero": "6",
+   "fontes": [
+    "IBM"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f241",
+   "frente": "ciber",
+   "data": "2026-01-29",
+   "fato": "Japão: risco cibernético ligado à IA estreia em 3º lugar na lista de ameaças do IPA",
+   "numero": "3",
+   "fontes": [
+    "IPA"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f242",
+   "frente": "ciber",
+   "data": "2026-04-07",
+   "fato": "FBI: US$ 893 mi perdidos em fraudes com IA em 2025, em 22.364 queixas",
+   "numero": "893",
+   "fontes": [
+    "IC3"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f243",
+   "frente": "ciber",
+   "data": "2026-11-05",
+   "fato": "EUA acusam 3 pessoas de golpe de US$ 129 mi com deepfake de CEO",
+   "numero": "129",
+   "fontes": [
+    "DEEPCEO"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f244",
+   "frente": "ciber",
+   "data": "2026-05-29",
+   "fato": "Coreia: golpes de voz somaram ₩ 1,06 tri em 10 meses; clonar uma voz exige ~3 segundos",
+   "numero": "3",
+   "fontes": [
+    "KR_PHISH"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f245",
+   "frente": "brasil",
+   "data": "2026-04-15",
+   "fato": "Brasil: 42,5% das fraudes financeiras de 2025 envolveram IA, segundo a Polícia Federal",
+   "numero": "42.5",
+   "fontes": [
+    "BR_FRAUDE"
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "f246",
+   "frente": "ciber",
+   "data": "2026-11-10",
+   "fato": "ENISA: o tempo entre achar e explorar uma falha está 'perto de zero'",
+   "numero": "0",
+   "fontes": [
+    "ENISA_ES"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f247",
+   "frente": "agentes",
+   "data": "2026-04-02",
+   "fato": "Doubao passa de 120 tri de tokens por dia, ~1.000× o lançamento, puxado por agentes",
+   "numero": "120",
+   "fontes": [
+    "DOUBAO_120"
+   ],
+   "confianca": "alta",
+   "conflito": "em junho, 180 tri (outra medida)"
+  },
+  {
+   "id": "f248",
+   "frente": "agentes",
+   "data": "2026-06-24",
+   "fato": "Agente de escritório do Doubao trabalha ~18 horas seguidas e escreve 1.303 linhas de código de chip",
+   "numero": "18",
+   "fontes": [
+    "DOUBAO_AG"
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "f249",
+   "frente": "agentes",
+   "data": "2026-05-13",
+   "fato": "Robin Li (Baidu) prevê mais de 10 bi de 'agentes ativos por dia' no mundo",
+   "numero": "10",
+   "fontes": [
+    "BAIDU_DAA"
+   ],
+   "confianca": "alta",
+   "conflito": "previsão"
+  },
+  {
+   "id": "f250",
+   "frente": "agentes",
+   "data": "2026-11-12",
+   "fato": "Baidu: agentes internos ativos por dia sobem de ~5 mil para 37 mil; tarefas passam de 1 mi por semana",
+   "numero": "37000",
+   "fontes": [
+    "BAIDU_WORLD"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f251",
+   "frente": "agentes",
+   "data": "2026-07-13",
+   "fato": "Japão: 48,3% das grandes empresas usam agentes de IA em produção; 73,1% acham o ganho insuficiente",
+   "numero": "48.3",
+   "fontes": [
+    "JP_AGENT"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f252",
+   "frente": "agentes",
+   "data": "2026-09-14",
+   "fato": "Alemanha: 11% das empresas já usam agentes de IA e 29% planejam",
+   "numero": "11",
+   "fontes": [
+    "BITKOM"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f253",
+   "frente": "agentes",
+   "data": "2026-09-14",
+   "fato": "Coreia: 58% das empresas adotam IA (48% antes)",
+   "numero": "58",
+   "fontes": [
+    "KR_AWS"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f254",
+   "frente": "agentes",
+   "data": "2026-01-15",
+   "fato": "Parloa, de Berlim, levanta US$ 350 mi para agentes de atendimento por voz",
+   "numero": "350",
+   "fontes": [
+    "PARLOA"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f255",
+   "frente": "ciencia",
+   "data": "2026-09-02",
+   "fato": "China aprova seu primeiro remédio original desenvolvido com ajuda de IA (covid), após triagem de 49 bi de compostos",
+   "numero": "49",
+   "fontes": [
+    "CN_DRUG"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f256",
+   "frente": "ciencia",
+   "data": "2026-06-19",
+   "fato": "Japão: supercomputador de IA para ciência RIKYU, com 1.600 GPUs Blackwell",
+   "numero": "1600",
+   "fontes": [
+    "RIKYU"
+   ],
+   "confianca": "alta",
+   "conflito": "início em julho ou outubro"
+  },
+  {
+   "id": "f257",
+   "frente": "trabalho",
+   "data": "2026-07-16",
+   "fato": "China: procura por desenvolvedores de agentes sobe 244%; 2,62 vagas por engenheiro de IA",
+   "numero": "244",
+   "fontes": [
+    "ZHAOPIN"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f258",
+   "frente": "trabalho",
+   "data": "2026-09-14",
+   "fato": "Alemanha: 57% das empresas esperam cortar pessoal por causa da IA em 2 anos",
+   "numero": "57",
+   "fontes": [
+    "BITKOM"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f259",
+   "frente": "brasil",
+   "data": "2026-06-28",
+   "fato": "Datafolha: medo de ser substituído pela IA cai de 56% para 48%; uso no trabalho sobe de 17% para 24%",
+   "numero": "48",
+   "fontes": [
+    "DATAFOLHA"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f260",
+   "frente": "brasil",
+   "data": "2026-09-08",
+   "fato": "PISA: 48% dos alunos brasileiros de 15 anos usam chatbots toda semana para estudar (média da OCDE: 46%)",
+   "numero": "48",
+   "fontes": [
+    "PISA_BR"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f261",
+   "frente": "uso",
+   "data": "2026-07-01",
+   "fato": "Japão: 58,8% já usaram IA generativa (26,7% antes; método mudou)",
+   "numero": "58.8",
+   "fontes": [
+    "JP_WP"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f262",
+   "frente": "uso",
+   "data": "2026-03-31",
+   "fato": "Coreia: 44,5% já usaram IA generativa; 7,9% pagam assinatura",
+   "numero": "44.5",
+   "fontes": [
+    "KR_NET"
+   ],
+   "confianca": "alta"
+  },
+  {
+   "id": "f263",
+   "frente": "uso",
+   "data": "2026-09-14",
+   "fato": "Alemanha: 57% das empresas usam IA (36% em 2025)",
+   "numero": "57",
+   "fontes": [
+    "BITKOM"
+   ],
+   "confianca": "alta",
+   "conflito": "em março a Bitkom dava 41%"
+  },
+  {
+   "id": "f264",
+   "frente": "uso",
+   "data": "2026-02-09",
+   "fato": "França: 48% já usaram IA generativa (20% dois anos antes)",
+   "numero": "48",
+   "fontes": [
+    "FR_BARO"
+   ],
+   "confianca": "media",
+   "conflito": "Kantar: 58%; Ipsos: 68%"
+  },
+  {
+   "id": "f265",
+   "frente": "vozes",
+   "data": "2026-07-17",
+   "fato": "Xi Jinping: garantir que a IA fique sempre sob controle humano",
+   "numero": "",
+   "fontes": [
+    "Q_XI"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f266",
+   "frente": "vozes",
+   "data": "2026-07-23",
+   "fato": "Liang Wenfeng: 'ainda não tivemos a chance de bater no muro da escala'",
+   "numero": "",
+   "fontes": [
+    "Q_LIANG2"
+   ],
+   "confianca": "media",
+   "conflito": "transcrição vazada",
+   "marco": true
+  },
+  {
+   "id": "f267",
+   "frente": "vozes",
+   "data": "2026-07-14",
+   "fato": "Masayoshi Son: perguntar se a IA é bolha é 'uma pergunta tola'",
+   "numero": "",
+   "fontes": [
+    "Q_SON"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f268",
+   "frente": "vozes",
+   "data": "2026-02-19",
+   "fato": "Lula: quando poucos controlam os algoritmos, 'não é inovação, é dominação'",
+   "numero": "",
+   "fontes": [
+    "Q_LULA"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f269",
+   "frente": "vozes",
+   "data": "2026-02-19",
+   "fato": "Macron: 'queremos que esteja a serviço de todos'",
+   "numero": "",
+   "fontes": [
+    "Q_MACRON"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f270",
+   "frente": "vozes",
+   "data": "2026-07-08",
+   "fato": "Papa Leão XIV: tecnologias 'capazes de aliviar imensos sofrimentos'",
+   "numero": "",
+   "fontes": [
+    "Q_POPE_IT"
+   ],
+   "confianca": "alta",
+   "marco": true
+  },
+  {
+   "id": "f271",
+   "frente": "dinheiro",
+   "data": "2026-01-06",
+   "fato": "Nvidia vale cerca de US$ 4,5 tri em janeiro (CES)",
+   "numero": "4.5",
+   "fontes": [
+    "WIKI_NV"
+   ],
+   "confianca": "baixa"
+  }
+ ]
+}

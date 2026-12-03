@@ -1,9 +1,18 @@
 {
   "name": "retro-skill",
   "private": true,
-  "description": "Ferramentas da skill retro: exportação de vídeo e imagens",
+  "description": "Skill retro: retrospectivas navegáveis no estilo stories (build, exportação, redes sociais e testes)",
   "type": "module",
   "dependencies": {
     "playwright": "1.65.2"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "python3 scripts/testar.py",
+    "test:completo": "python3 scripts/testar.py --completo",
+    "build": "python3 scripts/build.py"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }

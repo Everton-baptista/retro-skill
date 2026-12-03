@@ -372,8 +372,7 @@ def imp_claudecode(path, a):
     base = Path(path or Path.home() / ".claude/projects")
     out, seen = [], set()
     def proj(cwd):
-        m = re.search(r"/projetos/([^/]+)", cwd or "")
-        return m.group(1) if m else (os.path.basename((cwd or "").rstrip("/")) or "?")
+        return os.path.basename((cwd or "").rstrip("/")) or "?"   # nome da pasta do projeto
     for f in glob.glob(str(base / "*/*.jsonl")) + glob.glob(str(base / "*/*/*.jsonl")):
         for line in open(f, errors="ignore"):
             try:

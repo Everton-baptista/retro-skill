@@ -1,6 +1,6 @@
 ---
 name: retro
-description: Cria retrospectivas animadas no estilo stories (como o Spotify Wrapped), com cartas colecionáveis holográficas e fundos generativos em WebGL (memória, seda, aurora, mesh, linhas), para qualquer tema — WhatsApp, Instagram, TikTok, LinkedIn, tempo de tela, pedidos e vendas da empresa, livros e leitura, música, filmes, treinos, finanças, viagens, um projeto, um relacionamento — a partir de dados reais ou de dados mockados plausíveis. Use quando o usuário pedir "retro", "retrospectiva", "wrapped", "meu ano em…", "resumo do ano" animado, ou quiser ver como ficaria uma retro sem ter os dados ainda.
+description: Cria retrospectivas navegáveis no estilo stories (como o Spotify Wrapped, só que melhor) em português ou inglês, para qualquer tema — da vida da pessoa (WhatsApp, Instagram, TikTok, LinkedIn, tempo de tela, delivery, leitura, música, treinos, peso, finanças, viagens, mecânico, um projeto) ou da empresa (pedidos, vendas, clientes), a partir de exports, prints, e-mails ou arquivos locais, sem integração; e de temas públicos e amplos (o ano da IA, da economia, de um esporte, de um país, de um setor), em modo pesquisa na web em várias línguas, com fonte em cada número e capítulos. Gera um HTML único com cartas holográficas, objetos 3D, mapas e fundos em WebGL, mais imagens, vídeo e galeria para compartilhar. Use quando pedirem "retro", "retrospectiva", "wrapped", "meu ano em…", "resumo do ano", "o ano de X", "year in review", "year recap" ou "wrapped" em inglês, ou quiserem ver como ficaria uma retro com dados de exemplo.
 ---
 
 # retro
@@ -8,8 +8,8 @@ description: Cria retrospectivas animadas no estilo stories (como o Spotify Wrap
 Toda retro é um **`story.json`**: uma lista de cenas, cada uma com um `type` e seus dados. O runtime (`runtime/`) só sabe desenhar e animar cenas; quem decide *o que* mostrar é você. Dados reais e mockados preenchem o mesmo formato, então o fluxo é sempre:
 
 1. Entender o tema, o período e o tom (afetuoso, engraçado, executivo).
-2. Ter os números **sem integração**: siga `references/coleta.md` (export oficial, prints, e-mails, arquivos da máquina, planilha ou entrevista), converta com `scripts/importar.py` e calcule com `scripts/fatos.py`. Sem dados, monte um mundo mockado coerente (ver abaixo).
-3. Escolher de 8 a 12 cenas com arco narrativo e escrever o texto de cada uma.
+2. Ter os números **sem integração**: siga `references/coleta.md` (export oficial, prints, e-mails, arquivos da máquina, planilha ou entrevista), converta com `scripts/importar.py` e calcule com `scripts/fatos.py`. Sem dados, monte um mundo mockado coerente (ver abaixo). **Tema público** (a IA no mundo, a Copa, as eleições, o mercado, um artista, uma cidade): use o **modo pesquisa** e leia `references/pesquisa.md`.
+3. Decidir o tamanho (veja "Tamanho da retro") e escrever o texto de cada cena, com arco narrativo.
 4. Salvar o JSON e gerar: `python3 <dir da skill>/scripts/build.py story.json -o retro.html`.
 5. Conferir as cenas (veja "Conferir").
 6. **Entregar sempre pela galeria:** `python3 <dir da skill>/scripts/entregar.py story.json --out <pasta> [--video] [--zip]`. Gera o HTML, a capa, as imagens de cada cena, o vídeo (com `--video`) e o `index.html` da galeria. Abra a galeria para a pessoa (servindo a pasta, por exemplo com `python3 -m http.server -d <pasta>`) e diga como baixar e compartilhar.
@@ -18,7 +18,7 @@ O build valida o JSON e falha com mensagens claras se faltar campo. O HTML final
 
 ## Componentes
 
-Todo texto aceita `*trecho*` para destaque em itálico. Qualquer cena aceita `kicker` (linha pequena acima do título), `receipt` (o "de onde veio esse número", aberto por um botão), `duration` em ms e `hue` (0–360) para forçar a cor.
+Todo texto aceita `*trecho*` para destaque em itálico. Qualquer cena aceita `kicker` (linha pequena acima do título), `receipt` (o "de onde veio esse número", aberto por um botão), `sources[{label,url,date?}]` (links clicáveis no mesmo botão; obrigatório no modo pesquisa), `duration` em ms e `hue` (0–360) para forçar a cor.
 
 | type | campos | quando usar |
 |---|---|---|
@@ -44,6 +44,10 @@ Todo texto aceita `*trecho*` para destaque em itálico. Qualquer cena aceita `ki
 | `mascot` | `say[]` (falas), `rive?` ou `object?` + `animated?`, `name?`, `kicker?`, `title?`, `caption?` | personagem animado com balões de fala que aparecem um a um; abre ou fecha a retro |
 | `eras` | `title`, `eras[{period,name,detail?}]` | fases do período em linha do tempo |
 | `versus` | `left`, `right`, `metrics[{label,left,right,leftText?,rightText?}]`, `title?` | duelo entre pessoas, períodos ou produtos |
+| `chapter` | `title`, `subtitle?`, `items[]?` (o que vem no capítulo), `number?`, `object?`/`brand?`/`icon?` | abre um capítulo em retros longas: número grande vazado, título e etiquetas; vira cabeçalho no índice |
+| `headlines` | `items[{outlet,date,text,brand?,icon?,tone?}]` (até 7; `tone`: `alert`/`money`), `title?`, `caption?`, `interval?` | mural de manchetes: recortes de jornal que caem um a um. Notícias do ano, imprensa sobre a empresa |
+| `quotes` | `items[{text,author,role?,context?,brand?,object?}]`, `title?`, `interval?` | frases de pessoas, uma por vez, com avatar (logo, objeto ou iniciais). Entrevistas, depoimentos de clientes |
+| `months` | `months[{month,label,note?,brand?,object?,icon?}]` (até 12), `title?`, `interval?` | o ano em 12 capas: mosaico que acende mês a mês com o fato de cada um; toque num mês para ver |
 | `receipt` | `title`, `lines[{label,value}]`, `total?`, `subtitle?`, `footer?` | cupom fiscal que imprime na tela |
 | `quote` | `text`, `caption?` | uma palavra ou expressão do ano, letra a letra |
 | `summary` | `stats[{label,value}]` (4 é o ideal), `title?`, `tagline?` | sempre a última; card para print |
@@ -111,6 +115,22 @@ Use cartas para tudo que tem "personagem": artistas, livros, pessoas do grupo, p
 - O brilho segue o mouse, o dedo ou o giroscópio; parado, ele se move sozinho (fica bonito em gravação de tela).
 - `stats`: 2 ou 3 linhas. `power`: o número que vai no canto, como os pontos de vida.
 
+## Tamanho da retro: curta por padrão, longa só quando o tema pede
+
+Quem decide o tamanho é você, pelo contexto. Não pergunte, e não alongue por alongar.
+
+| Situação | Tamanho |
+|---|---|
+| Retro pessoal ou de empresa (WhatsApp, delivery, leitura, vendas) | **curta**: 10 a 15 cenas, sem capítulos |
+| Tema público de recorte estreito (a temporada de um time, um lançamento, um evento) | **curta**: 12 a 18 cenas |
+| Tema público **amplo**, quando a pesquisa mostra várias frentes com fatos fortes (o ano da IA, da economia, do clima, de um país) | **longa**: capítulos (`chapter`), 2 a 4 cenas por frente, 25 a 50 cenas |
+| A pessoa pediu "completa", "detalhada", "tudo" | longa |
+| A pessoa pediu "rápida", "para postar", "resumo" | curta, mesmo em tema amplo |
+
+Sinais de que o tema é amplo: o `pesquisa.py conferir` mostra 8 ou mais frentes com o mínimo de fatos, e cada uma rende pelo menos uma cena com número próprio. Se só 3 ou 4 frentes têm força, faça a versão curta com as melhores cenas de cada uma.
+
+Na versão longa, a abertura (`cover`, `guess`, `months`, `headlines`) e o fechamento (`eras`, `quote`, `receipt`, `summary`) continuam valendo, e os capítulos ficam no meio. Uma frente fraca não vira capítulo: ela entra como uma cena dentro de outro capítulo ou fica de fora.
+
 ## A jornada (leia antes de montar)
 
 **Leia `references/jornada.md`** antes de escolher as cenas. Ele traz a análise tela a tela do Spotify Wrapped 2026, os padrões que fazem a história funcionar e a tradução de cada etapa para música, livros, WhatsApp, empresa, tempo de tela, redes sociais, carreira, treinos, viagens e finanças.
@@ -170,9 +190,22 @@ Importadores: WhatsApp, Spotify, Instagram, TikTok, YouTube/Google, Netflix, App
 
 Regras: calcule sempre com script, nunca de cabeça, e coloque a conta no `receipt`. Nunca invente o que não está nos dados; o que vier de memória ou entrevista é marcado como relatado. Pergunte antes de ler pastas pessoais e antes de expor nomes de terceiros. Em saúde e corpo, comemore esforço e constância, nunca a aparência.
 
+## Modo pesquisa: temas públicos
+
+Para retros de assuntos públicos (o ano da IA, de um esporte, do clima, de um país, de uma empresa, de um setor), os dados vêm da web, não da pessoa. **Leia `references/pesquisa.md`.** O essencial:
+
+- **Tema amplo pede método.** Quebre o tema em frentes (`python3 scripts/pesquisa.py novo …`). Dispare um subagente de pesquisa por frente, em paralelo, e faça também varreduras regionais na língua local (China, Japão, Coreia, Índia, Europa, América Latina, Brasil, Oriente Médio, África).
+- **Todo fato com número e com fonte aberta.** Prefira a fonte primária e guarde tudo em `pesquisa.json`, com língua, região e confiança.
+- **Confira antes de escrever:** `python3 scripts/pesquisa.py conferir pesquisa.json` aponta frentes fracas, meses vazios, poucas línguas e fatos sem número. `python3 scripts/pesquisa.py links pesquisa.json` acha links mortos. Volte a pesquisar as lacunas.
+- **Confira antes de entregar:** `conferir pesquisa.json --story retro.json --estrito` garante que todo número da tela está na base (contas da redação vão em `"derivados"`).
+- **Escreva em capítulos** (`chapter`), um por frente. Marque `"frente"` em cada cena e ponha `"sources": [{label, url, date}]` em toda cena com número. As fontes viram links no ⓘ.
+- Use `"asOf"` no topo para a data de corte. Rankings e fases são escolhas editoriais: diga isso no `receipt`. Conflitos entre fontes também vão para o `receipt`.
+
+Exemplo: `retros/ia-mundo-2026.fontes.py` gera `retros/ia-mundo-2026.json` e `.en.json` a partir da base `retros/ia-mundo-2026.pesquisa.json`.
+
 ## Exemplos
 
-`examples/` tem seis retros completas e mockadas, todas seguindo a jornada: `leitura.json` (editorial, memory, com mascote Rive), `whatsapp-familia.json` (pop, mesh), `pedidos-empresa.json` (wide, rings, com mapa), `tempo-de-tela.json` (tech, aurora, com logos de apps), `perda-de-peso.json` (pop, glass, com `trend`) e `comida-de-app.json` (pop, silk, com objetos 3D). `retros/` tem duas retros feitas com dados reais (git e Claude Code). Use como referência de tom e de estrutura.
+`examples/` tem seis retros completas e mockadas, todas seguindo a jornada: `leitura.json` (editorial, memory, com mascote Rive), `whatsapp-familia.json` (pop, mesh), `pedidos-empresa.json` (wide, rings, com mapa), `tempo-de-tela.json` (tech, aurora, com logos de apps), `perda-de-peso.json` (pop, glass, com `trend`) e `comida-de-app.json` (pop, silk, com objetos 3D). `retros/` tem uma retro de tema público feita em modo pesquisa (a IA no mundo em 2026, PT e EN, com a base de fatos e o script que gera a story). Retros com dados pessoais de quem usa a skill vão em `pessoal/`, que fica fora do repositório. Use como referência de tom e de estrutura.
 
 ## Player: uma experiência navegável, não um vídeo
 
@@ -203,9 +236,32 @@ node <dir da skill>/scripts/export.mjs retro.html --scenes 1-6 --fps 60 --audio 
 - `--audio`: trilha opcional, com corte e fade no fim do vídeo. Use só áudio que a pessoa tenha direito de usar.
 - Requer `node` com as dependências da skill (`npm install` na pasta da skill, que instala o Playwright) e `ffmpeg`.
 
+## Redes sociais: kit pronto para postar
+
+Quando a pessoa quiser postar, gere o kit (ou use `entregar.py --redes`):
+
+```bash
+python3 <dir da skill>/scripts/redes.py dist/retro.html [--cenas 1,4,9,20] [--max 10] [--video]
+```
+
+| Rede | Formato | Arquivo |
+|---|---|---|
+| Instagram e Facebook Stories, TikTok, WhatsApp Status, YouTube Shorts | 1080×1920 | `stories/`, `teaser.mp4` |
+| Feed do Instagram (carrossel de até 20) | 1080×1350 (4:5) | `carrossel-4x5/`, `teaser-4x5.mp4` |
+| LinkedIn | documento PDF que vira carrossel deslizável (o formato que mais rende lá) | `linkedin-carrossel.pdf` |
+| X | até 4 imagens 4:5 ou 1 em 16:9; vídeo de até 2min20 | `carrossel-4x5/`, `paisagem-16x9/`, `teaser-4x5.mp4` |
+| Post único (LinkedIn, X, Facebook) | 1080×1080 | `quadrado-1x1/` |
+
+- Sem `--cenas`, o script escolhe até 10: a capa, o resumo e as cenas mais fortes (destaque, número grande, cartas, recordes, evolução), no máximo 2 do mesmo tipo, sem capítulos. Uma cena pode forçar entrada ou saída com `"share": true/false`.
+- Nos formatos que não são verticais, a cena entra inteira, com cantos arredondados, sobre o próprio fundo desfocado. Nada é cortado.
+- `legendas.md` traz o texto de cada rede dentro do limite (X 280, Instagram 2.200, LinkedIn 3.000), as hashtags e o **texto alternativo de cada imagem**, para acessibilidade.
+- O teaser vertical respeita o limite dos Reels (90 s) com até 10 cenas. Para mais cenas, use o carrossel.
+- A galeria mostra o botão "Kit redes sociais" com tudo zipado.
+- Antes de postar dados pessoais (conversas, saúde, finanças, nomes de terceiros), lembre a pessoa do que aparece nas imagens.
+
 ## Idiomas: português e inglês
 
-Toda retro sai em português ou inglês. Defina `"locale": "pt-BR"` ou `"locale": "en-US"` na raiz do story: a interface (botões, controles, "Acertou!" / "Nailed it!", ticket, recibos, índice), os números (55.499 × 55,499) e as datas (10 de setembro × September 10) seguem o idioma. O texto das cenas você escreve no idioma escolhido.
+Toda retro sai em português ou inglês. Defina `"locale": "pt-BR"` ou `"locale": "en-US"` na raiz do story: a interface (botões, controles, "Acertou!" / "Nailed it!", ticket, recibos, índice), os números (12.345 × 12,345) e as datas (10 de setembro × September 10) seguem o idioma. O texto das cenas você escreve no idioma escolhido.
 
 - Para as duas versões, salve `minha-retro.json` (pt) e `minha-retro.en.json` (en) com o conteúdo traduzido de verdade: reescreva piadas, comparações e nomes de fases para soar natural no outro idioma. Mantenha títulos próprios (livro, post, produto) como são.
 - A galeria junta as duas num card só, com seletor PT/EN. `gallery.py --lang en` gera a galeria com a interface em inglês.

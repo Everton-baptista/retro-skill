@@ -18,6 +18,7 @@ ap.add_argument("--out", default="dist")
 ap.add_argument("--video", action="store_true", help="exporta o MP4 (cerca de 1 s de render por segundo de vídeo com GPU)")
 ap.add_argument("--no-images", action="store_true")
 ap.add_argument("--zip", action="store_true", help="compacta a pasta de saída inteira")
+ap.add_argument("--redes", action="store_true", help="gera o kit para Instagram, LinkedIn, X e TikTok (scripts/redes.py)")
 a = ap.parse_args()
 out = Path(a.out).resolve(); out.mkdir(parents=True, exist_ok=True)
 
@@ -40,6 +41,11 @@ for st in a.stories:
     if a.video:
         (out / "videos").mkdir(exist_ok=True)
         run(["node", SKILL / "scripts/export.mjs", html, "--out", out / "videos" / f"{name}.mp4"])
+
+if a.redes:
+    for st in a.stories:
+        cmd = [sys.executable, SKILL / "scripts/redes.py", out / f"{Path(st).stem}.html"] + (["--video"] if a.video else [])
+        run(cmd)
 
 print("→ auditoria de textos cortados", flush=True)
 subprocess.run(["node", str(SKILL / "scripts/auditar.mjs")] + [str(out / f"{Path(s).stem}.html") for s in a.stories], cwd=SKILL)

@@ -36,8 +36,8 @@ Posts, conexões (só empresa e cargo, sem nomes), reações, comentários e con
 ## 3. Receita
 
 ```bash
-python3 scripts/receitas/linkedin.py painel.json -o retros/linkedin.json                 # português
-python3 scripts/receitas/linkedin.py painel.json --lang en -o retros/linkedin.en.json     # inglês
+python3 scripts/receitas/linkedin.py painel.json -o pessoal/retros/linkedin.json                 # português
+python3 scripts/receitas/linkedin.py painel.json --lang en -o pessoal/retros/linkedin.en.json     # inglês
 python3 scripts/receitas/linkedin.py painel.json --export eventos-linkedin.csv -o …       # soma os posts do export
 ```
 
