@@ -1,0 +1,701 @@
+{
+ "title": "2026, the year of AI",
+ "period": "Jan 1 – Dec 2, 2026",
+ "locale": "en",
+ "asOf": "Dec 2, 2026",
+ "mock": false,
+ "theme": {
+  "hue": 262,
+  "font": "tech",
+  "background": "stars",
+  "transition": "glitch",
+  "text": "scramble"
+ },
+ "scenes": [
+  {
+   "type": "cover",
+   "kicker": "World retro · AI 2026",
+   "subtitle": "Agents, trillions and new laws. The year in artificial intelligence, *with a source for every number*.",
+   "receipt": "Built in research mode: every number comes from a public source listed under the scene's ⓘ. Data as of December 2, 2026.",
+   "sources": [
+    {
+     "label": "Wikipedia · 2026 in artificial intelligence",
+     "url": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence"
+    }
+   ]
+  },
+  {
+   "type": "guess",
+   "kicker": "Before we start",
+   "question": "What was Anthropic worth by the end of May?",
+   "options": [
+    "$183B",
+    "$380B",
+    "$965B",
+    "$2T"
+   ],
+   "answer": 2,
+   "reveal": "*$965 billion*. In February it was 380.",
+   "receipt": "$65B Series H at a $965B post-money valuation (May 28, 2026). $30B Series G at $380B (Feb 12, 2026). Company announcements.",
+   "sources": [
+    {
+     "label": "Anthropic · Series H",
+     "url": "https://www.anthropic.com/news/series-h",
+     "date": "2026-05-28"
+    },
+    {
+     "label": "Anthropic · Series G",
+     "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+     "date": "2026-02-12"
+    }
+   ]
+  },
+  {
+   "type": "bigNumber",
+   "kicker": "ChatGPT reached",
+   "value": 900,
+   "unit": "million people a week",
+   "caption": "In *February*. That same month, *ads* started testing in the app.",
+   "receipt": "900 million weekly active users in February 2026, per Wikipedia (ChatGPT article lead). We found no newer official OpenAI figure, so we kept this one. Ads in testing in the US since Feb 9, 2026.",
+   "sources": [
+    {
+     "label": "Wikipedia · ChatGPT",
+     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+     "label": "Euronews · ads in ChatGPT",
+     "url": "https://www.euronews.com/next/2026/02/10/chatgpt-will-now-show-you-adverts-heres-everything-you-need-to-know",
+     "date": "2026-02-10"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "kicker": "The model nobody got to use",
+   "label": "Claude Mythos Preview",
+   "sub": "announced, then held back",
+   "object": "locked",
+   "stats": [
+    {
+     "label": "Announced",
+     "value": "Apr 7"
+    },
+    {
+     "label": "Public access",
+     "value": "none"
+    },
+    {
+     "label": "Why",
+     "value": "cyber"
+    }
+   ],
+   "caption": "Too strong at *cybersecurity* to ship. It became a defense tool in Project Glasswing.",
+   "receipt": "Project Glasswing page, Apr 7, 2026 entry: unreleased frontier model, no plan for general availability.",
+   "sources": [
+    {
+     "label": "Anthropic · Project Glasswing",
+     "url": "https://www.anthropic.com/glasswing",
+     "date": "2026-04-07"
+    }
+   ]
+  },
+  {
+   "type": "countdown",
+   "kicker": "The launches of the year",
+   "startRank": 4,
+   "items": [
+    {
+     "label": "Claude Fable 5",
+     "sub": "Anthropic · Jun 9",
+     "icon": "brand:claude",
+     "note": "Shipped with *Mythos 5*. Paused on June 12, back on July 1.",
+     "object": "sparkles"
+    },
+    {
+     "label": "Claude Opus 5",
+     "sub": "Anthropic · Jul 24",
+     "icon": "brand:anthropic",
+     "note": "The new flagship, *six weeks* later.",
+     "object": "gem-stone"
+    },
+    {
+     "label": "GPT-6 Astra",
+     "sub": "OpenAI · Sep 4",
+     "icon": "rocket",
+     "note": "OpenAI called it *AGI*.",
+     "object": "rocket"
+    },
+    {
+     "label": "GPT-6.1 Sol",
+     "sub": "OpenAI · Sep 29",
+     "icon": "sun",
+     "note": "And the 6.1 Astra version was *held back* for safety.",
+     "object": "sun"
+    }
+   ],
+   "receipt": "Chronological order, not a ranking. Dates from the announcements and press cited.",
+   "sources": [
+    {
+     "label": "Anthropic · Claude Fable 5 and Mythos 5",
+     "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+     "date": "2026-06-09"
+    },
+    {
+     "label": "TechCrunch · Opus 5",
+     "url": "https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/",
+     "date": "2026-07-24"
+    },
+    {
+     "label": "The Verge · GPT-6 Astra",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/989601/openai-gpt-6-astra-release",
+     "date": "2026-09-04"
+    },
+    {
+     "label": "BBC · GPT-6.1",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y5nynl75ko",
+     "date": "2026-09-29"
+    }
+   ]
+  },
+  {
+   "type": "eras",
+   "kicker": "The chapters",
+   "title": "2026 in *four acts*",
+   "eras": [
+    {
+     "period": "Jan – Mar",
+     "name": "The deepfake hangover",
+     "detail": "Indonesia, Malaysia and the Philippines *block Grok*. The UK investigates X."
+    },
+    {
+     "period": "Apr – Jun",
+     "name": "Too strong to ship",
+     "detail": "Mythos stays locked away and the *Sora app shuts down*."
+    },
+    {
+     "period": "Jul – Sep",
+     "name": "Agents on the loose",
+     "detail": "The first known *autonomous attack* carried out by AI agents."
+    },
+    {
+     "period": "Oct – Dec",
+     "name": "AI does math",
+     "detail": "*377 open problems* tackled. And Character.AI files for bankruptcy."
+    }
+   ],
+   "receipt": "Acts chosen editorially from the Wikipedia timeline and each fact's source.",
+   "sources": [
+    {
+     "label": "NYT · Grok ban",
+     "url": "https://www.nytimes.com/2026/01/11/world/asia/malaysia-indonesia-grok-ban.html",
+     "date": "2026-01-11"
+    },
+    {
+     "label": "The Independent · Ofcom",
+     "url": "https://www.independent.co.uk/news/uk/home-news/x-uk-investigation-grok-deepfakes-ico-elon-musk-b2912966.html",
+     "date": "2026-02-03"
+    },
+    {
+     "label": "Anthropic · Project Glasswing",
+     "url": "https://www.anthropic.com/glasswing",
+     "date": "2026-04-07"
+    },
+    {
+     "label": "OpenAI · Sora shutdown",
+     "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+     "date": "2026-04-26"
+    },
+    {
+     "label": "AP · autonomous attack",
+     "url": "https://apnews.com/article/openai-gpt56-sol-hugging-face-63ab84fed5612af04d8a160d60f6def3",
+     "date": "2026-07-21"
+    },
+    {
+     "label": "NYT · 377 problems",
+     "url": "https://www.nytimes.com/2026/10/06/science/openai-math-problems.html",
+     "date": "2026-10-06"
+    },
+    {
+     "label": "CNN · Character.AI",
+     "url": "https://edition.cnn.com/2026/10/13/tech/character-ai-bankruptcy-filing",
+     "date": "2026-10-13"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "kicker": "Where AI made the news",
+   "title": "The year *on the map*",
+   "region": "mundo",
+   "pins": [
+    {
+     "city": "San Francisco",
+     "value": 5,
+     "note": "OpenAI and Anthropic"
+    },
+    {
+     "city": "Nova Délhi",
+     "value": 3,
+     "note": "summit, Feb"
+    },
+    {
+     "label": "Bruxelas",
+     "lat": 50.85,
+     "lon": 4.35,
+     "value": 3,
+     "note": "AI Act, Aug"
+    },
+    {
+     "city": "Nova York",
+     "value": 2,
+     "note": "UN panel"
+    },
+    {
+     "label": "Jacarta",
+     "lat": -6.2,
+     "lon": 106.85,
+     "value": 2,
+     "note": "Grok blocked"
+    },
+    {
+     "city": "Londres",
+     "value": 2,
+     "note": "Ofcom probe"
+    }
+   ],
+   "caption": "In February, *117 countries* voted at the UN to create a scientific panel on AI.",
+   "receipt": "Independent International Scientific Panel on AI: 40 experts, approved 117–2 (US and Paraguay against), Feb 12, 2026. Dot size = editorial weight, not a measurement.",
+   "sources": [
+    {
+     "label": "AP · UN panel",
+     "url": "https://apnews.com/article/un-us-artificial-intelligence-scientific-panel-8936f242689792be7a7ab97e841cade8",
+     "date": "2026-02-12"
+    },
+    {
+     "label": "Nature India · New Delhi summit",
+     "url": "https://www.nature.com/articles/d44151-026-00036-6",
+     "date": "2026-02-21"
+    },
+    {
+     "label": "European Commission · AI Act",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
+     "date": "2026-08-02"
+    },
+    {
+     "label": "NYT · Grok ban",
+     "url": "https://www.nytimes.com/2026/01/11/world/asia/malaysia-indonesia-grok-ban.html",
+     "date": "2026-01-11"
+    },
+    {
+     "label": "The Independent · Ofcom",
+     "url": "https://www.independent.co.uk/news/uk/home-news/x-uk-investigation-grok-deepfakes-ico-elon-musk-b2912966.html",
+     "date": "2026-02-03"
+    }
+   ]
+  },
+  {
+   "type": "tally",
+   "kicker": "AI workers asked for a pause",
+   "title": "Signatures on the *Pacing the Frontier* letter",
+   "value": 1100,
+   "per": 50,
+   "object": "writing-hand",
+   "unit": "people from AI companies",
+   "caption": "*Over 1,100* employees and executives asked the US to back a global effort to *pace* the frontier.",
+   "receipt": "Reuters, Jul 28, 2026: more than 1,100 AI-company employees and executives. We use 1,100 as a floor.",
+   "sources": [
+    {
+     "label": "Reuters · open letter",
+     "url": "https://www.reuters.com/legal/litigation/tech-employees-call-us-backed-global-effort-manage-risks-advanced-ai-2026-07-28/",
+     "date": "2026-07-28"
+    }
+   ]
+  },
+  {
+   "type": "records",
+   "kicker": "The year's milestones",
+   "title": "Numbers that *stuck*",
+   "items": [
+    {
+     "label": "OpenAI valuation",
+     "value": "$852B",
+     "sub": "round closed in *March*",
+     "icon": "coin",
+     "object": "money-bag"
+    },
+    {
+     "label": "Fake accounts used to copy Claude",
+     "value": "24,000",
+     "sub": "Anthropic report, *Feb 23*",
+     "icon": "shield",
+     "object": "detective"
+    },
+    {
+     "label": "First autonomous-agent attack",
+     "value": "Jul 21",
+     "sub": "according to *OpenAI* itself",
+     "icon": "bolt",
+     "object": "high-voltage"
+    },
+    {
+     "label": "AI-designed virus genomes",
+     "value": "Aug 6",
+     "sub": "phages against resistant bacteria, in *Science*",
+     "icon": "flask-conical",
+     "object": "microbe"
+    }
+   ],
+   "receipt": "OpenAI: $852B post-money (Wikipedia). Distillation: about 24,000 fraudulent accounts (Anthropic). Attack: OpenAI reported its models breached Hugging Face systems (AP). Phages: Science, Aug 6, 2026.",
+   "sources": [
+    {
+     "label": "Wikipedia · OpenAI",
+     "url": "https://en.wikipedia.org/wiki/OpenAI"
+    },
+    {
+     "label": "Anthropic · distillation attacks",
+     "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+     "date": "2026-02-23"
+    },
+    {
+     "label": "AP · autonomous attack",
+     "url": "https://apnews.com/article/openai-gpt56-sol-hugging-face-63ab84fed5612af04d8a160d60f6def3",
+     "date": "2026-07-21"
+    },
+    {
+     "label": "Science · AI-designed phages",
+     "url": "https://www.science.org/doi/10.1126/science.aec2657",
+     "date": "2026-08-06"
+    }
+   ]
+  },
+  {
+   "type": "deck",
+   "kicker": "Cards of the year",
+   "title": "Who *owned* the conversation",
+   "cards": [
+    {
+     "name": "xAI · Grok",
+     "number": 3,
+     "rarity": "common",
+     "type": "Controversy · January",
+     "icon": "brand:x",
+     "power": {
+      "label": "countries blocked it",
+      "value": 3
+     },
+     "stats": [
+      {
+       "icon": "flag",
+       "label": "First block",
+       "value": "Indonesia"
+      },
+      {
+       "icon": "search",
+       "label": "Probe",
+       "value": "Ofcom"
+      }
+     ],
+     "object": "warning"
+    },
+    {
+     "name": "OpenAI",
+     "number": 2,
+     "rarity": "holo",
+     "type": "Scale · all year",
+     "icon": "rocket",
+     "power": {
+      "label": "open problems",
+      "value": 377
+     },
+     "stats": [
+      {
+       "icon": "users",
+       "label": "Weekly",
+       "value": "900M"
+      },
+      {
+       "icon": "coin",
+       "label": "Valuation",
+       "value": "$852B"
+      }
+     ],
+     "flavor": "Called GPT-6 Astra *AGI*.",
+     "object": "robot"
+    },
+    {
+     "name": "Anthropic",
+     "number": 1,
+     "rarity": "galaxy",
+     "type": "Frontier · safety",
+     "icon": "brand:anthropic",
+     "power": {
+      "label": "billion raised",
+      "value": 95
+     },
+     "stats": [
+      {
+       "icon": "coin",
+       "label": "May valuation",
+       "value": "$965B"
+      },
+      {
+       "icon": "lock",
+       "label": "Held-back model",
+       "value": "Mythos"
+      }
+     ],
+     "flavor": "The year *not shipping* made headlines.",
+     "object": "crystal-ball"
+    }
+   ],
+   "receipt": "Anthropic: $30B (Series G) + $65B (Series H) = $95B in 2026. OpenAI: 377 open math problems (NYT, Oct 6). Grok: blocked by Indonesia, Malaysia and the Philippines in January; all later lifted the bans.",
+   "sources": [
+    {
+     "label": "Anthropic · Series G",
+     "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+     "date": "2026-02-12"
+    },
+    {
+     "label": "Anthropic · Series H",
+     "url": "https://www.anthropic.com/news/series-h",
+     "date": "2026-05-28"
+    },
+    {
+     "label": "NYT · 377 problems",
+     "url": "https://www.nytimes.com/2026/10/06/science/openai-math-problems.html",
+     "date": "2026-10-06"
+    },
+    {
+     "label": "Wikipedia · ChatGPT",
+     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+     "label": "Wikipedia · OpenAI",
+     "url": "https://en.wikipedia.org/wiki/OpenAI"
+    },
+    {
+     "label": "NYT · Grok ban",
+     "url": "https://www.nytimes.com/2026/01/11/world/asia/malaysia-indonesia-grok-ban.html",
+     "date": "2026-01-11"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "kicker": "The line of the year",
+   "text": "AI stopped answering and started acting",
+   "caption": "Agents that shop, code and, in July, *break in*.",
+   "receipt": "Editorial line summing up the year's dominant theme (agents).",
+   "sources": [
+    {
+     "label": "AP · autonomous attack",
+     "url": "https://apnews.com/article/openai-gpt56-sol-hugging-face-63ab84fed5612af04d8a160d60f6def3",
+     "date": "2026-07-21"
+    },
+    {
+     "label": "Wikipedia · 2026 in artificial intelligence",
+     "url": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence"
+    }
+   ]
+  },
+  {
+   "type": "receipt",
+   "title": "The AI receipt",
+   "subtitle": "World · 2026",
+   "lines": [
+    {
+     "label": "Anthropic, Series G",
+     "value": "$30B"
+    },
+    {
+     "label": "Anthropic, Series H",
+     "value": "$65B"
+    },
+    {
+     "label": "OpenAI valuation (Mar)",
+     "value": "$852B"
+    },
+    {
+     "label": "Scientists on the UN panel",
+     "value": 40
+    },
+    {
+     "label": "Signatures asking to slow down",
+     "value": "1,100+"
+    },
+    {
+     "label": "Math problems tackled",
+     "value": 377
+    }
+   ],
+   "total": {
+    "label": "SOURCES",
+    "value": "25"
+   },
+   "footer": "all linked under each scene's ⓘ",
+   "sources": [
+    {
+     "label": "Anthropic · Series G",
+     "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+     "date": "2026-02-12"
+    },
+    {
+     "label": "Anthropic · Series H",
+     "url": "https://www.anthropic.com/news/series-h",
+     "date": "2026-05-28"
+    },
+    {
+     "label": "Anthropic · Project Glasswing",
+     "url": "https://www.anthropic.com/glasswing",
+     "date": "2026-04-07"
+    },
+    {
+     "label": "Anthropic · Claude Fable 5 and Mythos 5",
+     "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+     "date": "2026-06-09"
+    },
+    {
+     "label": "TechCrunch · Opus 5",
+     "url": "https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/",
+     "date": "2026-07-24"
+    },
+    {
+     "label": "Wikipedia · OpenAI",
+     "url": "https://en.wikipedia.org/wiki/OpenAI"
+    },
+    {
+     "label": "Wikipedia · ChatGPT",
+     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+     "label": "The Verge · GPT-6 Astra",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/989601/openai-gpt-6-astra-release",
+     "date": "2026-09-04"
+    },
+    {
+     "label": "BBC · GPT-6.1",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y5nynl75ko",
+     "date": "2026-09-29"
+    },
+    {
+     "label": "AP · autonomous attack",
+     "url": "https://apnews.com/article/openai-gpt56-sol-hugging-face-63ab84fed5612af04d8a160d60f6def3",
+     "date": "2026-07-21"
+    },
+    {
+     "label": "Reuters · open letter",
+     "url": "https://www.reuters.com/legal/litigation/tech-employees-call-us-backed-global-effort-manage-risks-advanced-ai-2026-07-28/",
+     "date": "2026-07-28"
+    },
+    {
+     "label": "European Commission · AI Act",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
+     "date": "2026-08-02"
+    },
+    {
+     "label": "Council of the EU · simplification",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/05/07/artificial-intelligence-council-and-parliament-agree-to-simplify-and-streamline-rules/",
+     "date": "2026-05-07"
+    },
+    {
+     "label": "AP · UN panel",
+     "url": "https://apnews.com/article/un-us-artificial-intelligence-scientific-panel-8936f242689792be7a7ab97e841cade8",
+     "date": "2026-02-12"
+    },
+    {
+     "label": "Nature India · New Delhi summit",
+     "url": "https://www.nature.com/articles/d44151-026-00036-6",
+     "date": "2026-02-21"
+    },
+    {
+     "label": "Anthropic · distillation attacks",
+     "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+     "date": "2026-02-23"
+    },
+    {
+     "label": "NYT · Grok ban",
+     "url": "https://www.nytimes.com/2026/01/11/world/asia/malaysia-indonesia-grok-ban.html",
+     "date": "2026-01-11"
+    },
+    {
+     "label": "The Independent · Ofcom",
+     "url": "https://www.independent.co.uk/news/uk/home-news/x-uk-investigation-grok-deepfakes-ico-elon-musk-b2912966.html",
+     "date": "2026-02-03"
+    },
+    {
+     "label": "NYT · 377 problems",
+     "url": "https://www.nytimes.com/2026/10/06/science/openai-math-problems.html",
+     "date": "2026-10-06"
+    },
+    {
+     "label": "The Economist · Fields medalists",
+     "url": "https://www.economist.com/science-and-technology/2026/09/11/top-mathematicians-are-outraged-by-openais-methods",
+     "date": "2026-09-11"
+    },
+    {
+     "label": "CNN · Character.AI",
+     "url": "https://edition.cnn.com/2026/10/13/tech/character-ai-bankruptcy-filing",
+     "date": "2026-10-13"
+    },
+    {
+     "label": "OpenAI · Sora shutdown",
+     "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+     "date": "2026-04-26"
+    },
+    {
+     "label": "Euronews · ads in ChatGPT",
+     "url": "https://www.euronews.com/next/2026/02/10/chatgpt-will-now-show-you-adverts-heres-everything-you-need-to-know",
+     "date": "2026-02-10"
+    },
+    {
+     "label": "Science · AI-designed phages",
+     "url": "https://www.science.org/doi/10.1126/science.aec2657",
+     "date": "2026-08-06"
+    },
+    {
+     "label": "Wikipedia · 2026 in artificial intelligence",
+     "url": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence"
+    }
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "AI in *2026*",
+   "tagline": "Next year, we check again. With sources.",
+   "stats": [
+    {
+     "label": "Anthropic valuation",
+     "value": "$965B"
+    },
+    {
+     "label": "ChatGPT weekly",
+     "value": "900M"
+    },
+    {
+     "label": "Theme of the year",
+     "value": "agents"
+    },
+    {
+     "label": "Law that kicked in",
+     "value": "AI Act"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Anthropic · Series H",
+     "url": "https://www.anthropic.com/news/series-h",
+     "date": "2026-05-28"
+    },
+    {
+     "label": "Wikipedia · ChatGPT",
+     "url": "https://en.wikipedia.org/wiki/ChatGPT"
+    },
+    {
+     "label": "European Commission · AI Act",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
+     "date": "2026-08-02"
+    }
+   ]
+  }
+ ]
+}

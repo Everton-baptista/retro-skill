@@ -1,0 +1,613 @@
+{
+  "title": "Seu ano no celular",
+  "period": "1 jan – 30 nov 2026",
+  "mock": true,
+  "theme": {
+    "hue": 265,
+    "font": "tech",
+    "background": "aurora",
+    "transition": "glitch",
+    "text": "scramble"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Retro Tempo de Tela · 2026",
+      "subtitle": "Você e a tela. Uma história de *amor*, mais ou menos. A gente cronometrou tudo."
+    },
+    {
+      "type": "guess",
+      "kicker": "Antes de começar",
+      "question": "Qual é a sua idade digital?",
+      "options": [
+        "16 anos",
+        "24 anos",
+        "35 anos",
+        "52 anos"
+      ],
+      "answer": 0,
+      "reveal": "*16 anos*. TikTok e jogos de celular rejuvenesceram você."
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Sua idade digital",
+      "value": 16,
+      "unit": "anos",
+      "caption": "Você usa o celular como alguém que *acabou de tirar a identidade*.",
+      "compare": "Em 2025 era 22",
+      "receipt": "Média da faixa etária predominante de cada app, ponderada pelas horas de uso. 2025 calculado do mesmo jeito."
+    },
+    {
+      "type": "tally",
+      "kicker": "Você destravou o celular",
+      "title": "Cada cadeado aqui são *600 desbloqueios*",
+      "value": 32398,
+      "per": 600,
+      "icon": "lock-open",
+      "unit": "desbloqueios",
+      "caption": "*97 por dia*. Em 41% deles, o primeiro app foi o Instagram."
+    },
+    {
+      "type": "topList",
+      "kicker": "Você abriu 143 apps",
+      "title": "O que mais *te prendeu*",
+      "unit": "h",
+      "items": [
+        {
+          "label": "Redes sociais",
+          "value": 702,
+          "note": "43% de todo o tempo de tela"
+        },
+        {
+          "label": "Mensagens",
+          "value": 338
+        },
+        {
+          "label": "Vídeo",
+          "value": 291
+        },
+        {
+          "label": "Jogos",
+          "value": 160
+        },
+        {
+          "label": "Produtividade",
+          "value": 82,
+          "note": "o Notion durou *11 semanas*"
+        }
+      ]
+    },
+    {
+      "type": "persona",
+      "kicker": "Você e a tela têm uma relação",
+      "icon": "moon",
+      "name": "Coruja de Feed",
+      "rarity": "galaxy",
+      "label": "Seu status digital · 2026",
+      "description": "Vive de dia, rola de noite. Jura que vai dormir cedo e termina o dia assistindo alguém reformar uma casa.",
+      "traits": [
+        "noturna",
+        "97 desbloqueios/dia",
+        "limites: decorativos"
+      ]
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Você passou",
+      "value": 1642,
+      "unit": "horas olhando para a tela",
+      "caption": "Dá *4h55 por dia*.",
+      "compare": "= 68 dias inteiros, sem dormir",
+      "receipt": "Soma do tempo de tela diário de 01/01 a 30/11 (334 dias). 1.642 h ÷ 334 = 4,92 h por dia. 1.642 ÷ 24 = 68,4 dias."
+    },
+    {
+      "type": "countdown",
+      "kicker": "Seus apps do ano",
+      "startRank": 2,
+      "items": [
+        {
+          "label": "WhatsApp",
+          "sub": "338 horas",
+          "icon": "chat",
+          "note": "*9.870* notificações só do grupo da família.",
+          "brand": "whatsapp"
+        },
+        {
+          "label": "YouTube",
+          "sub": "291 horas",
+          "icon": "play",
+          "note": "Vídeos de mais de 40 minutos, quase sempre de madrugada.",
+          "brand": "youtube"
+        },
+        {
+          "label": "TikTok",
+          "sub": "204 horas",
+          "icon": "music",
+          "note": "Voltou em outubro. Limite ignorado *63 vezes*.",
+          "brand": "tiktok"
+        },
+        {
+          "label": "Chrome",
+          "sub": "117 horas",
+          "icon": "globe",
+          "note": "Sua pesquisa mais repetida: *“que horas são em Lisboa”*.",
+          "brand": "googlechrome"
+        }
+      ]
+    },
+    {
+      "type": "hero",
+      "kicker": "O app do seu ano",
+      "label": "Instagram",
+      "sub": "o primeiro app de 41% dos desbloqueios",
+      "icon": "camera",
+      "stats": [
+        {
+          "label": "Horas",
+          "value": 412
+        },
+        {
+          "label": "Por dia",
+          "value": "1h14"
+        },
+        {
+          "label": "Reels",
+          "value": "38 mil"
+        }
+      ],
+      "caption": "Em feed rolado, você subiu o *Everest 4 vezes*.",
+      "brand": "instagram"
+    },
+    {
+      "type": "topList",
+      "kicker": "Resumo",
+      "title": "Para onde *foi o tempo*",
+      "unit": "h",
+      "thumbs": true,
+      "items": [
+        {
+          "label": "Instagram",
+          "value": 412,
+          "icon": "camera",
+          "brand": "instagram"
+        },
+        {
+          "label": "WhatsApp",
+          "value": 338,
+          "icon": "chat",
+          "brand": "whatsapp"
+        },
+        {
+          "label": "YouTube",
+          "value": 291,
+          "icon": "play",
+          "brand": "youtube"
+        },
+        {
+          "label": "TikTok",
+          "value": 204,
+          "icon": "music",
+          "brand": "tiktok"
+        },
+        {
+          "label": "Chrome",
+          "value": 117,
+          "icon": "globe",
+          "brand": "googlechrome"
+        }
+      ]
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Te chamaram",
+      "value": 41206,
+      "unit": "notificações",
+      "caption": "Uma a cada *11 minutos* acordado."
+    },
+    {
+      "type": "deck",
+      "kicker": "Quem mais te chamou",
+      "title": "Os *interruptores* do ano",
+      "cards": [
+        {
+          "name": "iFood",
+          "number": 5,
+          "rarity": "common",
+          "type": "Delivery",
+          "icon": "burger",
+          "power": {
+            "label": "notif.",
+            "value": 1980
+          },
+          "stats": [
+            {
+              "icon": "scooter",
+              "label": "Pedidos",
+              "value": 112
+            },
+            {
+              "icon": "moon",
+              "label": "Depois das 22h",
+              "value": "64%"
+            }
+          ],
+          "brand": "ifood"
+        },
+        {
+          "name": "Banco",
+          "number": 4,
+          "rarity": "holo",
+          "type": "Finanças",
+          "icon": "bank",
+          "power": {
+            "label": "notif.",
+            "value": 2410
+          },
+          "stats": [
+            {
+              "icon": "card",
+              "label": "Compras avisadas",
+              "value": 1802
+            },
+            {
+              "icon": "smile",
+              "label": "Abertas na hora",
+              "value": "92%"
+            }
+          ],
+          "object": "bank"
+        },
+        {
+          "name": "E-mail do trabalho",
+          "number": 3,
+          "rarity": "holo",
+          "type": "Trabalho",
+          "icon": "mail",
+          "power": {
+            "label": "notif.",
+            "value": 5130
+          },
+          "stats": [
+            {
+              "icon": "calendar",
+              "label": "No fim de semana",
+              "value": 640
+            },
+            {
+              "icon": "eye",
+              "label": "Ignoradas",
+              "value": "71%"
+            }
+          ],
+          "brand": "gmail"
+        },
+        {
+          "name": "Grupo do Trabalho",
+          "number": 2,
+          "rarity": "rainbow",
+          "type": "Mensagens",
+          "icon": "briefcase",
+          "power": {
+            "label": "notif.",
+            "value": 7744
+          },
+          "stats": [
+            {
+              "icon": "bell",
+              "label": "Silenciado",
+              "value": "3 vezes"
+            },
+            {
+              "icon": "clock",
+              "label": "Antes das 8h",
+              "value": 1130
+            }
+          ],
+          "flavor": "Silenciado três vezes. Voltou três vezes.",
+          "object": "briefcase"
+        }
+      ]
+    },
+    {
+      "type": "hero",
+      "kicker": "Quem mais te chamou",
+      "label": "Grupo da Família",
+      "sub": "9.870 notificações",
+      "icon": "sun",
+      "stats": [
+        {
+          "label": "Bons dias",
+          "value": 2318
+        },
+        {
+          "label": "Áudios",
+          "value": 2764
+        }
+      ],
+      "caption": "Você respondeu *“amém”* 214 vezes. Sem nunca ouvir o áudio inteiro.",
+      "object": "sunflower"
+    },
+    {
+      "type": "records",
+      "kicker": "Seus recordes",
+      "title": "Os dias que o celular *venceu*",
+      "items": [
+        {
+          "label": "Maior tempo de tela num dia",
+          "value": "11h42",
+          "sub": "1º de janeiro, ressaca e Reels",
+          "icon": "smartphone",
+          "object": "mobile-phone"
+        },
+        {
+          "label": "Sessão mais longa",
+          "value": "3h17",
+          "sub": "YouTube, de 0h40 às 3h57",
+          "icon": "play",
+          "object": "television"
+        },
+        {
+          "label": "Dia com menos tela",
+          "value": "38 min",
+          "sub": "a trilha de 9 de agosto, *sem sinal*",
+          "icon": "mountain",
+          "object": "national-park"
+        },
+        {
+          "label": "Mais notificações",
+          "value": "612",
+          "sub": "o dia da festa surpresa do grupo",
+          "icon": "bell",
+          "object": "bell"
+        }
+      ]
+    },
+    {
+      "type": "clock",
+      "kicker": "Seu relógio",
+      "title": "Você é da turma da *madrugada*",
+      "hours": {
+        "$mock": "hours",
+        "peak": 23,
+        "second": 13,
+        "total": 1642,
+        "seed": 3,
+        "spread": 2.6
+      },
+      "peakLabel": "pico de uso",
+      "caption": "*212 horas* depois da meia-noite. Seu sono mandou lembranças."
+    },
+    {
+      "type": "versus",
+      "kicker": "Duas pessoas",
+      "title": "Você de *semana* e de *domingo*",
+      "left": "Seg – sex",
+      "right": "Sáb – dom",
+      "metrics": [
+        {
+          "label": "por dia",
+          "left": 4.4,
+          "right": 6.2,
+          "leftText": "4h24",
+          "rightText": "6h12"
+        },
+        {
+          "label": "desbloqueios",
+          "left": 108,
+          "right": 70
+        },
+        {
+          "label": "notificações",
+          "left": 154,
+          "right": 68
+        },
+        {
+          "label": "1º uso",
+          "left": 6.7,
+          "right": 9.6,
+          "leftText": "6h41",
+          "rightText": "9h37"
+        }
+      ]
+    },
+    {
+      "type": "eras",
+      "kicker": "Suas fases",
+      "title": "O ano teve *eras*",
+      "eras": [
+        {
+          "period": "jan – fev",
+          "name": "A era do Reels",
+          "detail": "Instagram bateu 2h10 por dia nas férias."
+        },
+        {
+          "period": "mar – jun",
+          "name": "A era da produtividade",
+          "detail": "Notion e Calendar entraram no top 5. Durou *11 semanas*."
+        },
+        {
+          "period": "jul – set",
+          "name": "A era do YouTube",
+          "detail": "Vídeos de mais de 40 minutos, quase sempre de madrugada."
+        },
+        {
+          "period": "out – nov",
+          "name": "A recaída",
+          "detail": "TikTok voltou. Limite de app ignorado 63 vezes."
+        }
+      ]
+    },
+    {
+      "type": "place",
+      "kicker": "Onde você mais esteve",
+      "title": "Uma passagem só de ida para o lugar onde *seu tempo foi*",
+      "place": "O sofá da sala à meia-noite, com a TV ligada para ninguém",
+      "code": "SOF",
+      "details": [
+        {
+          "label": "Portão",
+          "value": "Reels"
+        },
+        {
+          "label": "Assento",
+          "value": "23h"
+        },
+        {
+          "label": "Embarque",
+          "value": "domingo"
+        }
+      ],
+      "description": "Uma tela grande ligada, uma tela pequena na mão e *só mais 5 minutinhos*."
+    },
+    {
+      "type": "connection",
+      "kicker": "O par inseparável",
+      "title": "Um app *puxa* o outro",
+      "left": {
+        "name": "WhatsApp",
+        "icon": "chat",
+        "sub": "338 h",
+        "brand": "whatsapp"
+      },
+      "right": {
+        "name": "Instagram",
+        "icon": "camera",
+        "sub": "412 h",
+        "brand": "instagram"
+      },
+      "match": 58,
+      "matchLabel": "das vezes que você saiu do WhatsApp, abriu o Instagram",
+      "shared": [
+        "madrugada",
+        "fila do mercado",
+        "intervalo do almoço",
+        "sala de espera"
+      ],
+      "caption": "O caminho mais percorrido do seu celular, *11 vezes por dia*."
+    },
+    {
+      "type": "timeMachine",
+      "kicker": "Máquina do tempo",
+      "title": "O app de *cada ano*",
+      "years": [
+        {
+          "year": 2020,
+          "tab": "’20",
+          "label": "Zoom",
+          "icon": "video",
+          "note": "Aulas, reuniões e aniversários por videochamada.",
+          "brand": "zoom"
+        },
+        {
+          "year": 2021,
+          "tab": "’21",
+          "label": "TikTok",
+          "icon": "music",
+          "note": "O primeiro vício de 2 horas por dia.",
+          "brand": "tiktok"
+        },
+        {
+          "year": 2022,
+          "tab": "’22",
+          "label": "BeReal",
+          "icon": "camera",
+          "note": "Durou exatamente *um verão*.",
+          "brand": "bereal"
+        },
+        {
+          "year": 2023,
+          "tab": "’23",
+          "label": "YouTube",
+          "icon": "play",
+          "note": "Vídeos-ensaio de 3 horas para dormir.",
+          "brand": "youtube"
+        },
+        {
+          "year": 2024,
+          "tab": "’24",
+          "label": "Duolingo",
+          "icon": "moon",
+          "note": "Ofensiva de *212 dias*. Depois, silêncio.",
+          "brand": "duolingo"
+        },
+        {
+          "year": 2025,
+          "tab": "’25",
+          "label": "WhatsApp",
+          "icon": "chat",
+          "note": "O ano em que os áudios ganharam.",
+          "brand": "whatsapp"
+        },
+        {
+          "year": 2026,
+          "tab": "’26",
+          "label": "Instagram",
+          "icon": "camera",
+          "note": "E o app do seu ano.",
+          "brand": "instagram"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "kicker": "Seu lema do ano",
+      "text": "só mais 5 minutinhos",
+      "caption": "Você tocou em *Ignorar limite* 187 vezes."
+    },
+    {
+      "type": "receipt",
+      "title": "Recibo de tela",
+      "subtitle": "Seu celular · 2026",
+      "lines": [
+        {
+          "label": "Horas de tela",
+          "value": 1642
+        },
+        {
+          "label": "Desbloqueios",
+          "value": 32398
+        },
+        {
+          "label": "Notificações",
+          "value": 41206
+        },
+        {
+          "label": "Apps abertos",
+          "value": 143
+        },
+        {
+          "label": "Limites ignorados",
+          "value": 187
+        }
+      ],
+      "total": {
+        "label": "DIAS INTEIROS",
+        "value": 68
+      },
+      "footer": "modo avião disponível a qualquer momento"
+    },
+    {
+      "type": "summary",
+      "title": "Seu celular em *2026*",
+      "tagline": "Ano que vem, quem sabe, modo avião.",
+      "stats": [
+        {
+          "label": "Tempo de tela",
+          "value": "1.642 h"
+        },
+        {
+          "label": "App do ano",
+          "value": "Instagram"
+        },
+        {
+          "label": "Idade digital",
+          "value": "16 anos"
+        },
+        {
+          "label": "Status",
+          "value": "Coruja de Feed"
+        }
+      ]
+    }
+  ]
+}

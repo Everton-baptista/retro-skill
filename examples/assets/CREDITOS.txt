@@ -1,0 +1,1 @@
+birb.riv: exemplo oficial do repositório rive-app/rive-wasm (licença MIT), usado para testar o componente mascot.

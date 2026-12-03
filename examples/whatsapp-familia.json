@@ -1,0 +1,586 @@
+{
+  "title": "O ano do grupo Família Oliveira",
+  "period": "1 jan – 30 nov 2026",
+  "mock": true,
+  "theme": {
+    "hue": 150,
+    "font": "pop",
+    "background": "mesh",
+    "transition": "cube",
+    "text": "wave"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Retro WhatsApp · 2026",
+      "subtitle": "14 pessoas, um grupo e *muito* bom dia. A gente leu tudo."
+    },
+    {
+      "type": "guess",
+      "kicker": "Antes de começar",
+      "question": "Qual é a idade da alma do grupo?",
+      "options": [
+        "23 anos",
+        "41 anos",
+        "67 anos",
+        "80 anos"
+      ],
+      "answer": 2,
+      "reveal": "*67 anos*. 2.318 bons dias com flor não mentem."
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "A idade da alma do grupo",
+      "value": 67,
+      "unit": "anos",
+      "caption": "Movido a correntes, figurinha de flor e *áudio de 4 minutos*.",
+      "compare": "Em 2025 eram 58. O grupo envelheceu bem.",
+      "receipt": "Média ponderada da faixa etária típica de cada tipo de conteúdo enviado (bom dia com imagem, correntes, figurinhas, memes, áudios longos). 2025 calculado do mesmo jeito."
+    },
+    {
+      "type": "topList",
+      "kicker": "Vocês falaram de 9 assuntos",
+      "title": "Os que mais *rendem*",
+      "unit": "msgs",
+      "items": [
+        {
+          "label": "Almoço de domingo",
+          "value": 9840,
+          "note": "quem leva o quê, há 11 meses"
+        },
+        {
+          "label": "Futebol",
+          "value": 7115
+        },
+        {
+          "label": "Saúde",
+          "value": 5230
+        },
+        {
+          "label": "Novela",
+          "value": 3988
+        },
+        {
+          "label": "Política",
+          "value": 1020,
+          "note": "assunto encerrado pela Tia Sônia *14 vezes*"
+        }
+      ]
+    },
+    {
+      "type": "persona",
+      "kicker": "O grupo tem um jeito",
+      "icon": "sun",
+      "name": "Clube do Bom Dia",
+      "rarity": "rainbow",
+      "label": "Status do grupo · 2026",
+      "description": "Matinal, afetuoso e barulhento. Resolve tudo por áudio e comemora tudo com figurinha.",
+      "traits": [
+        "matinal",
+        "movido a áudio",
+        "0 dias em silêncio"
+      ]
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Vocês trocaram",
+      "value": 48317,
+      "unit": "mensagens",
+      "caption": "São *145 por dia*, todos os dias, sem folga.",
+      "compare": "≈ 338 mil palavras: cinco Dom Casmurros",
+      "receipt": "Contagem de todas as linhas de mensagem do export entre 01/01 e 30/11 (334 dias). 48.317 ÷ 334 = 144,7 por dia. Palavras: média de 7 por mensagem."
+    },
+    {
+      "type": "countdown",
+      "kicker": "As palavras do ano",
+      "startRank": 2,
+      "items": [
+        {
+          "label": "amém",
+          "sub": "1.940 vezes",
+          "icon": "hands",
+          "note": "Recorde no dia da cirurgia do Pai: *212 améns*."
+        },
+        {
+          "label": "kkkk",
+          "sub": "1.702 vezes",
+          "icon": "smile",
+          "note": "O maior teve *31 kás*. Foi do Caio."
+        },
+        {
+          "label": "saudade",
+          "sub": "988 vezes",
+          "icon": "heart",
+          "note": "Quase sempre num domingo à noite."
+        },
+        {
+          "label": "almoço",
+          "sub": "870 vezes",
+          "icon": "bowl",
+          "note": "Seguido de “quem leva a sobremesa?”"
+        }
+      ]
+    },
+    {
+      "type": "hero",
+      "kicker": "A palavra do ano",
+      "label": "bom dia",
+      "sub": "a abertura oficial de todos os dias",
+      "icon": "sun",
+      "stats": [
+        {
+          "label": "Vezes",
+          "value": 2318
+        },
+        {
+          "label": "Com flor",
+          "value": "61%"
+        },
+        {
+          "label": "Mais cedo",
+          "value": "5h47"
+        }
+      ],
+      "caption": "Em *301 dias*, o primeiro bom dia foi da Tia Sônia."
+    },
+    {
+      "type": "topList",
+      "kicker": "Resumo",
+      "title": "As palavras que são *a cara* de vocês",
+      "unit": "vezes",
+      "thumbs": true,
+      "items": [
+        {
+          "label": "bom dia",
+          "value": 2318,
+          "icon": "sun"
+        },
+        {
+          "label": "amém",
+          "value": 1940,
+          "icon": "hands"
+        },
+        {
+          "label": "kkkk",
+          "value": 1702,
+          "icon": "smile"
+        },
+        {
+          "label": "saudade",
+          "value": 988,
+          "icon": "heart"
+        },
+        {
+          "label": "almoço",
+          "value": 870,
+          "icon": "bowl"
+        }
+      ]
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "No elenco",
+      "value": 14,
+      "unit": "pessoas",
+      "caption": "*3 delas* entraram este ano. Bem-vindos, genros."
+    },
+    {
+      "type": "deck",
+      "kicker": "As cartas do grupo",
+      "title": "Cada um tem seu *poder*",
+      "cards": [
+        {
+          "name": "Pai",
+          "number": 5,
+          "rarity": "common",
+          "type": "Comum · homem de poucas palavras",
+          "icon": "thumb",
+          "power": {
+            "label": "msgs",
+            "value": 4201
+          },
+          "stats": [
+            {
+              "icon": "thumb",
+              "label": "Joinhas",
+              "value": 1530
+            },
+            {
+              "icon": "news",
+              "label": "Notícias",
+              "value": 212
+            }
+          ],
+          "flavor": "73% figurinhas, 27% joinha."
+        },
+        {
+          "name": "Vó Lurdes",
+          "number": 4,
+          "rarity": "galaxy",
+          "type": "Mítica · rainha do áudio",
+          "icon": "mic",
+          "power": {
+            "label": "áudios",
+            "value": 1204
+          },
+          "stats": [
+            {
+              "icon": "clock",
+              "label": "Maior áudio",
+              "value": "7min42"
+            },
+            {
+              "icon": "hands",
+              "label": "Correntes",
+              "value": 88
+            }
+          ],
+          "flavor": "Cada áudio começa com *“oi, gente, é a vó”*."
+        },
+        {
+          "name": "Mãe",
+          "number": 3,
+          "rarity": "holo",
+          "type": "Rara · organizadora geral",
+          "icon": "clipboard",
+          "power": {
+            "label": "msgs",
+            "value": 8115
+          },
+          "stats": [
+            {
+              "icon": "calendar",
+              "label": "Eventos marcados",
+              "value": 23
+            },
+            {
+              "icon": "camera",
+              "label": "Fotos",
+              "value": 1312
+            }
+          ],
+          "flavor": "Criou o grupo. Mantém o grupo."
+        },
+        {
+          "name": "Caio",
+          "number": 2,
+          "rarity": "holo",
+          "type": "Raro · mestre das figurinhas",
+          "icon": "cards",
+          "power": {
+            "label": "msgs",
+            "value": 9480
+          },
+          "stats": [
+            {
+              "icon": "cards",
+              "label": "Figurinhas",
+              "value": 3105
+            },
+            {
+              "icon": "moon",
+              "label": "Online às 3h",
+              "value": "52 dias"
+            }
+          ],
+          "flavor": "Responde tudo com uma figurinha. Às vezes duas."
+        }
+      ]
+    },
+    {
+      "type": "tally",
+      "kicker": "A rainha do áudio",
+      "title": "Quantos áudios a *Vó Lurdes* mandou",
+      "value": 1204,
+      "icon": "mic",
+      "unit": "áudios",
+      "caption": "O mais longo: *7min42*. Ninguém ouviu até o fim, mas todo mundo respondeu “amém”.",
+      "object": "studio-microphone"
+    },
+    {
+      "type": "hero",
+      "kicker": "Quem mais falou",
+      "label": "Tia Sônia",
+      "sub": "1 em cada 4 mensagens do grupo",
+      "icon": "crown",
+      "stats": [
+        {
+          "label": "Mensagens",
+          "value": 11902
+        },
+        {
+          "label": "Resposta",
+          "value": "4 min"
+        },
+        {
+          "label": "Bons dias",
+          "value": 301
+        }
+      ],
+      "caption": "Nunca deixou uma mensagem *sem resposta*."
+    },
+    {
+      "type": "clock",
+      "kicker": "O relógio do grupo",
+      "title": "A hora em que o grupo *acorda*",
+      "hours": {
+        "$mock": "hours",
+        "peak": 21,
+        "second": 7,
+        "total": 48317,
+        "seed": 4
+      },
+      "caption": "Depois da novela, ninguém segura. E às 7h tem a rodada de bom dia."
+    },
+    {
+      "type": "heatmap",
+      "kicker": "O dia que explodiu",
+      "title": "Um dia fez *barulho*",
+      "days": {
+        "$mock": "days",
+        "n": 334,
+        "base": 130,
+        "seed": 11,
+        "peakIndex": 284,
+        "peakValue": 847
+      },
+      "highlight": {
+        "index": 284,
+        "label": "12 de outubro · *847 mensagens*"
+      },
+      "caption": "Aniversário de 80 anos da Vó Lurdes.",
+      "receipt": "Mensagens agrupadas por dia. O maior dia foi 12/10 com 847, quase 6 vezes a média diária."
+    },
+    {
+      "type": "versus",
+      "kicker": "Duelo",
+      "title": "Tia contra sobrinho",
+      "left": "Tia Sônia",
+      "right": "Caio",
+      "metrics": [
+        {
+          "label": "mensagens",
+          "left": 11902,
+          "right": 9480
+        },
+        {
+          "label": "áudios",
+          "left": 688,
+          "right": 41
+        },
+        {
+          "label": "figurinhas",
+          "left": 512,
+          "right": 3105
+        },
+        {
+          "label": "resposta",
+          "left": 4,
+          "right": 47,
+          "leftText": "4 min",
+          "rightText": "47 min"
+        }
+      ]
+    },
+    {
+      "type": "records",
+      "kicker": "Recordes do grupo",
+      "title": "Os momentos *que ninguém esquece*",
+      "items": [
+        {
+          "label": "Maior áudio",
+          "value": "7min42",
+          "sub": "Vó Lurdes, sobre a receita de pudim",
+          "icon": "mic",
+          "object": "studio-microphone"
+        },
+        {
+          "label": "Mensagem mais tarde",
+          "value": "3h12",
+          "sub": "Caio, uma figurinha de gato",
+          "icon": "moon",
+          "object": "crescent-moon"
+        },
+        {
+          "label": "Resposta mais rápida",
+          "value": "4 s",
+          "sub": "Tia Sônia, claro",
+          "icon": "bolt",
+          "object": "high-voltage"
+        },
+        {
+          "label": "Dia mais agitado",
+          "value": "847 msgs",
+          "sub": "12 de outubro, *80 anos da Vó*",
+          "icon": "cake",
+          "object": "birthday-cake",
+          "animated": true
+        }
+      ]
+    },
+    {
+      "type": "place",
+      "kicker": "O lugar do grupo",
+      "title": "Uma passagem só de ida para o lugar que *é* o grupo",
+      "place": "Uma cozinha de vó num domingo ao meio-dia",
+      "code": "COZ",
+      "details": [
+        {
+          "label": "Portão",
+          "value": "Almoço"
+        },
+        {
+          "label": "Assento",
+          "value": "12h"
+        },
+        {
+          "label": "Embarque",
+          "value": "12 out"
+        }
+      ],
+      "description": "Todo mundo falando ao mesmo tempo, panela no fogo e *alguém mandando áudio*."
+    },
+    {
+      "type": "connection",
+      "kicker": "A dupla do ano",
+      "title": "Ninguém conversa *como elas*",
+      "left": {
+        "name": "Mãe",
+        "icon": "clipboard",
+        "sub": "8.115 msgs"
+      },
+      "right": {
+        "name": "Vó Lurdes",
+        "icon": "mic",
+        "sub": "1.204 áudios"
+      },
+      "match": 92,
+      "matchLabel": "dos áudios da Vó foram respondidos pela Mãe",
+      "shared": [
+        "receitas",
+        "novela",
+        "orações",
+        "fotos do Theo"
+      ],
+      "caption": "Média de *3 minutos* entre um áudio e a resposta."
+    },
+    {
+      "type": "timeMachine",
+      "kicker": "Máquina do tempo",
+      "title": "O grupo a *cada ano*",
+      "years": [
+        {
+          "year": 2019,
+          "tab": "’19",
+          "label": "O grupo nasce",
+          "icon": "egg",
+          "note": "Criado pela Mãe com *6 pessoas*."
+        },
+        {
+          "year": 2020,
+          "tab": "’20",
+          "label": "O ano das videochamadas",
+          "icon": "video",
+          "note": "42 chamadas em grupo. Vó aprendeu a ligar a câmera."
+        },
+        {
+          "year": 2021,
+          "tab": "’21",
+          "label": "O casamento da Júlia",
+          "icon": "ring",
+          "note": "1.120 fotos em um só dia."
+        },
+        {
+          "year": 2022,
+          "tab": "’22",
+          "label": "A Copa no grupo",
+          "icon": "ball",
+          "note": "Recorde de figurinhas: *890 em um jogo*."
+        },
+        {
+          "year": 2023,
+          "tab": "’23",
+          "label": "A mudança da Vó",
+          "icon": "home",
+          "note": "Mutirão organizado em 3 dias."
+        },
+        {
+          "year": 2024,
+          "tab": "’24",
+          "label": "A chegada do Theo",
+          "icon": "heart",
+          "note": "O primeiro bisneto. 600 fotos no primeiro mês."
+        },
+        {
+          "year": 2025,
+          "tab": "’25",
+          "label": "O ano do áudio",
+          "icon": "mic",
+          "note": "Áudios passaram os textos pela primeira vez."
+        },
+        {
+          "year": 2026,
+          "tab": "’26",
+          "label": "80 anos da Vó Lurdes",
+          "icon": "cake",
+          "note": "847 mensagens num só dia."
+        }
+      ]
+    },
+    {
+      "type": "receipt",
+      "title": "Recibo do grupo",
+      "subtitle": "Família Oliveira · 2026",
+      "lines": [
+        {
+          "label": "Textos",
+          "value": 31846
+        },
+        {
+          "label": "Figurinhas",
+          "value": 9120
+        },
+        {
+          "label": "Fotos e vídeos",
+          "value": 4207
+        },
+        {
+          "label": "Áudios",
+          "value": 2764
+        },
+        {
+          "label": "Apagadas",
+          "value": 380
+        }
+      ],
+      "total": {
+        "label": "TOTAL",
+        "value": 48317
+      },
+      "footer": "obrigado e volte sempre"
+    },
+    {
+      "type": "summary",
+      "title": "Família Oliveira em *2026*",
+      "tagline": "Ano que vem tem mais bom dia.",
+      "stats": [
+        {
+          "label": "Mensagens",
+          "value": 48317
+        },
+        {
+          "label": "Palavra do ano",
+          "value": "bom dia"
+        },
+        {
+          "label": "Quem mais falou",
+          "value": "Tia Sônia"
+        },
+        {
+          "label": "Status",
+          "value": "Clube do Bom Dia"
+        }
+      ]
+    }
+  ]
+}

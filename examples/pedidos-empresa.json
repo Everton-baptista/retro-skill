@@ -1,0 +1,591 @@
+{
+  "title": "Café Aurora: o ano em pedidos",
+  "period": "1 jan – 30 nov 2026",
+  "mock": true,
+  "theme": {
+    "hue": 28,
+    "font": "wide",
+    "background": "rings",
+    "transition": "wipe",
+    "text": "focus"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Retro da empresa · 2026",
+      "subtitle": "Do primeiro ao último pacote, a gente *torrou os números*."
+    },
+    {
+      "type": "guess",
+      "kicker": "Antes de começar",
+      "question": "O ticket médio subiu ou caiu em 2026?",
+      "options": [
+        "Caiu mais de 10%",
+        "Ficou igual",
+        "Subiu uns 5%",
+        "Subiu mais de 10%"
+      ],
+      "answer": 3,
+      "reveal": "Subiu *14%*. Seus clientes estão levando mais por pedido."
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Ticket médio",
+      "value": 123.91,
+      "unit": "reais por pedido",
+      "caption": "Puxado pelas *assinaturas* e pelo Kit Presente.",
+      "compare": "Em 2025: R$ 108,40",
+      "receipt": "Receita dos pedidos entregues (R$ 2.309.930) ÷ 18.642 pedidos = R$ 123,91. Mesmo cálculo em 2025: R$ 1.542.532 ÷ 14.230 = R$ 108,40."
+    },
+    {
+      "type": "map",
+      "kicker": "Vocês chegaram a 612 cidades",
+      "title": "Para onde o café *viajou*",
+      "region": "brasil",
+      "route": "hub",
+      "pins": [
+        {
+          "city": "Curitiba",
+          "label": "Torrefação",
+          "note": "Curitiba"
+        },
+        {
+          "city": "São Paulo",
+          "value": 3920,
+          "note": "3.920 pedidos"
+        },
+        {
+          "city": "Belo Horizonte",
+          "value": 1310,
+          "note": "1.310"
+        },
+        {
+          "city": "Rio de Janeiro",
+          "value": 1205,
+          "note": "1.205"
+        },
+        {
+          "city": "Porto Alegre",
+          "value": 880,
+          "note": "880 · +62%"
+        },
+        {
+          "city": "Boa Vista",
+          "value": 40,
+          "note": "a mais distante"
+        }
+      ],
+      "caption": "*21%* de todos os pedidos foram para São Paulo. O mais longe foi para Boa Vista, a 3.412 km.",
+      "receipt": "Pedidos entregues por cidade de destino entre 01/01 e 30/11. Curitiba (sede) recebeu 1.844 e é a origem das rotas."
+    },
+    {
+      "type": "persona",
+      "kicker": "O jeito Aurora",
+      "icon": "coffee",
+      "name": "Pequena Gigante",
+      "rarity": "rainbow",
+      "label": "Status da empresa · 2026",
+      "description": "Cresceu 31% sem perder o bilhete escrito à mão em cada pacote.",
+      "traits": [
+        "+31% de pedidos",
+        "4,8 de nota",
+        "1 bilhete por pedido"
+      ]
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Vocês entregaram",
+      "value": 18642,
+      "unit": "pedidos",
+      "caption": "Um pedido a cada *26 minutos*, dia e noite.",
+      "compare": "+31% em relação a 2025",
+      "receipt": "Pedidos com status 'entregue' entre 01/01 e 30/11. 334 dias × 24 h × 60 min ÷ 18.642 = 25,8 min. 2025 no mesmo período: 14.230."
+    },
+    {
+      "type": "countdown",
+      "kicker": "Os mais vendidos",
+      "startRank": 2,
+      "items": [
+        {
+          "label": "Assinatura Mensal",
+          "sub": "4.380 ativas",
+          "icon": "box",
+          "note": "Ficam em média *9 meses*.",
+          "object": "package"
+        },
+        {
+          "label": "Bourbon Natural",
+          "sub": "3.907 unidades",
+          "icon": "cherry",
+          "note": "Esgotou *duas vezes* em agosto.",
+          "object": "cherries"
+        },
+        {
+          "label": "Drip Bag",
+          "sub": "2.650 caixas",
+          "icon": "coffee",
+          "note": "41% foram para empresas.",
+          "object": "hot-beverage"
+        },
+        {
+          "label": "Kit Presente",
+          "sub": "1.122 kits",
+          "icon": "gift",
+          "note": "68% vendidos em maio e novembro.",
+          "object": "wrapped-gift"
+        }
+      ]
+    },
+    {
+      "type": "hero",
+      "kicker": "O café do ano",
+      "label": "Catuaí Amarelo",
+      "sub": "250g · torra média",
+      "icon": "bean",
+      "stats": [
+        {
+          "label": "Unidades",
+          "value": 6214
+        },
+        {
+          "label": "Recompra",
+          "value": "64%"
+        },
+        {
+          "label": "Nota",
+          "value": "4,9"
+        }
+      ],
+      "caption": "Presente em *1 de cada 3* pedidos do ano.",
+      "object": "beans"
+    },
+    {
+      "type": "topList",
+      "kicker": "Resumo",
+      "title": "O que mais *saiu*",
+      "unit": "un.",
+      "thumbs": true,
+      "items": [
+        {
+          "label": "Catuaí Amarelo",
+          "value": 6214,
+          "icon": "bean"
+        },
+        {
+          "label": "Assinatura",
+          "value": 4380,
+          "icon": "box"
+        },
+        {
+          "label": "Bourbon Natural",
+          "value": 3907,
+          "icon": "cherry"
+        },
+        {
+          "label": "Drip Bag",
+          "value": 2650,
+          "icon": "coffee"
+        },
+        {
+          "label": "Kit Presente",
+          "value": 1122,
+          "icon": "gift"
+        }
+      ]
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Vocês atenderam",
+      "value": 7318,
+      "unit": "clientes",
+      "caption": "*3.204* compraram pela primeira vez.",
+      "compare": "44% de clientes novos"
+    },
+    {
+      "type": "deck",
+      "kicker": "Clientes colecionáveis",
+      "title": "Quem fez o *ano*",
+      "cards": [
+        {
+          "name": "Padaria Trigo",
+          "number": 5,
+          "rarity": "holo",
+          "type": "Empresa · Belo Horizonte",
+          "icon": "bag",
+          "power": {
+            "label": "pedidos",
+            "value": 41
+          },
+          "stats": [
+            {
+              "icon": "box",
+              "label": "Kg de café",
+              "value": 184
+            },
+            {
+              "icon": "repeat",
+              "label": "Pedido fixo",
+              "value": "toda 2ª"
+            }
+          ]
+        },
+        {
+          "name": "João, Salvador",
+          "number": 4,
+          "rarity": "common",
+          "type": "Assinante desde 2022",
+          "icon": "leaf",
+          "power": {
+            "label": "pedidos",
+            "value": 44
+          },
+          "stats": [
+            {
+              "icon": "star",
+              "label": "Avaliações",
+              "value": 44
+            },
+            {
+              "icon": "chat",
+              "label": "Indicações",
+              "value": 12
+            }
+          ],
+          "flavor": "Indicou mais gente que qualquer anúncio."
+        },
+        {
+          "name": "Coworking Ninho",
+          "number": 3,
+          "rarity": "galaxy",
+          "type": "Empresa · São Paulo",
+          "icon": "laptop",
+          "power": {
+            "label": "pedidos",
+            "value": 49
+          },
+          "stats": [
+            {
+              "icon": "coffee",
+              "label": "Drip bags",
+              "value": 980
+            },
+            {
+              "icon": "trend-up",
+              "label": "Crescimento",
+              "value": "+120%"
+            }
+          ]
+        },
+        {
+          "name": "Luiza, Porto Alegre",
+          "number": 2,
+          "rarity": "rainbow",
+          "type": "Cliente desde 2020",
+          "icon": "coffee",
+          "power": {
+            "label": "pedidos",
+            "value": 52
+          },
+          "stats": [
+            {
+              "icon": "gift",
+              "label": "Kits dados",
+              "value": 17
+            },
+            {
+              "icon": "bean",
+              "label": "Cafés",
+              "value": 19
+            }
+          ],
+          "flavor": "Presenteou meia Porto Alegre."
+        }
+      ]
+    },
+    {
+      "type": "stamps",
+      "kicker": "Cliente do ano",
+      "title": "Quantas vezes a *Marina* comprou",
+      "place": "Marina, de Curitiba",
+      "count": 58,
+      "icon": "coffee",
+      "cardLabel": "cartão fidelidade Café Aurora",
+      "unit": "pedidos",
+      "since": "cliente desde 2021",
+      "caption": "Nunca repetiu o mesmo café *duas vezes seguidas*. E avaliou todos os 58.",
+      "receipt": "58 pedidos entregues para a mesma cliente entre 01/01 e 30/11. Cada carimbo = 2 pedidos (cartão de 30 espaços).",
+      "slots": 30,
+      "object": "hot-beverage"
+    },
+    {
+      "type": "heatmap",
+      "kicker": "O ano dia a dia",
+      "title": "O pulso da *loja*",
+      "days": {
+        "$mock": "days",
+        "n": 334,
+        "base": 52,
+        "seed": 5,
+        "weekend": 0.8,
+        "phase": 3.6,
+        "peakIndex": 330,
+        "peakValue": 412
+      },
+      "highlight": {
+        "index": 330,
+        "label": "27 de novembro · *412 pedidos*"
+      },
+      "caption": "Black Friday: *7 vezes* um dia normal."
+    },
+    {
+      "type": "clock",
+      "kicker": "Quando compram",
+      "title": "Café se compra *à noite*",
+      "hours": {
+        "$mock": "hours",
+        "peak": 20,
+        "second": 12,
+        "total": 18642,
+        "seed": 8
+      },
+      "caption": "42% dos pedidos entram entre 18h e 22h."
+    },
+    {
+      "type": "records",
+      "kicker": "Recordes da loja",
+      "title": "Os números *que viraram história*",
+      "items": [
+        {
+          "label": "Maior pedido",
+          "value": "R$ 4.380",
+          "sub": "Coworking Ninho, 120 caixas de drip bag",
+          "icon": "box",
+          "object": "package"
+        },
+        {
+          "label": "Dia recorde",
+          "value": "412 pedidos",
+          "sub": "Black Friday, 27 de novembro",
+          "icon": "flame",
+          "object": "fire",
+          "animated": true
+        },
+        {
+          "label": "Entrega mais distante",
+          "value": "3.412 km",
+          "sub": "de Curitiba para Boa Vista",
+          "icon": "plane",
+          "object": "airplane"
+        },
+        {
+          "label": "Esgotou mais rápido",
+          "value": "38 min",
+          "sub": "Bourbon Natural, lote de agosto",
+          "icon": "hourglass",
+          "object": "hourglass-not-done"
+        }
+      ]
+    },
+    {
+      "type": "eras",
+      "kicker": "Os capítulos",
+      "title": "2026 em *quatro atos*",
+      "eras": [
+        {
+          "period": "jan – mar",
+          "name": "O verão do Cold Brew",
+          "detail": "Concentrado gelado vendeu 3 vezes mais que no ano anterior."
+        },
+        {
+          "period": "abr – jun",
+          "name": "A onda das assinaturas",
+          "detail": "*1.140* novos assinantes depois da campanha de Dia das Mães."
+        },
+        {
+          "period": "jul – set",
+          "name": "O inverno do Bourbon",
+          "detail": "Estoque zerado duas vezes em agosto."
+        },
+        {
+          "period": "out – nov",
+          "name": "A corrida dos presentes",
+          "detail": "Kit Presente saiu de 40 para 310 por semana."
+        }
+      ]
+    },
+    {
+      "type": "place",
+      "kicker": "O lugar da marca",
+      "title": "Uma passagem só de ida para onde seu café *mais mora*",
+      "place": "Uma mesa de café da manhã em Curitiba num sábado frio",
+      "code": "CWB",
+      "details": [
+        {
+          "label": "Portão",
+          "value": "Catuaí"
+        },
+        {
+          "label": "Assento",
+          "value": "20h"
+        },
+        {
+          "label": "Embarque",
+          "value": "27 nov"
+        }
+      ],
+      "description": "Pedido feito na sexta à noite, café passado no sábado de manhã. *Esse é o seu cliente*."
+    },
+    {
+      "type": "connection",
+      "kicker": "O par perfeito",
+      "title": "Dois produtos que *vendem juntos*",
+      "left": {
+        "name": "Catuaí",
+        "icon": "bean",
+        "sub": "6.214 un."
+      },
+      "right": {
+        "name": "Moedor Manual",
+        "icon": "gear",
+        "sub": "1.580 un."
+      },
+      "match": 64,
+      "matchLabel": "dos pedidos com moedor também levam Catuaí",
+      "shared": [
+        "clientes novos",
+        "presentes",
+        "Curitiba",
+        "sexta à noite"
+      ],
+      "caption": "Ideia para 2027: *kit Catuaí + moedor* para quem compra pela primeira vez."
+    },
+    {
+      "type": "timeMachine",
+      "kicker": "Máquina do tempo",
+      "title": "A Aurora a *cada ano*",
+      "years": [
+        {
+          "year": 2019,
+          "tab": "’19",
+          "label": "R$ 84 mil",
+          "sub": "a primeira torra",
+          "icon": "flame",
+          "note": "Uma torradeira de 5 kg na garagem."
+        },
+        {
+          "year": 2020,
+          "tab": "’20",
+          "label": "R$ 312 mil",
+          "sub": "a loja online",
+          "icon": "cart",
+          "note": "Todo mundo em casa, todo mundo passando café."
+        },
+        {
+          "year": 2021,
+          "tab": "’21",
+          "label": "R$ 540 mil",
+          "sub": "as assinaturas",
+          "icon": "box",
+          "note": "Os primeiros *300* assinantes."
+        },
+        {
+          "year": 2022,
+          "tab": "’22",
+          "label": "R$ 790 mil",
+          "sub": "a torrefação nova",
+          "icon": "building",
+          "note": "Capacidade 6 vezes maior."
+        },
+        {
+          "year": 2023,
+          "tab": "’23",
+          "label": "R$ 1,04 mi",
+          "sub": "o primeiro milhão",
+          "icon": "glass",
+          "note": "Comemorado com um café, claro."
+        },
+        {
+          "year": 2024,
+          "tab": "’24",
+          "label": "R$ 1,31 mi",
+          "sub": "as empresas",
+          "icon": "building",
+          "note": "Drip bags chegam aos escritórios."
+        },
+        {
+          "year": 2025,
+          "tab": "’25",
+          "label": "R$ 1,73 mi",
+          "sub": "o Kit Presente",
+          "icon": "gift",
+          "note": "O produto que virou tradição."
+        },
+        {
+          "year": 2026,
+          "tab": "’26",
+          "label": "R$ 2,31 mi",
+          "sub": "a Pequena Gigante",
+          "icon": "rocket",
+          "note": "E o Catuaí Amarelo como café do ano.",
+          "object": "rocket",
+          "animated": true
+        }
+      ]
+    },
+    {
+      "type": "receipt",
+      "title": "Café Aurora",
+      "subtitle": "Fechamento · 2026",
+      "lines": [
+        {
+          "label": "Pedidos entregues",
+          "value": 18642
+        },
+        {
+          "label": "Clientes atendidos",
+          "value": 7318
+        },
+        {
+          "label": "Clientes novos",
+          "value": 3204
+        },
+        {
+          "label": "Cidades",
+          "value": 612
+        },
+        {
+          "label": "Quilos de café",
+          "value": 9870
+        }
+      ],
+      "total": {
+        "label": "RECEITA",
+        "value": "R$ 2,31 mi"
+      },
+      "footer": "torrado com carinho"
+    },
+    {
+      "type": "summary",
+      "title": "Café Aurora em *2026*",
+      "tagline": "Que 2027 venha encorpado.",
+      "stats": [
+        {
+          "label": "Receita",
+          "value": "R$ 2,31 mi"
+        },
+        {
+          "label": "Café do ano",
+          "value": "Catuaí Amarelo"
+        },
+        {
+          "label": "Cliente do ano",
+          "value": "Marina"
+        },
+        {
+          "label": "Dia recorde",
+          "value": "Black Friday"
+        }
+      ]
+    }
+  ]
+}

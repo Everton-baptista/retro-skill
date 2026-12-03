@@ -1,0 +1,522 @@
+{
+  "title": "Seu ano em livros",
+  "period": "1 jan – 30 nov 2026",
+  "mock": true,
+  "theme": {
+    "hue": 20,
+    "font": "editorial",
+    "background": "memory",
+    "transition": "flow",
+    "text": "split"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Retro de leitura · 2026",
+      "subtitle": "Você virou muitas páginas. A gente *marcou* todas."
+    },
+    {
+      "type": "guess",
+      "kicker": "Antes de começar",
+      "question": "Seus livros ficaram mais novos ou mais antigos que em 2025?",
+      "options": [
+        "Bem mais novos",
+        "Um pouco mais novos",
+        "Um pouco mais antigos",
+        "Bem mais antigos"
+      ],
+      "answer": 3,
+      "reveal": "*24 anos mais antigos*. Os clássicos voltaram para a sua estante."
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Sua idade literária",
+      "value": "1987",
+      "unit": "é o ano médio dos livros que você leu",
+      "caption": "Você leu como quem cresceu *ouvindo rádio*.",
+      "compare": "Em 2025 era 2011",
+      "receipt": "Média do ano da primeira edição dos 27 livros terminados: 1987. Em 2025, com 22 livros: 2011."
+    },
+    {
+      "type": "topList",
+      "kicker": "Você passeou por 14 gêneros",
+      "title": "Os que mais *ficaram*",
+      "unit": "livros",
+      "items": [
+        {
+          "label": "Romance brasileiro",
+          "value": 11,
+          "note": "40% da estante do ano"
+        },
+        {
+          "label": "Ficção científica",
+          "value": 6
+        },
+        {
+          "label": "Não ficção",
+          "value": 4
+        },
+        {
+          "label": "Clássicos",
+          "value": 3
+        },
+        {
+          "label": "Poesia",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "type": "persona",
+      "kicker": "Você e os livros tinham química",
+      "icon": "candle",
+      "name": "Leitura de Vela Acesa",
+      "rarity": "galaxy",
+      "label": "Seu status de leitura · 2026",
+      "description": "Lê pouco de dia e muito de noite, termina o que começa e sempre volta a um clássico.",
+      "traits": [
+        "noturna",
+        "fiel aos finais",
+        "41 dias seguidos"
+      ]
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Te fizeram companhia",
+      "value": 27,
+      "unit": "livros",
+      "caption": "*9.842 páginas* em 214 horas de leitura.",
+      "compare": "Empilhados, quase 1 metro de altura",
+      "receipt": "27 livros marcados como lidos entre 01/01 e 30/11. Soma das páginas: 9.842. Altura: 9.842 × 0,1 mm ≈ 98 cm."
+    },
+    {
+      "type": "countdown",
+      "kicker": "Seus livros do ano",
+      "startRank": 2,
+      "items": [
+        {
+          "label": "Duna",
+          "sub": "Frank Herbert",
+          "icon": "sun",
+          "note": "680 páginas, *61%* delas depois da meia-noite."
+        },
+        {
+          "label": "Tudo é Rio",
+          "sub": "Carla Madeira",
+          "icon": "wave",
+          "note": "Lido em *2 dias*. O mais rápido do ano."
+        },
+        {
+          "label": "O Avesso da Pele",
+          "sub": "Jeferson Tenório",
+          "icon": "pen",
+          "note": "33 trechos grifados."
+        },
+        {
+          "label": "Dom Casmurro",
+          "sub": "Machado de Assis",
+          "icon": "feather",
+          "note": "Sua *terceira* releitura. Capitu segue um mistério."
+        }
+      ]
+    },
+    {
+      "type": "hero",
+      "kicker": "O livro que mais te marcou",
+      "label": "Torto Arado",
+      "sub": "Itamar Vieira Junior · 2019",
+      "icon": "leaf",
+      "stats": [
+        {
+          "label": "Lido em",
+          "value": "6 dias"
+        },
+        {
+          "label": "Grifos",
+          "value": 41
+        },
+        {
+          "label": "Indicado",
+          "value": "9×"
+        }
+      ],
+      "caption": "Primeira página em *3 de fevereiro*, às 22h14."
+    },
+    {
+      "type": "topList",
+      "kicker": "Seu top 5",
+      "title": "Os que você mais *indicou*",
+      "unit": "indicações",
+      "thumbs": true,
+      "items": [
+        {
+          "label": "Torto Arado",
+          "value": 9,
+          "icon": "leaf"
+        },
+        {
+          "label": "Duna",
+          "value": 7,
+          "icon": "sun"
+        },
+        {
+          "label": "Tudo é Rio",
+          "value": 6,
+          "icon": "wave"
+        },
+        {
+          "label": "O Avesso da Pele",
+          "value": 4,
+          "icon": "pen"
+        },
+        {
+          "label": "Dom Casmurro",
+          "value": 3,
+          "icon": "feather"
+        }
+      ]
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Você leu",
+      "value": 21,
+      "unit": "autores diferentes",
+      "caption": "*16 deles* você nunca tinha lido antes."
+    },
+    {
+      "type": "deck",
+      "kicker": "Sua coleção de autores",
+      "title": "Quem te *acompanhou*",
+      "cards": [
+        {
+          "name": "Frank Herbert",
+          "number": 5,
+          "rarity": "holo",
+          "type": "Ficção científica · EUA",
+          "icon": "planet",
+          "power": {
+            "label": "livros",
+            "value": 2
+          },
+          "stats": [
+            {
+              "icon": "book-open",
+              "label": "Páginas",
+              "value": 1016
+            },
+            {
+              "icon": "moon",
+              "label": "Lido à noite",
+              "value": "64%"
+            }
+          ]
+        },
+        {
+          "name": "Clarice Lispector",
+          "number": 4,
+          "rarity": "rainbow",
+          "type": "Romance · Brasil",
+          "icon": "key",
+          "power": {
+            "label": "livros",
+            "value": 2
+          },
+          "stats": [
+            {
+              "icon": "book-open",
+              "label": "Páginas",
+              "value": 284
+            },
+            {
+              "icon": "pen",
+              "label": "Grifos",
+              "value": 52
+            }
+          ],
+          "flavor": "A autora que você mais *grifou*."
+        },
+        {
+          "name": "Carla Madeira",
+          "number": 3,
+          "rarity": "holo",
+          "type": "Romance · Brasil",
+          "icon": "wave",
+          "power": {
+            "label": "livros",
+            "value": 2
+          },
+          "stats": [
+            {
+              "icon": "book-open",
+              "label": "Páginas",
+              "value": 456
+            },
+            {
+              "icon": "bolt",
+              "label": "Págs. por hora",
+              "value": 58
+            }
+          ]
+        },
+        {
+          "name": "Itamar Vieira Jr.",
+          "number": 2,
+          "rarity": "gold",
+          "type": "Romance · Brasil",
+          "icon": "leaf",
+          "power": {
+            "label": "livros",
+            "value": 2
+          },
+          "stats": [
+            {
+              "icon": "book-open",
+              "label": "Páginas",
+              "value": 584
+            },
+            {
+              "icon": "star",
+              "label": "Nota média",
+              "value": "4,9"
+            }
+          ],
+          "flavor": "Autor do seu livro do ano."
+        }
+      ]
+    },
+    {
+      "type": "hero",
+      "kicker": "Quem você mais leu",
+      "label": "Machado de Assis",
+      "sub": "3 livros · 712 páginas",
+      "icon": "feather",
+      "stats": [
+        {
+          "label": "Primeiro",
+          "value": "12 de jan"
+        },
+        {
+          "label": "Releituras",
+          "value": 1
+        }
+      ],
+      "caption": "Você terminou *Memórias Póstumas* em uma madrugada só."
+    },
+    {
+      "type": "heatmap",
+      "kicker": "Seu calendário",
+      "title": "O ano *página a página*",
+      "days": {
+        "$mock": "days",
+        "n": 334,
+        "base": 30,
+        "seed": 21,
+        "quiet": 0.22,
+        "weekend": 1.6,
+        "peakIndex": 226,
+        "peakValue": 212
+      },
+      "highlight": {
+        "index": 226,
+        "label": "15 de agosto · *212 páginas*"
+      },
+      "caption": "Maior sequência: *41 dias* seguidos lendo."
+    },
+    {
+      "type": "clock",
+      "kicker": "Sua hora de ler",
+      "title": "Você lê quando a casa *dorme*",
+      "hours": {
+        "$mock": "hours",
+        "peak": 22,
+        "second": 7,
+        "total": 214,
+        "seed": 6,
+        "spread": 2.4
+      },
+      "caption": "71% das páginas foram lidas depois das 21h."
+    },
+    {
+      "type": "place",
+      "kicker": "Seu lugar no mundo",
+      "title": "Uma passagem só de ida para o lugar que parece *seu ano*",
+      "place": "Um sebo de esquina em dia de chuva",
+      "code": "SEB",
+      "details": [
+        {
+          "label": "Portão",
+          "value": "Romance"
+        },
+        {
+          "label": "Assento",
+          "value": "22h"
+        },
+        {
+          "label": "Embarque",
+          "value": "15 ago"
+        }
+      ],
+      "description": "Histórias introspectivas, lidas à noite e no inverno. Seu ano tem *cheiro de papel antigo*."
+    },
+    {
+      "type": "connection",
+      "kicker": "Seu par de leitura",
+      "title": "Alguém leu *quase igual* a você",
+      "left": {
+        "name": "Você",
+        "icon": "book",
+        "sub": "27 livros"
+      },
+      "right": {
+        "name": "Ana",
+        "icon": "flower",
+        "sub": "Recife · 31 livros"
+      },
+      "match": 87,
+      "shared": [
+        "Torto Arado",
+        "Duna",
+        "Tudo é Rio",
+        "Clarice"
+      ],
+      "caption": "Da estante dela para a sua: *Mulheres Empilhadas*, de Patrícia Melo."
+    },
+    {
+      "type": "timeMachine",
+      "kicker": "Máquina do tempo",
+      "title": "Seu livro de *cada ano*",
+      "years": [
+        {
+          "year": 2019,
+          "tab": "’19",
+          "label": "O Pequeno Príncipe",
+          "icon": "flower",
+          "note": "O primeiro livro que você registrou."
+        },
+        {
+          "year": 2020,
+          "tab": "’20",
+          "label": "Ensaio sobre a Cegueira",
+          "icon": "eye",
+          "note": "O ano em que todo mundo ficou em casa."
+        },
+        {
+          "year": 2021,
+          "tab": "’21",
+          "label": "A Hora da Estrela",
+          "icon": "star",
+          "note": "Sua primeira Clarice."
+        },
+        {
+          "year": 2022,
+          "tab": "’22",
+          "label": "Fundação",
+          "icon": "rocket",
+          "note": "Começou a fase da ficção científica."
+        },
+        {
+          "year": 2023,
+          "tab": "’23",
+          "label": "Cem Anos de Solidão",
+          "icon": "sparkle",
+          "note": "O livro mais longo até então."
+        },
+        {
+          "year": 2024,
+          "tab": "’24",
+          "label": "Grande Sertão: Veredas",
+          "icon": "sun",
+          "note": "Terminado na *segunda* tentativa."
+        },
+        {
+          "year": 2025,
+          "tab": "’25",
+          "label": "Os Sete Maridos de Evelyn Hugo",
+          "icon": "gem",
+          "note": "Lido numa semana de férias."
+        },
+        {
+          "year": 2026,
+          "tab": "’26",
+          "label": "Torto Arado",
+          "icon": "leaf",
+          "note": "E agora, o livro do seu ano."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "kicker": "Sua frase do ano",
+      "text": "só mais um capítulo",
+      "caption": "Dita, em média, às *23h47*."
+    },
+    {
+      "type": "receipt",
+      "title": "Recibo de leitura",
+      "subtitle": "Estante 2026",
+      "lines": [
+        {
+          "label": "Livros terminados",
+          "value": 27
+        },
+        {
+          "label": "Páginas",
+          "value": 9842
+        },
+        {
+          "label": "Horas lendo",
+          "value": 214
+        },
+        {
+          "label": "Autores novos",
+          "value": 16
+        },
+        {
+          "label": "Abandonados",
+          "value": 3
+        }
+      ],
+      "total": {
+        "label": "LIVROS",
+        "value": 27
+      },
+      "footer": "volte para o próximo capítulo"
+    },
+    {
+      "type": "mascot",
+      "kicker": "Um recado da estante",
+      "name": "Birb",
+      "rive": {
+        "src": "assets/birb.riv"
+      },
+      "say": [
+        "Ei! *27 livros* em um ano?",
+        "Eu contei as páginas. Foram *9.842*.",
+        "Já separei a fila de 2027 pra você."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Seu ano em *livros*",
+      "tagline": "2027 já tem fila na estante.",
+      "stats": [
+        {
+          "label": "Livros",
+          "value": 27
+        },
+        {
+          "label": "Livro do ano",
+          "value": "Torto Arado"
+        },
+        {
+          "label": "Autor do ano",
+          "value": "Machado de Assis"
+        },
+        {
+          "label": "Status",
+          "value": "Vela Acesa"
+        }
+      ]
+    }
+  ]
+}

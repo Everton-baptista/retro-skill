@@ -1,0 +1,419 @@
+{
+  "title": "Seu ano de cuidado",
+  "period": "1 jan – 30 nov 2026",
+  "mock": true,
+  "theme": {
+    "hue": 168,
+    "font": "pop",
+    "background": "glass",
+    "transition": "zoom",
+    "text": "blur"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Retro saúde · 2026",
+      "subtitle": "Cada passo, cada pesagem, *cada escolha*. A gente anotou tudo."
+    },
+    {
+      "type": "guess",
+      "kicker": "Antes de começar",
+      "question": "Quantos quilos você deixou para trás em 2026?",
+      "options": [
+        "6 kg",
+        "9 kg",
+        "14 kg",
+        "18 kg"
+      ],
+      "answer": 2,
+      "reveal": "*14,2 kg*. E nenhum deles fez falta."
+    },
+    {
+      "type": "trend",
+      "kicker": "Sua jornada na balança",
+      "unit": "kg",
+      "points": {
+        "$mock": "trend",
+        "n": 48,
+        "start": 96.4,
+        "end": 82.2,
+        "seed": 9,
+        "dec": 1,
+        "noise": 0.03,
+        "curve": 0.85
+      },
+      "startLabel": "janeiro",
+      "endLabel": "novembro",
+      "goal": {
+        "value": 80,
+        "label": "meta"
+      },
+      "deltaLabel": "de *96,4* para *82,2 kg*, em 48 semanas",
+      "caption": "Faltam *2,2 kg* para a meta. Dá para ver daqui.",
+      "receipt": "Pesagens semanais registradas no app. Primeira em 03/01: 96,4 kg. Última em 28/11: 82,2 kg. Variação: −14,2 kg."
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Sua idade de condicionamento",
+      "value": 34,
+      "unit": "anos",
+      "caption": "Seu coração e seu fôlego rejuvenesceram *12 anos* em 11 meses.",
+      "compare": "Em janeiro: 46 anos",
+      "receipt": "Estimativa a partir do VO₂ máx. do relógio: 31 em janeiro, 41 em novembro, comparado à média da população por idade."
+    },
+    {
+      "type": "topList",
+      "kicker": "Você experimentou 9 atividades",
+      "title": "O que mais *te moveu*",
+      "unit": "h",
+      "thumbs": true,
+      "items": [
+        {
+          "label": "Caminhada",
+          "value": 142,
+          "icon": "run",
+          "note": "a porta de entrada de tudo"
+        },
+        {
+          "label": "Musculação",
+          "value": 96,
+          "icon": "dumbbell"
+        },
+        {
+          "label": "Bike",
+          "value": 51,
+          "icon": "bike"
+        },
+        {
+          "label": "Natação",
+          "value": 22,
+          "icon": "wave"
+        },
+        {
+          "label": "Dança",
+          "value": 14,
+          "icon": "music"
+        }
+      ]
+    },
+    {
+      "type": "persona",
+      "kicker": "Você e o cuidado tinham química",
+      "icon": "flame",
+      "name": "Constância Silenciosa",
+      "rarity": "gold",
+      "label": "Seu status de saúde · 2026",
+      "description": "Sem alarde e sem pressa. Nunca falhou duas semanas seguidas.",
+      "traits": [
+        "214 treinos",
+        "6h da manhã",
+        "0 semanas perdidas"
+      ]
+    },
+    {
+      "type": "stamps",
+      "kicker": "Sua academia",
+      "title": "Quantas vezes você *foi treinar*",
+      "place": "Academia do Bairro",
+      "count": 148,
+      "icon": "dumbbell",
+      "cardLabel": "check-ins",
+      "unit": "check-ins",
+      "since": "desde 6 de janeiro",
+      "caption": "Média de *3,2 por semana*. Nenhuma semana em branco depois de março."
+    },
+    {
+      "type": "bigNumber",
+      "kicker": "Você deu",
+      "value": 3412880,
+      "unit": "passos",
+      "caption": "Média de *10.217 por dia*.",
+      "compare": "≈ 2.390 km: de São Paulo a Salvador, e mais um pouco",
+      "receipt": "Soma dos passos do relógio de 01/01 a 30/11 (334 dias). 3.412.880 × 0,7 m ≈ 2.389 km."
+    },
+    {
+      "type": "countdown",
+      "kicker": "Suas conquistas",
+      "startRank": 2,
+      "items": [
+        {
+          "label": "5 km sem parar",
+          "sub": "12 de junho",
+          "icon": "flag",
+          "note": "Em janeiro, 1 km já era *uma vitória*."
+        },
+        {
+          "label": "100 treinos",
+          "sub": "28 de maio",
+          "icon": "medal",
+          "note": "O centésimo foi debaixo de chuva."
+        },
+        {
+          "label": "Um mês sem refrigerante",
+          "sub": "4 de março",
+          "icon": "drop",
+          "note": "Virou *nove meses*, e contando."
+        },
+        {
+          "label": "A escada sem cansar",
+          "sub": "19 de fevereiro",
+          "icon": "trend-up",
+          "note": "Quatro andares, sem parar no meio."
+        }
+      ]
+    },
+    {
+      "type": "hero",
+      "kicker": "O dia mais comemorado",
+      "label": "Adeus, 90 kg",
+      "sub": "89,8 kg em 14 de maio",
+      "icon": "trophy",
+      "stats": [
+        {
+          "label": "Desde janeiro",
+          "value": "−6,6 kg"
+        },
+        {
+          "label": "Treinos até ali",
+          "value": 92
+        }
+      ],
+      "caption": "A primeira vez com *8 na frente* desde 2019.",
+      "object": "party-popper",
+      "animated": true
+    },
+    {
+      "type": "heatmap",
+      "kicker": "Seu calendário",
+      "title": "O ano *treino a treino*",
+      "days": {
+        "$mock": "days",
+        "n": 334,
+        "base": 50,
+        "seed": 31,
+        "quiet": 0.36,
+        "weekend": 1.3,
+        "season": 0.15,
+        "peakIndex": 160,
+        "peakValue": 180
+      },
+      "highlight": {
+        "index": 160,
+        "label": "10 de junho · *180 minutos*"
+      },
+      "caption": "Maior sequência: *23 dias* seguidos se mexendo."
+    },
+    {
+      "type": "clock",
+      "kicker": "Sua hora",
+      "title": "Você treina *antes do sol*",
+      "hours": {
+        "$mock": "hours",
+        "peak": 6,
+        "second": 18,
+        "total": 325,
+        "seed": 12,
+        "spread": 1.6
+      },
+      "caption": "64% dos treinos terminaram antes das 8h."
+    },
+    {
+      "type": "records",
+      "kicker": "Seus recordes",
+      "title": "As marcas *que você bateu*",
+      "items": [
+        {
+          "label": "Maior sequência perdendo peso",
+          "value": "9 semanas",
+          "sub": "de março a maio",
+          "icon": "trend-down"
+        },
+        {
+          "label": "Treino mais longo",
+          "value": "2h40",
+          "sub": "a trilha de 10 de junho",
+          "icon": "mountain"
+        },
+        {
+          "label": "Mais passos num dia",
+          "value": "31.420",
+          "sub": "o feriado de 21 de abril",
+          "icon": "footprints"
+        },
+        {
+          "label": "Maior carga no agachamento",
+          "value": "80 kg",
+          "sub": "em janeiro eram 30",
+          "icon": "dumbbell"
+        }
+      ]
+    },
+    {
+      "type": "versus",
+      "kicker": "Duas versões de você",
+      "title": "Você em *janeiro* e em *novembro*",
+      "left": "Janeiro",
+      "right": "Novembro",
+      "metrics": [
+        {
+          "label": "passos/dia",
+          "left": 4100,
+          "right": 11800
+        },
+        {
+          "label": "sono",
+          "left": 5.8,
+          "right": 7.3,
+          "leftText": "5h50",
+          "rightText": "7h20"
+        },
+        {
+          "label": "água/dia",
+          "left": 0.8,
+          "right": 2.3,
+          "leftText": "0,8 L",
+          "rightText": "2,3 L"
+        },
+        {
+          "label": "treinos/sem.",
+          "left": 1,
+          "right": 5
+        }
+      ]
+    },
+    {
+      "type": "eras",
+      "kicker": "Suas fases",
+      "title": "Um ano em *quatro capítulos*",
+      "eras": [
+        {
+          "period": "jan – mar",
+          "name": "O começo difícil",
+          "detail": "Caminhadas curtas e *muita* vontade de desistir. Você não desistiu."
+        },
+        {
+          "period": "abr – jun",
+          "name": "A virada",
+          "detail": "A musculação entrou na rotina. −7 kg no trimestre."
+        },
+        {
+          "period": "jul – ago",
+          "name": "O platô",
+          "detail": "Seis semanas sem mudar a balança. Você manteve os treinos *mesmo assim*."
+        },
+        {
+          "period": "set – nov",
+          "name": "A reta final",
+          "detail": "Natação, bike e os primeiros 82 kg."
+        }
+      ]
+    },
+    {
+      "type": "place",
+      "kicker": "Seu lugar no mundo",
+      "title": "Uma passagem só de ida para o lugar que mais parece *seu ano*",
+      "place": "Uma trilha às 6h da manhã, com neblina",
+      "code": "TRL",
+      "details": [
+        {
+          "label": "Portão",
+          "value": "Caminhada"
+        },
+        {
+          "label": "Assento",
+          "value": "6h"
+        },
+        {
+          "label": "Embarque",
+          "value": "domingo"
+        }
+      ],
+      "description": "Silêncio, ar frio e um passo depois do outro. *Assim foi o seu ano*."
+    },
+    {
+      "type": "connection",
+      "kicker": "Seu parceiro de treino",
+      "title": "Ninguém treinou *tanto com você*",
+      "left": {
+        "name": "Você",
+        "icon": "run",
+        "sub": "214 treinos"
+      },
+      "right": {
+        "name": "Bruno",
+        "icon": "bike",
+        "sub": "o vizinho do 42"
+      },
+      "match": 78,
+      "matchLabel": "dos seus treinos foram com ele",
+      "shared": [
+        "6h da manhã",
+        "trilha de domingo",
+        "bike",
+        "zero desculpas"
+      ],
+      "caption": "Ele chamou você *138 vezes*. Você foi 131."
+    },
+    {
+      "type": "quote",
+      "kicker": "Seu lema do ano",
+      "text": "um dia de cada vez",
+      "caption": "Escrito no seu diário *47 vezes*."
+    },
+    {
+      "type": "receipt",
+      "title": "Recibo de cuidado",
+      "subtitle": "Você · 2026",
+      "lines": [
+        {
+          "label": "Treinos",
+          "value": 214
+        },
+        {
+          "label": "Passos",
+          "value": 3412880
+        },
+        {
+          "label": "Litros de água",
+          "value": 642
+        },
+        {
+          "label": "Horas de sono",
+          "value": 2398
+        },
+        {
+          "label": "Pesagens",
+          "value": 48
+        }
+      ],
+      "total": {
+        "label": "MAIS LEVE",
+        "value": "14,2 kg"
+      },
+      "footer": "o próximo capítulo começa amanhã às 6h"
+    },
+    {
+      "type": "summary",
+      "title": "Seu ano de *cuidado*",
+      "tagline": "Faltam 2,2 kg. E sobra vontade.",
+      "stats": [
+        {
+          "label": "Quilos a menos",
+          "value": "14,2 kg"
+        },
+        {
+          "label": "Treinos",
+          "value": 214
+        },
+        {
+          "label": "Conquista do ano",
+          "value": "Adeus, 90 kg"
+        },
+        {
+          "label": "Status",
+          "value": "Constância Silenciosa"
+        }
+      ]
+    }
+  ]
+}

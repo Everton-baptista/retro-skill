@@ -1,0 +1,9 @@
+{
+  "name": "retro-skill",
+  "private": true,
+  "description": "Ferramentas da skill retro: exportação de vídeo e imagens",
+  "type": "module",
+  "dependencies": {
+    "playwright": "1.65.2"
+  }
+}

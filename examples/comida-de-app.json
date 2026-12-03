@@ -1,0 +1,462 @@
+{
+  "title": "Seu ano em delivery",
+  "period": "1 jan – 30 nov 2026",
+  "mock": true,
+  "theme": {
+    "hue": 12,
+    "font": "pop",
+    "background": "silk",
+    "transition": "iris",
+    "text": "split"
+  },
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Retro delivery · 2026",
+      "subtitle": "Cada pedido, cada cupom, *cada fome das 23h*. A gente viu tudo chegar."
+    },
+    {
+      "type": "guess",
+      "kicker": "Antes de começar",
+      "question": "Quantos pedidos você fez em 2026?",
+      "options": [
+        "64",
+        "98",
+        "154",
+        "212"
+      ],
+      "answer": 2,
+      "reveal": "*154 pedidos*. Um a cada 2 dias, e o entregador já te chama pelo nome."
+    },
+    {
+      "type": "tally",
+      "kicker": "Chegaram na sua porta",
+      "title": "Cada saco aqui é *um pedido*",
+      "value": 154,
+      "icon": "bag",
+      "unit": "pedidos",
+      "caption": "*+14%* que em 2025. A geladeira agradece a folga.",
+      "receipt": "Pedidos com status 'entregue' entre 01/01 e 30/11. 2025, mesmo período: 135 pedidos.",
+      "object": "takeout-box"
+    },
+    {
+      "type": "countdown",
+      "kicker": "Onde você mais pediu",
+      "startRank": 2,
+      "items": [
+        {
+          "label": "Burger da Esquina",
+          "sub": "22 pedidos",
+          "icon": "burger",
+          "note": "Sempre o mesmo: *duplo com bacon*.",
+          "object": "hamburger"
+        },
+        {
+          "label": "Forno Velho",
+          "sub": "17 pedidos",
+          "icon": "pizza",
+          "note": "Todos numa sexta-feira.",
+          "object": "pizza"
+        },
+        {
+          "label": "Açaí do Porto",
+          "sub": "14 pedidos",
+          "icon": "cherry",
+          "note": "12 deles entre dezembro e março.",
+          "object": "bowl-with-spoon"
+        },
+        {
+          "label": "Cantina da Nona",
+          "sub": "11 pedidos",
+          "icon": "bowl",
+          "note": "Lasanha, *sempre* no domingo.",
+          "object": "spaghetti"
+        }
+      ]
+    },
+    {
+      "type": "stamps",
+      "kicker": "Seu restaurante do ano",
+      "title": "Quantas vezes você pediu *do mesmo lugar*",
+      "place": "Sushi Kazoku",
+      "count": 29,
+      "icon": "fish",
+      "unit": "pedidos",
+      "since": "cliente desde 8 de jan",
+      "caption": "Um pedido a cada *11 dias*, em média. O entregador já sabe o portão.",
+      "receipt": "29 dos 154 pedidos foram no Sushi Kazoku (18,8%). Intervalo mediano entre pedidos lá: 11 dias. Primeiro em 08/01, último em 27/11.",
+      "object": "sushi"
+    },
+    {
+      "type": "tally",
+      "kicker": "Seu prato favorito",
+      "title": "Você pediu *hot roll*",
+      "value": 24,
+      "icon": "fish",
+      "unit": "vezes",
+      "caption": "Veio em *24 dos 29* pedidos do Kazoku. Os outros cinco foram temaki, e você se arrependeu.",
+      "object": "sushi"
+    },
+    {
+      "type": "deck",
+      "kicker": "Seus pratos colecionáveis",
+      "title": "Os pratos que *mandaram*",
+      "cards": [
+        {
+          "name": "Lasanha da Nona",
+          "number": 5,
+          "rarity": "common",
+          "type": "Brasileira · domingo",
+          "icon": "bowl",
+          "power": {
+            "label": "vezes",
+            "value": 11
+          },
+          "stats": [
+            {
+              "icon": "calendar",
+              "label": "Dia favorito",
+              "value": "domingo"
+            },
+            {
+              "icon": "clock",
+              "label": "Horário",
+              "value": "13h"
+            }
+          ],
+          "object": "spaghetti"
+        },
+        {
+          "name": "Açaí 500 ml",
+          "number": 4,
+          "rarity": "holo",
+          "type": "Sobremesa · verão",
+          "icon": "cherry",
+          "power": {
+            "label": "vezes",
+            "value": 14
+          },
+          "stats": [
+            {
+              "icon": "sun",
+              "label": "No verão",
+              "value": "86%"
+            },
+            {
+              "icon": "repeat",
+              "label": "Com granola",
+              "value": "14 de 14"
+            }
+          ],
+          "object": "bowl-with-spoon"
+        },
+        {
+          "name": "Calabresa",
+          "number": 3,
+          "rarity": "holo",
+          "type": "Pizza · sexta",
+          "icon": "pizza",
+          "power": {
+            "label": "vezes",
+            "value": 17
+          },
+          "stats": [
+            {
+              "icon": "users",
+              "label": "Com amigos",
+              "value": "12 vezes"
+            },
+            {
+              "icon": "calendar",
+              "label": "Sexta-feira",
+              "value": "100%"
+            }
+          ],
+          "object": "pizza"
+        },
+        {
+          "name": "Duplo com bacon",
+          "number": 2,
+          "rarity": "galaxy",
+          "type": "Hambúrguer · madrugada",
+          "icon": "burger",
+          "power": {
+            "label": "vezes",
+            "value": 22
+          },
+          "stats": [
+            {
+              "icon": "moon",
+              "label": "Depois das 23h",
+              "value": "73%"
+            },
+            {
+              "icon": "flame",
+              "label": "Sequência",
+              "value": "4 sextas"
+            }
+          ],
+          "flavor": "O pedido das noites que *ninguém viu*.",
+          "object": "hamburger"
+        }
+      ]
+    },
+    {
+      "type": "records",
+      "kicker": "Seus recordes",
+      "title": "Os pedidos *mais memoráveis*",
+      "items": [
+        {
+          "label": "Pedido mais caro",
+          "value": "R$ 186,40",
+          "sub": "15 de março, seu *aniversário*: rodízio para 6",
+          "icon": "coin",
+          "object": "money-bag"
+        },
+        {
+          "label": "Pedido mais tarde",
+          "value": "3h08",
+          "sub": "22 de setembro · duplo com bacon",
+          "icon": "moon",
+          "object": "crescent-moon"
+        },
+        {
+          "label": "Entrega mais rápida",
+          "value": "14 min",
+          "sub": "Açaí do Porto, a 600 m de você",
+          "icon": "bolt",
+          "object": "high-voltage"
+        },
+        {
+          "label": "Mesmo lugar, seguidas",
+          "value": "4 sextas",
+          "sub": "Burger da Esquina, em junho",
+          "icon": "repeat",
+          "object": "repeat-button"
+        },
+        {
+          "label": "Dia com mais pedidos",
+          "value": "4 pedidos",
+          "sub": "15 de março: café, almoço, jantar e bolo",
+          "icon": "cake",
+          "object": "birthday-cake",
+          "animated": true
+        }
+      ]
+    },
+    {
+      "type": "versus",
+      "kicker": "Fiel ou explorador?",
+      "title": "Seus *3 favoritos* contra o resto",
+      "left": "3 favoritos",
+      "right": "Outros 35",
+      "metrics": [
+        {
+          "label": "pedidos",
+          "left": 68,
+          "right": 86
+        },
+        {
+          "label": "do total",
+          "left": 44,
+          "right": 56,
+          "leftText": "44%",
+          "rightText": "56%"
+        },
+        {
+          "label": "pediu 1 vez só",
+          "left": 0,
+          "right": 21,
+          "leftText": "—",
+          "rightText": "21 lugares"
+        }
+      ]
+    },
+    {
+      "type": "persona",
+      "kicker": "Você e o delivery tinham química",
+      "icon": "compass",
+      "name": "Fiel Explorador",
+      "rarity": "rainbow",
+      "label": "Seu status gastronômico · 2026",
+      "description": "Volta sempre ao sushi de confiança, mas experimentou 21 lugares uma única vez. Curioso com porto seguro.",
+      "traits": [
+        "38 restaurantes",
+        "fiel ao sushi",
+        "61 cupons"
+      ],
+      "object": "compass"
+    },
+    {
+      "type": "clock",
+      "kicker": "Sua hora da fome",
+      "title": "A fome bate *às 21h*",
+      "hours": {
+        "$mock": "hours",
+        "peak": 21,
+        "second": 12,
+        "total": 154,
+        "seed": 22,
+        "spread": 1.8
+      },
+      "caption": "*38 pedidos* depois das 23h. O sushi fecha às 23h30 e você sabe disso."
+    },
+    {
+      "type": "connection",
+      "kicker": "O combo inseparável",
+      "title": "Dois itens que *nunca se largam*",
+      "left": {
+        "name": "Hot roll",
+        "icon": "fish",
+        "sub": "24 vezes",
+        "object": "sushi"
+      },
+      "right": {
+        "name": "Guaraná",
+        "icon": "cup-soda",
+        "sub": "31 latas",
+        "object": "cup-with-straw"
+      },
+      "match": 83,
+      "matchLabel": "dos pedidos de sushi vieram com guaraná",
+      "shared": [
+        "sexta à noite",
+        "Sushi Kazoku",
+        "cupom de frete"
+      ],
+      "caption": "Combinação mais repetida do ano: *20 vezes* idêntica."
+    },
+    {
+      "type": "place",
+      "kicker": "Seu lugar no mundo",
+      "title": "Uma passagem só de ida para a cozinha que é *seu ano*",
+      "place": "Um balcão de izakaya em Tóquio, às 23h",
+      "code": "TYO",
+      "details": [
+        {
+          "label": "Portão",
+          "value": "Japonesa"
+        },
+        {
+          "label": "Assento",
+          "value": "23h"
+        },
+        {
+          "label": "Embarque",
+          "value": "sexta"
+        }
+      ],
+      "description": "Luz baixa, pratos pequenos e *mais um pedido* antes de fechar."
+    },
+    {
+      "type": "timeMachine",
+      "kicker": "Máquina do tempo",
+      "title": "Seu prato de *cada ano*",
+      "years": [
+        {
+          "year": 2021,
+          "tab": "’21",
+          "label": "Pizza de calabresa",
+          "icon": "pizza",
+          "note": "Seu primeiro pedido no app.",
+          "object": "pizza"
+        },
+        {
+          "year": 2022,
+          "tab": "’22",
+          "label": "Marmita fitness",
+          "icon": "salad",
+          "note": "Durou *seis semanas*.",
+          "object": "green-salad"
+        },
+        {
+          "year": 2023,
+          "tab": "’23",
+          "label": "Duplo com bacon",
+          "icon": "burger",
+          "note": "O começo de uma longa amizade.",
+          "object": "hamburger"
+        },
+        {
+          "year": 2024,
+          "tab": "’24",
+          "label": "Açaí 500 ml",
+          "icon": "cherry",
+          "note": "O verão mais quente da década.",
+          "object": "bowl-with-spoon"
+        },
+        {
+          "year": 2025,
+          "tab": "’25",
+          "label": "Lasanha da Nona",
+          "icon": "bowl",
+          "note": "Domingo virou tradição.",
+          "object": "spaghetti"
+        },
+        {
+          "year": 2026,
+          "tab": "’26",
+          "label": "Hot roll",
+          "icon": "fish",
+          "note": "E agora, o prato do seu ano.",
+          "object": "sushi"
+        }
+      ]
+    },
+    {
+      "type": "receipt",
+      "title": "Recibo do delivery",
+      "subtitle": "Sua cozinha · 2026",
+      "lines": [
+        {
+          "label": "Pedidos",
+          "value": 154
+        },
+        {
+          "label": "Comida",
+          "value": "R$ 6.088"
+        },
+        {
+          "label": "Taxas de entrega",
+          "value": "R$ 812"
+        },
+        {
+          "label": "Gorjetas",
+          "value": "R$ 340"
+        },
+        {
+          "label": "Economizado em cupons",
+          "value": "−R$ 518"
+        }
+      ],
+      "total": {
+        "label": "TOTAL",
+        "value": "R$ 7.240"
+      },
+      "footer": "seu pedido saiu para entrega"
+    },
+    {
+      "type": "summary",
+      "title": "Seu ano em *delivery*",
+      "tagline": "2027: talvez aprender a fazer sushi.",
+      "stats": [
+        {
+          "label": "Pedidos",
+          "value": 154
+        },
+        {
+          "label": "Restaurante do ano",
+          "value": "Sushi Kazoku · 29×"
+        },
+        {
+          "label": "Prato favorito",
+          "value": "Hot roll · 24×"
+        },
+        {
+          "label": "Status",
+          "value": "Fiel Explorador"
+        }
+      ]
+    }
+  ]
+}
